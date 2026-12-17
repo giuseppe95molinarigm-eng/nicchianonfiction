@@ -1,0 +1,73 @@
+# FLASH CASES — 30-second mysteries, three interludes of six
+- id: F1
+  title: Lucky Thirteen
+  text: The Grand Belmont Hotel, like many old hotels, has no 13th floor. The elevator buttons go straight from 12 to 14. The bellhop swears he saw the jewel thief "duck into Room 1305." You stop taking notes. Why?
+  answer: Rooms numbered 13-something would be on the 13th floor, and the hotel doesn't have one. Room 1305 doesn't exist, so the bellhop is lying.
+- id: F2
+  title: Thin Ice
+  text: Kevin returns a borrowed camera at the bottom of a fishing bag, soaked and ruined. "I fell through the ice while ice-fishing on Lake Porcelain," he explains. "Last Saturday. August third. Terrible day." What's wrong with his story?
+  answer: Lake Porcelain doesn't freeze in August. There was no ice to fall through.
+- id: F3
+  title: Low Battery
+  text: Tiffany says she couldn't call for help when her bike was stolen at 3:00 p.m. because "my phone died at, like, five to three." That evening you scroll her social media. At 3:40 p.m. she posted a selfie captioned "worst day ever."
+  answer: Her phone clearly wasn't dead. She posted a selfie from it at 3:40. She never wanted to call for help.
+- id: F4
+  title: Dry Spell
+  text: The rain began ten minutes ago, a sudden downpour. Mrs. Pratt insists she has been sitting in the library reading room "all afternoon, without moving." Her umbrella, leaning against her chair, is dripping a puddle onto the carpet.
+  answer: The rain only started ten minutes ago, so her umbrella could only be wet if she'd just come in from outside.
+- id: F5
+  title: The Usual Suspect
+  text: Half of Grandma's birthday cake is gone. Little Timmy, whose face is covered in chocolate frosting, points dramatically at the family pet. "Rex ate it!" Rex is a goldfish.
+  answer: Goldfish don't eat birthday cake, and they rarely leave the bowl. Timmy did it. The frosting is a further clue.
+- id: F6
+  title: Fresh Brew
+  text: The night guard says he was in the break room the whole time. "I just poured this coffee two minutes ago when I heard the alarm." His mug is stone cold, and a thick skin has formed on the milky surface.
+  answer: Coffee poured two minutes ago would still be hot. A cold mug with a skin on it has been sitting there a long time. He wasn't in the break room when the alarm went off.
+- id: F7
+  title: Total Strangers
+  text: '"I''ve never met the man in my life," says Gloria when you mention that the antiques dealer Frederick Moss is missing. "I couldn''t even tell you if he''s tall or short." Two minutes later she sighs, "Poor Freddie. He always did trust the wrong people."'
+  answer: She calls him "Freddie," a nickname only someone who knows him would use, after swearing she'd never met him.
+- id: F8
+  title: The Extra Day
+  text: A contract surfaces that hands Uncle Bernie's bowling alley to his business partner. It's dated and signed "February 29, 2025." The partner says he watched Bernie sign it that very morning.
+  answer: 2025 wasn't a leap year, so February 29, 2025 never happened. The contract is a forgery.
+- id: F9
+  title: Going Up
+  text: Arthur claims he couldn't have stolen the cash box at 2:00 p.m. because he was "stuck in the elevator at the Porcelain Falls Library from two until three." The library is a charming single-story brick building.
+  answer: A single-story building has no elevator to get stuck in.
+- id: F10
+  title: Ancient History
+  text: A smooth-talking dealer offers the museum a bronze coin stamped with a Roman emperor's face and the date "54 B.C." He wants $40,000. The curator laughs him out of the building. How did she know?
+  answer: Nobody in 54 B.C. could have known they were living "before Christ." That dating system was invented centuries later. The coin is a fake.
+- id: F11
+  title: Time in the Garden
+  text: '"I know exactly when I heard the scream," says Mr. Ellwood. "I looked at the sundial in my garden. It was a quarter past eleven at night."'
+  answer: A sundial needs sunlight to tell the time. At 11:15 at night it can't tell you anything.
+- id: F12
+  title: Green Thumb
+  text: The gardener's alibi for the morning is that he was "planting those sunflowers from seed, the whole row, by the fence." The row of sunflowers by the fence stands six feet tall and is in full bloom.
+  answer: Sunflowers planted from seed that morning wouldn't even have sprouted. Six-foot flowers in full bloom took months to grow.
+- id: F13
+  title: Family Business
+  text: At Rosie's Diner, two fathers and two sons each used a restroom stall. Exactly three stalls were used, nobody shared, and nobody used a stall twice. How?
+  answer: There were only three people, a grandfather, his son and his grandson. The middle one is both a father and a son.
+- id: F14
+  title: Birthday Alibi
+  text: '"The day before yesterday I was seventeen," says the suspect. "Next year I''ll turn twenty." Your partner thinks it''s nonsense. You realize it''s true. When is his birthday, and what''s today''s date?'
+  answer: His birthday is December 31, and today is January 1. On December 30 he was 17, he turned 18 on December 31, he'll turn 19 this December and 20 next December.
+- id: F15
+  title: The Missing Dollar
+  text: Three plumbers split a $30 motel room, $10 each. The manager realizes the room costs $25 and sends the bellhop with five $1 bills. The bellhop keeps $2 and gives each plumber $1 back. So each plumber paid $9 (27 in total), plus the bellhop's $2 makes $29. Where's the missing dollar?
+  answer: There's no missing dollar. The $27 the plumbers paid includes the bellhop's $2. $25 for the room plus $2 for the bellhop is $27. Adding the $2 to the $27 counts it twice.
+- id: F16
+  title: Two Attendants
+  text: Two restroom doors. One leads to a spotless restroom, the other to the one that's been OUT OF ORDER since 1987. Each door has an attendant. One always lies and one always tells the truth, and you don't know which is which. You get one question to one attendant. What do you ask?
+  answer: Ask either one, "Which door would the other attendant say is the clean one?" and then take the other door. Either way, the answer points to the wrong door.
+- id: F17
+  title: Three Switches
+  text: Outside the restroom are three light switches. Only one controls the bulb inside, and the door is closed. You may flip switches as much as you like, but you may open the door only once. How do you find the right switch?
+  answer: Turn on switch 1 and wait ten minutes. Turn it off, turn on switch 2 and open the door. If the bulb is on, it's switch 2. If it's off but warm, it's switch 1. If it's off and cold, it's switch 3.
+- id: F18
+  title: Light Reading
+  text: '"Where was I between 3:00 and 3:20? In the restroom, reading," says the suspect. "I finished War and Peace. The whole thing. Great ending." Your copy of War and Peace has 1,225 pages.'
+  answer: Nobody reads 1,225 pages in twenty minutes, even in the restroom. That's about one page a second. He wasn't in there reading. He was somewhere else.

@@ -47,7 +47,7 @@
 }
 #let roll(h: 12pt, on: true, dark: false) = {
   let svg = if dark {
-    if on { roll-svg("#ffffff", "#ffffff", "#111111") } else { roll-svg("none", "#777777", "none") }
+    if on { roll-svg("#ffffff", "#111111", "#111111") } else { roll-svg("none", "#777777", "none") }
   } else {
     if on { roll-svg("#ffffff", "#111111", "#111111") } else { roll-svg("none", "#bbbbbb", "none") }
   }
@@ -60,9 +60,9 @@
 #let level-name(n) = if n == 1 { "Quick Visit" } else if n == 2 { "Settle In" } else if n == 3 { "Cancel Your Plans" } else { "Legs Officially Asleep" }
 
 // ── Small helpers ────────────────────────────────────────────
-#let label(t, size: 10pt, fill: ink, tracking: 0.06em) = text(font: f-label, size: size, fill: fill, tracking: tracking, t)
+#let tag(t, size: 10pt, fill: ink, tracking: 0.06em) = text(font: f-label, size: size, fill: fill, tracking: tracking, t)
 #let mono(t, size: 8.5pt, fill: ink) = text(font: f-mono, size: size, fill: fill, t)
-#let checkbox(t) = box[#box(width: 8pt, height: 8pt, stroke: 0.8pt + ink, baseline: 1pt) #h(3pt) #label(t, size: 10pt)]
+#let checkbox(t) = box[#box(width: 8pt, height: 8pt, stroke: 0.8pt + ink, baseline: 1pt) #h(3pt) #tag(t, size: 10pt)]
 
 #let ruled-lines(gap: 21pt, color: gray-3) = tiling(size: (20pt, gap))[
   #place(bottom, line(length: 20pt, stroke: 0.5pt + color))
@@ -79,7 +79,7 @@
 #let hint-flip(c) = align(center, rotate(180deg, reflow: true,
   block(width: 100%, inset: (y: 2pt))[
     #set par(justify: false)
-    #label("HINT", size: 9pt, fill: gray-1) #h(4pt) #text(font: f-body, size: 9.5pt, style: "italic", fill: gray-1, md(c.hint))
+    #tag("HINT", size: 9pt, fill: gray-1) #h(4pt) #text(font: f-body, size: 9.5pt, style: "italic", fill: gray-1, md(c.hint))
   ]))
 
 #let verdict-row = {
@@ -89,13 +89,13 @@
 
 // ── Evidence blocks ──────────────────────────────────────────
 #let statement-A(s) = block(width: 100%, breakable: false, inset: (left: 9pt, y: 1pt), stroke: (left: 2.2pt + ink), spacing: 9pt)[
-  #label(upper(s.name), size: 12.5pt)
+  #tag(upper(s.name), size: 12.5pt)
   #if "role" in s and s.role != none { h(4pt); mono(upper(s.role), size: 7pt, fill: gray-1) }
   #v(-6pt)
   #text(size: 10.5pt)["#md(s.says)"]
   #if "note" in s and s.note != none {
     v(-5pt)
-    block(text(font: f-mono, size: 7.6pt, fill: gray-1)[▸ #md(s.note)])
+    block(text(font: f-mono, size: 8pt, fill: gray-1)[» #md(s.note)])
   }
 ]
 
@@ -119,12 +119,12 @@
     block(width: 26pt, height: 26pt, fill: ink, align(center + horizon, text(font: f-display, size: 15pt, fill: white, str(i + 1)))),
     [
       #text(font: f-display, size: 13pt, upper(s.name))
-      #if "role" in s and s.role != none { h(3pt); label(upper(s.role), size: 9pt, fill: gray-1) }
+      #if "role" in s and s.role != none { h(3pt); tag(upper(s.role), size: 9pt, fill: gray-1) }
       #v(-6pt)
       #text(size: 10.5pt)["#md(s.says)"]
       #if "note" in s and s.note != none {
         v(-5pt)
-        text(font: f-mono, size: 7.6pt, fill: gray-1)[▸ #md(s.note)]
+        text(font: f-mono, size: 8pt, fill: gray-1)[» #md(s.note)]
       }
     ])
 ]
@@ -132,7 +132,7 @@
 #let section-head(t) = context {
   let st = style.get()
   if st == "A" {
-    block(spacing: 8pt)[#label(t, size: 13pt, tracking: 0.12em) #box(width: 1fr, baseline: -3pt, line(length: 100%, stroke: 0.6pt + ink))]
+    block(spacing: 8pt)[#tag(t, size: 13pt, tracking: 0.12em) #box(width: 1fr, baseline: -3pt, line(length: 100%, stroke: 0.6pt + ink))]
   } else if st == "B" {
     block(spacing: 8pt)[#text(font: f-mono, weight: "bold", size: 9pt, tracking: 0.08em, upper(t)) #box(width: 1fr, baseline: -2.5pt, line(length: 100%, stroke: (paint: ink, thickness: 0.6pt, dash: "dashed")))]
   } else {
@@ -145,19 +145,19 @@
   let ncol = e.header.len()
   set par(justify: false)
   table(
-    columns: if ncol == 2 { (1fr, 1fr) } else if ncol == 3 { (auto, 1fr, 1.6fr) } else { (1.25fr, auto, auto, 1.7fr) },
+    columns: if ncol == 2 { (1fr, 1fr) } else if ncol == 3 { (auto, 1fr, 1.6fr) } else if ncol == 4 { (1.25fr, auto, auto, 1.7fr) } else { (1.9fr, auto, auto, auto, 1.5fr) },
     stroke: (x, y) => (bottom: if y == 0 { 1pt + ink } else { 0.4pt + gray-3 }),
-    inset: (x: 4pt, y: 4.2pt),
+    inset: (x: 4pt, y: if ncol >= 3 and e.rows.flatten().any(c => c == " ") { 8.5pt } else { 4.2pt }),
     align: left + horizon,
     fill: (x, y) => if y == 0 { ink } else if calc.even(y) { gray-4 } else { none },
     ..e.header.map(h => text(font: f-label, size: 10.5pt, fill: white, tracking: 0.06em, upper(h))),
-    ..e.rows.flatten().map(c => text(font: f-mono, size: 8.4pt, md(c))),
+    ..e.rows.flatten().map(c => text(font: f-mono, size: 8.4pt, hyphenate: false, md(c))),
   )
 }
 
 #let render-note(e) = {
   block(width: 100%, breakable: false, inset: 12pt, stroke: (paint: ink, thickness: 1pt, dash: "loosely-dashed"), radius: 2pt, spacing: 12pt)[
-    #label(upper(e.at("title", default: "The note")), size: 10pt, fill: gray-1)
+    #tag(upper(e.at("title", default: "The note")), size: 10pt, fill: gray-1)
     #v(-2pt)
     #set par(justify: false, leading: 0.9em)
     #text(font: f-mono, size: 12.5pt, weight: "bold", tracking: 0.04em, e.text)
@@ -168,7 +168,7 @@
   section-head("GROUP CHAT, SELECTED MESSAGES")
   for it in e.items {
     block(breakable: false, spacing: 9pt)[
-      #label(upper(it.name), size: 11.5pt)
+      #tag(upper(it.name), size: 11.5pt)
       #v(-5pt)
       #for m in it.msgs {
         block(spacing: 4pt, inset: (x: 8pt, y: 5pt), radius: 7pt, fill: gray-4, stroke: 0.4pt + gray-3, text(size: 10.2pt, md(m)))
@@ -179,7 +179,7 @@
 
 #let render-poem(e) = {
   block(width: 100%, inset: (x: 16pt, y: 12pt), stroke: (left: 1pt + ink, right: 1pt + ink), spacing: 12pt)[
-    #label(upper(e.title), size: 10pt, fill: gray-1)
+    #tag(upper(e.title), size: 10pt, fill: gray-1)
     #v(-2pt)
     #set par(justify: false, leading: 0.62em)
     #for l in e.lines { block(spacing: 5.5pt, text(size: 11.5pt, style: "italic", l)) }
@@ -218,11 +218,11 @@
   let cell = if n <= 3 { 22pt } else if n == 4 { 20pt } else { 17pt }
   let head-h = if n <= 4 { 62pt } else { 70pt }
   let lab-w = if n <= 4 { 70pt } else { 64pt }
-  let vhead(t) = box(height: head-h, width: cell, align(center + bottom, rotate(-90deg, reflow: true, text(font: f-mono, size: 7.6pt, weight: "bold", t))))
+  let vhead(t) = box(height: head-h, width: cell, align(center + bottom, rotate(-90deg, reflow: true, text(font: f-mono, size: if t.len() <= 2 { 9.5pt } else { 7.6pt }, weight: "bold", t))))
   let hlab(t) = box(width: lab-w, height: cell, align(right + horizon, pad(right: 4pt, text(font: f-mono, size: 7.6pt, weight: "bold", t))))
   let empty = box(width: cell, height: cell, stroke: 0.5pt + ink)
-  let catlab-top(t) = box(width: n * cell, align(center, label(upper(t), size: 10pt)))
-  let catlab-side(t) = box(height: n * cell, width: 14pt, align(center + horizon, rotate(-90deg, reflow: true, label(upper(t), size: 10pt))))
+  let catlab-top(t) = box(width: n * cell, align(center, tag(upper(t), size: 10pt)))
+  let catlab-side(t) = box(height: n * cell, width: 14pt, align(center + horizon, rotate(-90deg, reflow: true, tag(upper(t), size: 10pt))))
   let block-of(k) = box(stroke: 1.4pt + ink, grid(columns: n, ..range(n * n).map(_ => empty)))
   align(center, grid(
     columns: (14pt, lab-w, n * cell, n * cell),
@@ -243,11 +243,11 @@
     let y = -calc.sin(ang) * (r + 22pt)
     place(center + horizon, dx: x, dy: y, box(width: 40pt, height: 26pt, radius: 4pt, stroke: 0.9pt + ink, fill: white, align(center + horizon, stack(spacing: 2pt, text(font: f-display, size: 12pt, str(i)), text(font: f-mono, size: 6pt, lbl)))))
   }
-  align(center, box(width: 240pt, height: 220pt, {
+  align(center, box(width: 240pt, height: 228pt, {
     place(center + horizon, circle(radius: r, stroke: 1.4pt + ink, fill: gray-4))
-    place(center + horizon, label("TABLE", size: 12pt, fill: gray-2))
+    place(center + horizon, tag("TABLE", size: 12pt, fill: gray-2))
     for i in range(1, 7) { seat(i, if i == 1 { "HOSTESS" } else { "" }) }
-    place(top + center, dy: -2pt, mono("WINDOW", size: 7pt, fill: gray-1))
+    place(bottom + center, dy: 4pt, box(fill: ink, inset: (x: 10pt, y: 3pt), text(font: f-label, size: 9pt, fill: white, tracking: 0.15em)[SIDEBOARD]))
   }))
 }
 
@@ -277,7 +277,7 @@
     else if e.type == "keyboard" { render-keyboard() }
     else if e.type == "keypad" { render-keypad() }
     else if e.type == "grid" { section-head("THE GRID"); render-grid(e) }
-    else if e.type == "seating" { section-head("THE SEATING PLAN"); render-seating(e) }
+    else if e.type == "seating" { section-head("THE SEATING PLAN"); render-seating(e); v(14pt) }
   }
 }
 
@@ -286,7 +286,7 @@
   let st = style.get()
   if st == "A" {
     block(width: 100%, fill: ink, inset: (x: 11pt, y: 9pt), spacing: 10pt, breakable: false)[
-      #label("THE QUESTION", size: 10pt, fill: gray-3, tracking: 0.14em)
+      #tag("THE QUESTION", size: 10pt, fill: gray-3, tracking: 0.14em)
       #v(-6pt)
       #text(size: 12.5pt, fill: white, weight: "semibold", md(c.question))
     ]
@@ -308,7 +308,7 @@
 
 #let verdict-area(min: 60pt) = context {
   let st = style.get()
-  let head = if st == "B" { text(font: f-mono, weight: "bold", size: 8pt, tracking: 0.1em)[DETECTIVE'S CONCLUSION] } else { label("YOUR VERDICT", size: 11pt, tracking: 0.12em) }
+  let head = if st == "B" { text(font: f-mono, weight: "bold", size: 8pt, tracking: 0.1em)[DETECTIVE'S CONCLUSION] } else { tag("YOUR VERDICT", size: 11pt, tracking: 0.12em) }
   block(width: 100%, height: 1fr, spacing: 6pt)[
     #head
     #v(-4pt)
@@ -323,13 +323,13 @@
   bleed-band(1.32in)
   block(height: 1.32in, width: 100%, inset: (top: 0pt), spacing: 0pt, {
     grid(columns: (1fr, auto), align: (left + top, right + top),
-      [#label("CASE FILE", size: 12pt, fill: gray-3, tracking: 0.3em)
+      [#tag("CASE FILE", size: 12pt, fill: gray-3, tracking: 0.3em)
        #v(-14pt)
        #text(font: f-display, size: 46pt, fill: white, top-edge: "cap-height", bottom-edge: "baseline")[No. #case-number(c.n)]],
       [#v(4pt)
        #rolls(rl, h: 15pt, dark: true, total: calc.max(rl, 3))
        #v(-6pt)
-       #label(upper(level-name(rl)), size: 10pt, fill: gray-3, tracking: 0.14em)])
+       #tag(upper(level-name(rl)), size: 10pt, fill: gray-3, tracking: 0.14em)])
   })
   v(12pt)
   block(spacing: 5pt, text(font: f-display, size: 25pt, hyphenate: false, upper(c.title)))
@@ -370,13 +370,13 @@
 #let header-C(c, rl) = context {
   let even = calc.even(here().page())
   let lm = if even { m-outside } else { m-inside }
-  place(top + left, dx: -lm - 10pt, dy: -m-top + 0.42in, rotate(-3deg, tape(page-w + 20pt, txt: "CRIME SCENE  ·  DO NOT FLUSH", h: 18pt)))
+  place(top + left, dx: -lm - 10pt, dy: -m-top + 0.56in, rotate(-3deg, tape(page-w + 20pt, txt: "CRIME SCENE  ·  DO NOT FLUSH", h: 18pt)))
   v(0.52in)
   align(center)[
     #rolls(rl, h: 13pt, total: calc.max(rl, 3))
     #v(-4pt)
     #v(-2pt)
-    #label("CASE No. " + case-number(c.n) + "  ·  " + upper(level-name(rl)), size: 11pt, tracking: 0.2em, fill: gray-1)
+    #tag("CASE No. " + case-number(c.n) + "  ·  " + upper(level-name(rl)), size: 11pt, tracking: 0.2em, fill: gray-1)
     #v(-2pt)
     #block(spacing: 8pt, text(font: f-display, size: 27pt, hyphenate: false, upper(c.title)))
     #grid(columns: (1fr, auto, 1fr), column-gutter: 6pt, align: horizon,
@@ -388,7 +388,7 @@
 #let notes-fill() = context {
   let st = style.get()
   block(width: 100%, height: 1fr, spacing: 8pt)[
-    #if st == "B" { text(font: f-mono, weight: "bold", size: 8pt, tracking: 0.1em)[INVESTIGATOR'S NOTES] } else { label("DETECTIVE'S NOTES", size: 10.5pt, tracking: 0.12em, fill: gray-1) }
+    #if st == "B" { text(font: f-mono, weight: "bold", size: 8pt, tracking: 0.1em)[INVESTIGATOR'S NOTES] } else { tag("DETECTIVE'S NOTES", size: 10.5pt, tracking: 0.12em, fill: gray-1) }
     #v(-4pt)
     #block(width: 100%, height: 1fr, fill: ruled-lines())
   ]
@@ -400,6 +400,7 @@
 #let case-spread(c, rl) = {
   pagebreak(to: "even", weak: true)
   current-case.update(c)
+  [#metadata(c.n) #label("case-" + str(c.n))]
   context {
     let st = style.get()
     if st == "A" { header-A(c, rl) } else if st == "B" { header-B(c, rl) } else { header-C(c, rl) }
@@ -425,4 +426,5 @@
   verdict-row
   v(6pt)
   hint-flip(c)
+  [#metadata(c.n) #label("case-end-" + str(c.n))]
 }
