@@ -1,0 +1,453 @@
+# PART THREE — CANCEL YOUR PLANS (3 rolls) + FINALE (4 rolls)
+- n: 37
+  title: The Punch Line
+  kind: story
+  location: Hollis & Grant law firm, holiday party
+  time: Friday, 7:00 to 10:00 p.m.
+  intro: |-
+    The Hollis & Grant holiday party will be talked about for generations. At 7:00 p.m. the punch bowl was set out: cranberry punch with a big decorative ring of ice floating in the middle, frozen in a bundt pan with sugared cranberries inside. By 9:00, eleven of the firm's lawyers were fighting over the building's four bathrooms. Someone had dosed the punch with an industrial-strength laxative.
+
+    The caterer mixed the punch in front of three witnesses, and a sample taken at 7:00 is perfectly clean. A sample from the bottom of the bowl at 9:30 is loaded with the stuff.
+
+    Strangest of all, the earliest drinkers were completely fine. The later drinkers were not. The longer the party went on, the worse the punch got.
+  evidence:
+    - type: statements
+      items:
+        - name: Dana Grant
+          role: senior associate
+          says: I made the ice ring myself last night as a little gift for everyone. I was first in line at 7:05 and had two glasses, and I feel fantastic. I left at 7:30. My cat needed me.
+          note: Last week Dana was passed over for partner. Eleven lawyers voted against her.
+        - name: Neil Hollis
+          role: junior partner
+          says: I had one glass at about nine. One! I'm speaking to you through a bathroom door, so you'll have to take my word for it.
+        - name: Phil Abernathy
+          role: caterer
+          says: I mixed the punch myself in front of witnesses and set it out at seven. Nobody touched that bowl before then. I was far too busy to drink any.
+        - name: Rhonda Diaz
+          role: IT department
+          says: I didn't touch the punch. Espresso all night. Six shots. I feel like I can see sound.
+  question: Who spiked the punch, and how did they stay perfectly healthy?
+  hint: What was in the bowl at 9:30 that wasn't really in it at 7:00?
+  answer: Dana Grant (the laxative was frozen inside the ice ring)
+  solution: |-
+    The punch tested clean at 7:00 because the laxative wasn't in the punch at all. It was frozen inside Dana's homemade ice ring. As the ring melted, more and more of the drug leaked into the bowl, which is why the punch got worse as the night went on and only the later drinkers fell ill. Dana made a show of being first in line at 7:05, while the ring was still frozen solid, then left at 7:30 before anyone noticed. All eleven lawyers who voted against her made partner of the third-floor restroom instead.
+
+- n: 38
+  title: The Riverside Roar
+  kind: story
+  location: Riverside Stadium, trophy room
+  time: Sunday, 1:15 p.m.
+  intro: |-
+    During Sunday's game, someone walked into the Riverside Stadium trophy room and walked out with the 1987 Championship Cup, the only trophy the Porcelain Falls Pelicans have ever won.
+
+    Everyone in town knows Riverside Stadium for one other thing: its restrooms. After the Great Halftime Backup of 1998, the city put Typhoon 3000 industrial flush valves in every stall. They exist nowhere else in Porcelain Falls; the council banned them everywhere else after the pigeon incident. Each flush begins as a rushing hiss that climbs higher and higher, like a jet taking off inside a tin drum, then ends in a deep, hollow metallic BOOM. Fans call it the Riverside Roar. You've heard it once and you'll never forget it.
+
+    Three people with grudges against the team say they were nowhere near the stadium at 1:15. Each of them, very conveniently, left a voicemail for someone at exactly that time.
+  evidence:
+    - type: statements
+      items:
+        - name: Lyle Banks
+          role: fired equipment manager
+          says: Hey, it's me. I'm down at the harbor fishing. Nothing's biting. Call me back.
+          note: In the background, gulls crying, water slapping against a hull and the long, low blast of a ship's horn.
+        - name: Tamara Voss
+          role: the team owner's ex-wife
+          says: Hi, darling. I'm home all day with a migraine, so don't call. Text.
+          note: In the background, a TV game show. Applause. Someone has just won a jet ski.
+        - name: Kenny Oduya
+          role: former team mascot
+          says: Yo, it's Kenny. I'm at my mom's place in Eastfield all day. Call me back, okay?
+          note: In the background, muffled voices, then a rushing hiss that rises higher and higher and ends in a hollow metallic thud that makes your phone speaker rattle.
+  question: Who stole the Championship Cup?
+  hint: Listen to the backgrounds, not the words.
+  answer: Kenny Oduya
+  solution: |-
+    The Typhoon 3000 exists only at Riverside Stadium, and it makes a sound you can't mistake: a rushing hiss that climbs higher and higher, then a hollow metallic BOOM. That's exactly what's in the background of Kenny's voicemail. He wasn't at his mother's in Eastfield. He called from a stadium restroom, a short walk from the trophy room. The cup was hidden inside his old mascot costume: a seven-foot pelican.
+
+- n: 39
+  title: Wrong Number
+  kind: cipher
+  location: The last payphone, outside Dino's Car Wash
+  time: Monday, 8:00 a.m.
+  intro: |-
+    Porcelain Falls has exactly one working payphone left, outside Dino's Car Wash. A stolen-car ring has been using it to leave messages. This morning you found a string of numbers scratched into the paint of the phone box, signed with a tiny drawing of a toilet.
+
+    You study the phone's old keypad. Each number key also carries letters: 2 has ABC, 3 has DEF, and so on. Back before smartphones, you typed a text by pressing a key once for its first letter, twice for its second and three times for its third.
+
+    You remember being fourteen and texting your crush "HEY" by pressing 44, 33, 999. It took four minutes. She didn't reply.
+  evidence:
+    - type: note
+      title: Scratched into the phone box
+      text: 666 555 3 / 6 444 555 555 / 333 777 444 3 2 999
+    - type: keypad
+  question: Where and when is the gang's next handoff?
+  hint: The key tells you which letters. The number of presses tells you which letter.
+  answer: The Old Mill, on Friday
+  solution: |-
+    Each group of digits is one letter. The digit tells you the key, and the number of presses tells you the position on that key. 666 is the third letter on 6, O. 555 is the third letter on 5, L. A single 3 is the first letter on 3, D. Keep going and the message reads: OLD MILL FRIDAY. On Friday you're waiting at the Old Mill with six patrol cars. The gang turns up in a stolen limousine and insists it's "a rental."
+
+- n: 40
+  title: The 5:40 Express
+  kind: story
+  location: Station Street, near Central Station
+  time: Wednesday, 6:10 p.m.
+  intro: |-
+    At 6:10 p.m. Ambrose Kettle's antique shop on Station Street was robbed. The thief smashed the case holding a jeweled egg and ran out into the rush-hour crowd. Ambrose caught only a glimpse: average height, gray coat, carrying an umbrella.
+
+    Three people who match the description say they were on trains at 6:10, pulling into Central Station just in time to hear the alarms. Each one tells you which train they took and where they boarded. The evening timetable for the Riverside Line hangs on the station wall. A dash means the train doesn't stop there.
+  evidence:
+    - type: table
+      title: Riverside Line, evening timetable
+      header: [Station, "5:30 Local", "5:40 Express", "5:50 Local"]
+      rows:
+        - ["Northgate", "5:30", "5:40", "5:50"]
+        - ["Millbrook", "5:42", "—", "6:02"]
+        - ["Ashford", "5:55", "5:58", "6:15"]
+        - ["Elm Park", "6:06", "—", "6:26"]
+        - ["Central", "6:15", "6:12", "6:35"]
+    - type: statements
+      items:
+        - name: Vera Lindqvist
+          says: I got on the 5:30 Local at Ashford and pulled into Central at 6:15. I heard the alarm on my way out of the station.
+        - name: Hugo Brandt
+          says: I caught the 5:40 Express at Millbrook, like every Wednesday. Got into Central at 6:12 and walked straight out into the chaos.
+        - name: Celia Moss
+          says: I took the 5:50 Local all the way from Northgate. Long, boring ride. I got in at about 6:35.
+  question: Whose train story is impossible?
+  hint: Trace each journey on the timetable, line by line.
+  answer: Hugo Brandt
+  solution: |-
+    Vera's trip checks out: the 5:30 Local leaves Ashford at 5:55 and reaches Central at 6:15, so she was on board at 6:10. Celia's trip checks out too: the 5:50 Local leaves Northgate at 5:50 and reaches Central at 6:35. But the 5:40 Express doesn't stop at Millbrook. The timetable shows a dash. Hugo couldn't have boarded it there "like every Wednesday." He was in Station Street at 6:10 with an umbrella and a jeweled egg. Commuters, take note: always check the timetable before building an alibi on it.
+
+- n: 41
+  title: The Golden Throne
+  kind: story
+  location: The penthouse, Grandview Towers
+  time: Saturday morning
+  intro: |-
+    Reclusive billionaire Cornelius Vane keeps exactly one thing in his penthouse safe: a gold-plated toilet seat, a gift from a foreign prince, valued at $1.2 million. This morning the safe stood open and the seat was gone. Only five people know the combination, so one of the five is the thief.
+
+    Cornelius's head of security, a gloomy woman named Brooke, put all five through a lie detector. The machine is having a bad day and won't say who lied, but Brooke is certain of two facts:
+
+    _Exactly two of the five statements are lies, and the thief is one of the two liars._
+  evidence:
+    - type: statements
+      items:
+        - name: Archer
+          role: butler
+          says: The thief is either Delphine or Ezra.
+        - name: Beatriz
+          role: chef
+          says: Archer is telling the truth.
+        - name: Cosmo
+          role: driver
+          says: I'm not the thief.
+        - name: Delphine
+          role: personal secretary
+          says: Ezra is the thief.
+        - name: Ezra
+          role: nephew
+          says: Cosmo is lying.
+  question: Who stole the golden seat?
+  hint: Archer and Beatriz stand or fall together. Cosmo and Ezra can't both be telling the truth.
+  answer: Delphine
+  solution: |-
+    Cosmo and Ezra contradict each other, so exactly one of them is lying. Archer and Beatriz are either both truthful or both lying. If they were both lying, that would be three lies with the one from Cosmo or Ezra, which is too many. So Archer and Beatriz are telling the truth, and the thief is Delphine or Ezra. That leaves exactly one more lie besides Cosmo's or Ezra's, and it has to be Delphine's. If Delphine is lying, Ezra isn't the thief, so the thief is Delphine. Cosmo really isn't the thief, so he's telling the truth and Ezra is the second liar. The seat was found in Delphine's gym bag. "It's very comfortable," she said.
+
+- n: 42
+  title: Locked From the Inside
+  kind: story
+  location: Ashcombe Hall, the guest bathroom
+  time: Saturday, 8:00 to 8:30 p.m.
+  intro: |-
+    At 8:00 p.m. Lady Margaret Ashcombe took off her diamond ring to wash her hands in the guest bathroom and left it on the edge of the sink. At 8:20 she remembered it and hurried back. The bathroom door was locked. She knocked. No answer. At 8:30 the butler came with the emergency key and opened the door. The room was empty and the ring was gone. The tiny window is painted shut. "A ghost!" gasps Lady Margaret.
+
+    You examine the door. It has an old-fashioned privacy knob: press the little button on the inside, pull the door shut behind you, and it stays locked. From outside, it opens only with the butler's emergency key.
+
+    The soap dish holds a bar of Lady Margaret's special soap, shipped from Finland. It smells so overwhelmingly of black licorice that your eyes water. "No one else in the county uses it," she says proudly. "Most people can't stand it." The hand towel beside the sink is still damp.
+
+    Three guests left the dining room between 8:00 and 8:20.
+  evidence:
+    - type: statements
+      items:
+        - name: Colonel Briggs
+          says: I stepped onto the porch to smoke a cigar from 8:00 to 8:15. Licorice? Have one.
+          note: He's chewing black licorice candy from a paper bag, and his breath smells of it. His hands smell only of cigar.
+        - name: Agnes Pryce
+          says: I went out to the terrace for some air at 8:05 and came back at 8:15. I haven't been near that bathroom all evening.
+          note: When she shakes your hand, it smells powerfully of black licorice.
+        - name: Rupert Ashcombe
+          role: nephew
+          says: I was carving the roast in front of everyone until 8:20, then I waited with Aunt Margaret outside that locked door.
+          note: Eight dinner guests confirm it.
+  question: Who took the ring, and how did the bathroom end up locked and empty?
+  hint: You don't have to be inside a room to lock it. And what do you do with your hands in a bathroom?
+  answer: Agnes Pryce
+  solution: |-
+    There was no ghost. The privacy lock can be set from inside and then the door pulled shut, so the thief simply pressed the button, stepped out and closed the door behind them. Anyone could leave a "locked from the inside" room that way. Who was in there? The thief washed their hands out of habit. The towel was still damp, and Lady Margaret's Finnish licorice soap is used by nobody else in the county. Agnes's hands reek of it, though she swears she never went near the bathroom. The Colonel smells of licorice too, but only his breath, from the candy. His hands smell of cigar. Rupert was in plain sight all along. The ring was found in Agnes's evening glove.
+
+- n: 43
+  title: Dinner for Six
+  kind: story
+  location: The Whitfield dining room
+  time: Saturday, 9:00 p.m.
+  intro: |-
+    Lady Whitfield's dinner parties are famous for two things: six guests at a round table and a power cut every time the dishwasher and the oven run together. Tonight, at 9:00, the lights went out for exactly ten seconds. When they came back, Lady Whitfield's ruby necklace was missing from its open velvet box on the sideboard.
+
+    The sideboard stands directly behind seat 4. In ten seconds of total darkness, only the person in seat 4 could have turned around, grabbed it and sat back down.
+
+    Unfortunately, the place cards were cleared away with the soup bowls, and every guest now claims to have been "somewhere else, darling." The seats are numbered 1 to 6 clockwise, and the hostess always sits in seat 1. Lady Whitfield's maid, who served dinner, remembers a few details.
+  clues:
+    - The Baron sat directly across the table from the Countess.
+    - The Doctor sat right next to the hostess.
+    - Ellis didn't sit next to the Doctor.
+    - Fitz sat in an odd-numbered seat.
+    - The Countess's seat number was higher than the Baron's.
+    - Fitz sat right next to the Baron.
+  evidence:
+    - type: seating
+    - type: table
+      title: The guests
+      header: [Guest, Seat]
+      rows:
+        - ["Lady Whitfield (hostess)", "1"]
+        - ["The Baron", " "]
+        - ["The Countess", " "]
+        - ["The Doctor", " "]
+        - ["Ellis", " "]
+        - ["Fitz", " "]
+  question: Who sat in seat 4 and took the necklace?
+  hint: Across the table means seats 1 & 4, 2 & 5, or 3 & 6. Try both possible places for the Baron.
+  answer: Ellis
+  solution: |-
+    Seats directly across from each other are 1 and 4, 2 and 5, and 3 and 6. The Baron and the Countess face each other with the Countess in the higher seat, so they're in 2 and 5 or in 3 and 6. Fitz is in an odd seat next to the Baron. If the Baron were in 3, Fitz would need seat 5, which isn't next to 3, so that fails. So the Baron is in 2, the Countess in 5 and Fitz in 3. The Doctor sits next to the hostess, in seat 2 or 6, and 2 is taken, so the Doctor is in 6. That leaves seat 4 for Ellis, who sits next to Fitz and the Countess but not the Doctor. The ruby necklace was in Ellis's napkin, folded into a swan.
+
+- n: 44
+  title: Five Toilets at the Fair
+  kind: grid
+  location: Porcelain Falls County Fair
+  time: Saturday, 2:00 p.m.
+  intro: |-
+    At the County Fair, five portable toilets stand in a row, numbered 1 to 5 from left to right. At 2:00 p.m., all five were occupied. At 2:05 a pickpocket's stash (seven wallets and a prize-winning zucchini) was found dumped in Toilet 3.
+
+    Each of the five fairgoers went in holding a different snack. The line attendant, a teenager named Dustin who is paid in corn dogs, remembers more than you'd expect. "Immediately to the right of" means the next toilet up in number.
+  clues:
+    - The turkey leg eater was in the toilet immediately to the right of Clem's.
+    - Abe was in the toilet immediately to the right of the lemonade drinker's.
+    - Birdie didn't have the funnel cake.
+    - The corn dog eater was in a higher-numbered toilet than Clem.
+    - Clem was in a higher-numbered toilet than Earl.
+    - Earl was in a higher-numbered toilet than Birdie.
+  evidence:
+    - type: grid
+      people: [Abe, Birdie, Clem, Dottie, Earl]
+      cats:
+        - name: Snack
+          values: [Corn dog, Funnel cake, Cotton candy, Lemonade, Turkey leg]
+        - name: Toilet
+          values: ["1", "2", "3", "4", "5"]
+  question: Who was in Toilet 3, and what were they holding?
+  hint: Clues 5 and 6 put three people in order. Then ask where there's room for both the turkey leg and the corn dog to Clem's right.
+  answer: Clem, with the lemonade
+  solution: |-
+    By clues 5 and 6, Birdie, Earl and Clem are in that order from left to right, so Clem is in Toilet 3 or higher. Both the turkey leg (right next to Clem) and the corn dog (somewhere past Clem) need toilets to Clem's right. If Clem were in 4 there would be only one toilet left, so Clem is in 3, the turkey leg is in 4 and the corn dog is in 5. Birdie and Earl take 1 and 2, in that order. Abe and Dottie are in 4 and 5. If Abe were in 5, the lemonade would be in 4, but 4 has the turkey leg. So Abe is in 4 with the turkey leg, the lemonade is Clem's in 3, and Dottie has the corn dog in 5. Birdie skipped the funnel cake, so she has cotton candy and Earl has the funnel cake. Clem was also holding seven wallets.
+
+- n: 45
+  title: Written in Steam
+  kind: story
+  location: Room 808, The Marlowe Hotel
+  time: Saturday, 9:00 a.m.
+  intro: |-
+    The three members of the rock band The Plungers share Room 808 at the Marlowe Hotel while on tour. Last night the hotel's jewelry boutique was robbed, and police got an anonymous tip that the loot was headed for a locker at the bus station.
+
+    This morning a housekeeper ran the hot shower to clean the tub. As the mirror fogged up, a message appeared, traced earlier by someone's finger: _LOCKER B-14. 3 AM._ The housekeeper had polished that mirror at 2:00 p.m. yesterday, just after the band checked in.
+
+    The letters are written very high, near the top of the mirror, more than seven feet off the floor. On the closed lid of the toilet, right under the mirror, you find a faint dusty sneaker print, size 7, with a star-shaped pattern on the sole.
+
+    The band's official merch includes star-soled sneakers. Each member owns a pair in their own size.
+  evidence:
+    - type: statements
+      items:
+        - name: Jax
+          role: bass, 6 ft 5 in, shoe size 13
+          says: Obviously someone's framing me. I'm the only one tall enough to reach that high. But I didn't write it, and I'd never write a B that sloppy.
+        - name: Ricky
+          role: drums, 5 ft 4 in, shoe size 7
+          says: Don't look at me. I couldn't reach that high if I stood on Jax's shoulders.
+          note: His star-soled sneakers are scuffed and dusty.
+        - name: Mona
+          role: vocals, 5 ft 9 in, shoe size 7
+          says: I was asleep from midnight with earplugs in. These two snore in harmony.
+          note: Her star-soled sneakers are still in their box, tags on, never worn.
+  question: Who wrote the message on the mirror?
+  hint: The height of the writing is a trick. How else could someone reach the top of that mirror?
+  answer: Ricky
+  solution: |-
+    The writing is placed high to frame Jax, the only one tall enough to reach it standing on the floor. But the dusty print on the toilet lid shows that someone stood on the lid to reach the top of the mirror. The print is a size 7 star sole. Ricky and Mona both wear size 7, but Mona's pair has never left its box. Ricky's are scuffed and dusty. Ricky climbed onto the toilet lid and wrote the message high up so suspicion would fall on Jax. Locker B-14 held the boutique's entire display of diamond earrings, wrapped in a drum towel.
+
+- n: 46
+  title: The Secret Santa Incident
+  kind: story
+  location: Mulberry Marketing, holiday party
+  time: Friday, 4:00 p.m.
+  intro: |-
+    The Mulberry Marketing Secret Santa went smoothly until the boss, Lee, unwrapped his gift: a gold-plated toilet brush with a card that read _"For the man who knows how to clean up a mess. Finally."_ Lee is not laughing. HR wants a name.
+
+    Five coworkers took part: Hal, Ivy, Jun, Kat and Lee. Each one gave exactly one gift and received exactly one, and nobody drew their own name. The five gifts were the toilet brush, a mug, a pair of socks, a scented candle and a jigsaw puzzle. Everybody tore off the tags and threw them in the recycling, but the office gossip remembers a few things.
+  clues:
+    - Lee received the gold-plated toilet brush.
+    - Lee's own gift went to whoever gave the mug.
+    - Ivy gave the scented candle.
+    - Hal and Ivy drew each other's names.
+    - Kat received the socks.
+  evidence:
+    - type: table
+      title: Who gave what to whom
+      header: [Giver, Gift, Given to]
+      rows:
+        - ["Hal", " ", " "]
+        - ["Ivy", " ", " "]
+        - ["Jun", " ", " "]
+        - ["Kat", " ", " "]
+        - ["Lee", " ", " "]
+  question: Who gave the boss the toilet brush?
+  hint: Hal and Ivy are a closed loop. That leaves only two ways for Jun, Kat and Lee to swap gifts. Try both.
+  answer: Jun
+  solution: |-
+    Hal and Ivy gave to each other, so Jun, Kat and Lee gave to each other, in one of two loops. Loop 1: Jun gives to Kat, Kat to Lee, Lee to Jun. Then Kat gave the brush (to Lee), Lee's gift went to Jun so Jun gave the mug, and Kat's socks came from Jun. Jun can't give both a mug and socks, so Loop 1 fails. Loop 2: Jun gives to Lee, Lee to Kat, Kat to Jun. Then Jun gave Lee the brush, Lee's gift went to Kat so Kat gave the mug, and Lee gave Kat the socks. Ivy gave the candle, so Hal gave the puzzle. The brush came from Jun, who says he "meant it as a compliment."
+
+- n: 47
+  title: Heavy Lifting
+  kind: story
+  location: The Bellamy mansion, master bathroom
+  time: Thursday, 2:10 to 2:20 a.m.
+  intro: |-
+    Between 2:10 and 2:20 a.m., someone broke into the Bellamy mansion and emptied the wall safe hidden behind the medicine cabinet mirror in the master bathroom. The safe held exactly two things: a pair of gold bars weighing 25 pounds each.
+
+    In front of the sink, directly beneath the mirror, sits Mr. Bellamy's new smart bathroom scale. To open the safe you have to stand right on it. The scale records a weight whenever someone stands still on it for three seconds, and it keeps a log. Mr. Bellamy is very proud of the scale and very sad about the gold.
+
+    The log shows exactly one entry overnight: _2:14 A.M. — 212.4 LB._
+
+    Police files list three known safecrackers in the area. All three were picked up at dawn, and all three were weighed at the station.
+  evidence:
+    - type: table
+      title: Station weigh-in, 6:00 a.m.
+      header: [Suspect, Weight]
+      rows:
+        - ['"Big" Tony Marchetti', "212 lb"]
+        - ['"Slim" Jim Pettibone', "162 lb"]
+        - ['Vera "The Feather" Ruiz', "128 lb"]
+    - type: statements
+      items:
+        - name: Big Tony Marchetti
+          says: Sure, I weigh 212. So does a refrigerator. You gonna arrest a refrigerator?
+        - name: Slim Jim Pettibone
+          says: I was home asleep. Look at me, do I look strong enough to lug gold bars around?
+        - name: Vera Ruiz
+          says: That scale says 212. I'm 128 soaking wet. Next question.
+  question: Who cracked the Bellamy safe?
+  hint: What was the thief holding at 2:14?
+  answer: Slim Jim Pettibone
+  solution: |-
+    The scale logged 212.4 pounds at 2:14, in the middle of the burglary, but the thief wasn't standing on it empty-handed. To reach the safe you stand on the scale, and the thief was standing there holding the two gold bars: 2 × 25 = 50 pounds. 212 − 50 = 162 pounds, which is exactly Slim Jim. Big Tony's 212 is a red herring for anyone who stops at the first number. The bars were in Slim Jim's freezer, wrapped in a bag labeled PEAS.
+
+- n: 48
+  title: The Rolling Code
+  kind: cipher
+  location: Third stall, the Hotel Regency lobby restroom
+  time: Sunday, 10:30 a.m.
+  intro: |-
+    The Star of Porcelain Falls, a blue diamond the size of a gumball, disappeared from the Hotel Regency's jewelry exhibit last night. This morning the restroom attendant found a note taped under the toilet paper holder in the third stall. It's in code. At the top, in different handwriting, someone has scribbled the key: _COUNT THE ROLLS._
+
+    On the little shelf above the toilet sit three spare rolls of toilet paper, stacked in a neat pyramid. The attendant swears she stacks every stall exactly the same way.
+
+    Somewhere in that note is the diamond's hiding place, and the thief's partner is coming to collect it today.
+  evidence:
+    - type: note
+      title: Taped under the holder
+      text: WKH GLDPRQG LV LQ WKH OREEB ILVK WDQN
+    - type: alphabet
+  question: Where is the Star of Porcelain Falls?
+  hint: Count the rolls on the shelf. Then move every letter that many steps BACK in the alphabet.
+  answer: In the lobby fish tank
+  solution: |-
+    There are three rolls on the shelf, so every letter has been shifted three places forward in the alphabet: A became D, B became E, and so on. Shift each one three places back and W becomes T, K becomes H, H becomes E: THE DIAMOND IS IN THE LOBBY FISH TANK. Among the gravel in the lobby aquarium, beside a small plastic treasure chest, sits the Star of Porcelain Falls. The fish had been guarding it all night, poorly.
+
+- n: 49
+  title: The Double
+  kind: story
+  location: Marsh & Chao Gallery
+  time: Thursday, 8:15 p.m.
+  intro: |-
+    At 8:15 p.m. the Marsh & Chao Gallery was robbed of a small bronze sculpture called _Thinker on a Toilet_. Critics call it "a meditation on modern life." It's worth $300,000.
+
+    The gallery's two owners stand to collect the insurance. The night guard was on his rounds, and the cameras caught only a figure in a long coat.
+
+    At the station you interview co-owner Simon Marsh. While you talk, you notice he wears his watch on his right wrist. When you hand him his statement to sign, he grips the pen in his left hand and drags the side of his palm through the wet ink, smearing his own signature, the way left-handed writers often do.
+
+    Then you go and check his alibi.
+  evidence:
+    - type: statements
+      items:
+        - name: Simon Marsh
+          role: co-owner
+          says: I was at Chez Laurent from 7:30 to 9:30, alone at my usual table. Ask the maître d'.
+        - name: Marcel
+          role: maître d', Chez Laurent
+          says: Mr. Marsh? Yes, table six, the duck. A gentleman. He kept his hat and scarf on all evening, a little odd. He signed the bill with his right hand, with a big flourish. I remember because he tipped so well.
+        - name: Vivian Chao
+          role: co-owner
+          says: I was at home with my husband all evening. We watched a documentary about bees.
+          note: Her doorman confirms she came in at 6:00 and didn't leave.
+        - name: Ernie Pratt
+          role: night guard
+          says: I was on my rounds in the east wing. I didn't hear a thing.
+          note: The east-wing cameras show Ernie walking his rounds at 8:15.
+  question: What's wrong with Simon's alibi, and who is the thief?
+  hint: Compare the man you interviewed with the man at table six.
+  answer: Simon Marsh (he hired a double)
+  solution: |-
+    Simon is left-handed: he wears his watch on his right wrist, writes with his left hand and smears the ink as he goes. But the man at table six signed the bill with his right hand and kept his hat and scarf on all night so nobody would get a good look at his face. That wasn't Simon. It was a hired double, eating duck to give Simon an alibi while Simon stole his own sculpture for the insurance. Vivian and Ernie both check out. The double, an out-of-work actor, confessed within minutes. He had been paid in duck.
+
+- n: 50
+  title: The Royal Flush
+  kind: story
+  rolls: 4
+  location: Porcelain Falls Town Hall Museum
+  time: Saturday, 11:47 p.m.
+  intro: |-
+    The pride of Porcelain Falls is _The Throne_, the first flushing toilet in the county, installed in 1898 and plated in real gold by a very eccentric mayor. It stands in a locked glass case in the Town Hall Museum. At 11:47 last night, it was stolen. Yes, the whole thing.
+
+    Your final case. You collect the evidence:
+
+    _The security camera._ The thief walked through the museum doorway, where the 6-foot mark is painted on the frame. The top of the thief's hat passed just under the mark: the thief is between 5'10" and 6'0".
+
+    _The floor._ A muddy boot print by the case, size 11.
+
+    _The case._ The camera shows the thief holding a flashlight in the right hand and unscrewing the glass panel with a screwdriver in the left.
+
+    Five people had keys to the museum. Some of them may look familiar.
+  evidence:
+    - type: table
+      title: The keyholders
+      header: [Name, Height, Shoe, Hand, Alibi at 11:47]
+      rows:
+        - ["Mayor Gloria Stubbs", "5'6\"", "8", "Right", "None"]
+        - ["Felix Moon, curator", "5'10\"", "11", "Right", "None"]
+        - ["Bud Kowalczyk, janitor", "5'10\"", "11", "Left", "Bowling league, lane 6"]
+        - ["Wendell Pruitt, councilman", "5'11\"", "11", "Left", "None"]
+        - ["Rhoda Fink, treasurer", "5'9\"", "9", "Left", "None"]
+    - type: statements
+      items:
+        - name: Bud Kowalczyk
+          says: Lane 6, Strike Zone Lanes, until midnight. Ask anybody. Ask Murray. He's fine now.
+          note: Eleven bowlers confirm it.
+        - name: Wendell Pruitt
+          says: I've been a pillar of this community for twenty years. Someone once pushed me into a swimming pool, and I didn't even press charges.
+        - name: Felix Moon
+          says: I curated that toilet for thirty years. I would never.
+  question: Who stole The Throne?
+  hint: Take one clue at a time and cross out every keyholder who doesn't fit.
+  answer: Councilman Wendell Pruitt
+  solution: |-
+    Work through the evidence one clue at a time. Height between 5'10" and 6'0" rules out the Mayor (5'6") and Rhoda (5'9"). A size 11 boot leaves Felix, Bud and Wendell. The screwdriver in the left hand rules out Felix, who is right-handed. Bud is left-handed with size 11 feet, but he has an airtight alibi: eleven bowlers saw him on lane 6. That leaves Councilman Wendell Pruitt, whom you last saw being shoved into his own swimming pool back in Case 9. He planned to sell The Throne to a private collector and retire somewhere with no pools. Case closed, Detective. You may now flush.

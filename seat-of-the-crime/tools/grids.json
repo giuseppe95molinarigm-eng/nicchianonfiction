@@ -1,0 +1,94 @@
+{
+ "21": {
+  "clues": [
+   "The pickles thief works on a higher floor than Dmitri.",
+   "Alma works exactly one floor above the sushi thief.",
+   "Dmitri works on a higher floor than Alma.",
+   "The cheesecake thief works exactly one floor above Cleo."
+  ],
+  "target": {
+   "item": {
+    "Alma": "cheesecake",
+    "Boris": "pickles",
+    "Cleo": "sushi",
+    "Dmitri": "yogurt"
+   },
+   "floor": {
+    "Alma": 3,
+    "Boris": 5,
+    "Cleo": 2,
+    "Dmitri": 4
+   }
+  }
+ },
+ "27": {
+  "clues": [
+   "Dev gave exactly one star more than the Taco Loco reviewer.",
+   "The Golden Wok reviewer gave more stars than Ann.",
+   "The Taco Loco reviewer gave more stars than Cass.",
+   "The Luigi's reviewer gave exactly one star more than Dev."
+  ],
+  "target": {
+   "place": {
+    "Ann": "Taco Loco",
+    "Bo": "Luigi's",
+    "Cass": "The Grill",
+    "Dev": "Golden Wok"
+   },
+   "stars": {
+    "Ann": 3,
+    "Bo": 5,
+    "Cass": 2,
+    "Dev": 4
+   }
+  }
+ },
+ "34": {
+  "clues": [
+   "The MegaMart shopper bought exactly 12 more rolls than Uri.",
+   "Uri bought more rolls than the Pharmacy shopper.",
+   "The Bulk Barn shopper bought exactly 12 more rolls than Ruth.",
+   "The Pharmacy shopper bought more rolls than Tess."
+  ],
+  "target": {
+   "store": {
+    "Ruth": "Pharmacy",
+    "Sam": "MegaMart",
+    "Tess": "Corner Shop",
+    "Uri": "Bulk Barn"
+   },
+   "rolls": {
+    "Ruth": 24,
+    "Sam": 48,
+    "Tess": 12,
+    "Uri": 36
+   }
+  }
+ },
+ "44": {
+  "clues": [
+   "The turkey leg eater was in the toilet immediately to the right of Clem's.",
+   "Abe was in the toilet immediately to the right of the lemonade drinker's.",
+   "Birdie didn't have the funnel cake.",
+   "The corn dog eater was in a higher-numbered toilet than Clem.",
+   "Clem was in a higher-numbered toilet than Earl.",
+   "Earl was in a higher-numbered toilet than Birdie."
+  ],
+  "target": {
+   "snack": {
+    "Abe": "turkey leg",
+    "Birdie": "cotton candy",
+    "Clem": "lemonade",
+    "Dottie": "corn dog",
+    "Earl": "funnel cake"
+   },
+   "booth": {
+    "Abe": 4,
+    "Birdie": 1,
+    "Clem": 3,
+    "Dottie": 5,
+    "Earl": 2
+   }
+  }
+ }
+}

@@ -1,0 +1,536 @@
+# PART ONE — QUICK VISIT (1 roll)
+- n: 1
+  title: The Wrong Way Round
+  kind: story
+  location: Agatha Primm's house, Willow Lane
+  time: Thursday, 9:05 p.m.
+  intro: |-
+    Everyone in Porcelain Falls knows two things about Agatha Primm. She runs the toughest book club in the county, and she believes toilet paper must hang _over_ the roll, never under. She has ended friendships over less.
+
+    Tonight, during a heated debate about chapter twelve, her pearl necklace vanished from the jewelry box in her upstairs bedroom, right next door to the upstairs bathroom.
+
+    Between 8:00 and 9:00, exactly three guests went upstairs. Each one swears they only used the bathroom.
+
+    While you take notes, Agatha's nine-year-old grandson Milo tugs your sleeve. In a whisper, he confesses that at 7:55 he sneaked upstairs and flipped the bathroom roll so it hung _under_. "It was an experiment," he says. "Don't tell Grandma." He never touched it again, and he hasn't told anyone else.
+
+    You check the bathroom yourself. The roll is still hanging under.
+  evidence:
+    - type: statements
+      items:
+        - name: Bernard Wiles
+          role: retired dentist
+          says: I was in and out in three minutes. Lovely lavender soap. And Agatha, I'm sorry to be the one to tell you, but the paper was hanging the wrong way. I didn't fix it. I'm a guest.
+        - name: Celeste Varga
+          role: florist
+          says: I fixed my lipstick in the mirror and came straight back down. I didn't look at the toilet paper, darling. Who looks at the toilet paper?
+        - name: Harvey Nolan
+          role: insurance salesman
+          says: Used the facilities, washed up, came down. Everything was spotless, Aggie. Paper hanging over, just the way you like it.
+  question: Who never set foot in that bathroom and spent the time in Agatha's bedroom instead?
+  hint: Milo's little experiment is the whole case.
+  answer: Harvey Nolan
+  solution: |-
+    Milo flipped the roll to hang _under_ at 7:55, and it was still hanging under after 9:00. Anyone who really used the bathroom between 8:00 and 9:00 saw it hanging under. Bernard noticed, and Celeste admits she didn't look. Harvey described the paper hanging _over_. He knows Agatha's famous rule and guessed. He was never in the bathroom. He was next door, in the bedroom. The pearls turned up in his coat pocket.
+
+- n: 2
+  title: A Clear View
+  kind: story
+  location: Rosie's All-Night Diner, Route 9
+  time: Tuesday, 2:10 a.m.
+  intro: |-
+    At 2:10 a.m., while Rosie was in the storeroom counting ketchup bottles, someone emptied the cash register: $412 and a roll of quarters. Rosie leaves the register unlocked because, in her words, "Who robs a diner at two in the morning? Raccoons?"
+
+    Three other people were on the premises. The back door was bolted from the inside. The front door has a bell, and nobody heard it ring.
+
+    Before you take statements, you ask to use the restroom. It's a tiny room with one toilet, one flickering bulb and one small window made of thick, pebbled privacy glass, the bumpy kind that turns the outside world into blurry soup. A sticker on the frame reads: PAINTED SHUT 1987. DO NOT FORCE. You couldn't recognize your own mother through that glass.
+
+    You wash your hands with soap that smells faintly of pancakes and head back out to the counter.
+  evidence:
+    - type: statements
+      items:
+        - name: Earl Duffy
+          role: night cook
+          says: I was in the john when it happened. Looked out the little window and saw a guy in a red jacket hop the back fence and run for the bus stop. Tall guy. Mustache. Limping on his left leg.
+        - name: Lou Tran
+          role: dishwasher
+          says: I was out back by the dumpster on my break the whole time. Nobody came over that fence. Just a raccoon. Big one.
+        - name: Vince Moretti
+          role: trucker, booth four
+          says: I was asleep with my face in a plate of hash browns. Woke up when Rosie screamed. I don't remember anything after the second cup of coffee.
+  question: Whose story falls apart?
+  hint: Think about what can be seen through that restroom window.
+  answer: Earl Duffy, the night cook
+  solution: |-
+    The restroom window is thick, pebbled privacy glass that turns everything outside into a blur, and it has been painted shut since 1987. Nobody could see a red jacket through it, let alone a mustache and a limp on the left leg. Earl invented the man in the red jacket to send you running to the bus stop. The $412 was in a coffee can in the walk-in freezer, under a bag of frozen peas.
+
+- n: 3
+  title: The Kidnapping of Doughlores
+  kind: story
+  location: Fourth floor, Bixby & Bixby Accounting
+  time: Thursday, 3:15 p.m.
+  intro: |-
+    Gary from Payroll has kept his sourdough starter, Doughlores, alive for eleven years. He feeds her twice a day. He sings to her. At 3:15 this afternoon she vanished from the office fridge, jar and all, leaving behind a sticky ring and a note that says FREE HER.
+
+    Gary is taking it badly. He is lying face-down on the break room floor.
+
+    While he grieves, you study the bulletin board. Between a lost-glove notice and the chili cook-off sign-up sheet, one memo stands out:
+
+    _TO ALL STAFF: Effective Monday, the hand dryers in the fourth-floor restrooms have been removed due to "excessive noise complaints" and replaced with paper towel dispensers. Please do not flush paper towels. We know who you are. — Facilities_
+
+    Today is Thursday. Three coworkers were near the break room at 3:15 and could easily have slipped a jar into a bag.
+  evidence:
+    - type: statements
+      items:
+        - name: Janet Okafor
+          role: Accounts
+          says: At 3:15 I was on a call with a client in Conference Room B. Forty minutes about one missing receipt. The phone log will prove it.
+        - name: Derek Shaw
+          role: Sales
+          says: I was in the fourth-floor men's room. I had that hand dryer roaring for a solid minute. It's as loud as a jet engine, so I didn't hear a thing out here.
+        - name: Priscilla Hahn
+          role: Human Resources
+          says: I was at my desk writing a memo about people stealing food from the fridge. Yes, I see the irony.
+  question: Who kidnapped Doughlores?
+  hint: Read the memo again. What day is it?
+  answer: Derek Shaw
+  solution: |-
+    The fourth-floor hand dryers were removed on Monday and replaced with paper towels, and today is Thursday. There was no roaring hand dryer for Derek to use, so his alibi is invented. Doughlores turned up in his bottom desk drawer, well fed and slightly bubbly. Derek had entered the company bake-off and wanted the best starter in the building.
+
+- n: 4
+  title: Gnome Alone
+  kind: story
+  location: Primrose Street
+  time: Saturday, between noon and 3:00 p.m.
+  intro: |-
+    Sir Reginald, the most decorated garden gnome in Porcelain Falls (three blue ribbons and one honorable mention), was taken from Mrs. Fitch's front lawn sometime between noon and 3:00 p.m. All that's left is a gnome-shaped patch of dead grass, which Mrs. Fitch keeps calling "the crater."
+
+    Across the street stands a public bench facing her lawn. At 11:30 this morning a city crew painted it bright green. Two WET PAINT signs are still taped to the backrest, and the paint can left by the curb says it takes six hours to dry. You know it isn't dry yet because you leaned on the armrest, and your sleeve is now bright green.
+
+    Three neighbors had reason to resent Sir Reginald. You find all three at home.
+  evidence:
+    - type: statements
+      items:
+        - name: Oswald Huxley
+          role: rival gardener
+          says: I was in my greenhouse all afternoon, repotting begonias. Alone, sadly. Begonias make terrible witnesses.
+        - name: Kyle Brandt
+          role: age 16
+          says: I was at the skate park from noon till four. Ask Marcus, Dev and Tasha.
+          note: All three friends confirm it, and they have the time-stamped videos to prove it.
+        - name: Ernest Dobbs
+          role: retiree
+          says: I sat on that bench across the street from noon to three, reading my newspaper. If anyone had touched that gnome, I'd have seen it. Nobody did.
+          note: He wears pressed beige trousers. His wife says he's had them on all day. They are spotless.
+  question: Whose story doesn't hold up, and why?
+  hint: Look at everyone's clothes, including your own.
+  answer: Ernest Dobbs
+  solution: |-
+    The bench was painted at 11:30 and takes six hours to dry. Anyone who sat on it from noon to three would have green paint all over the seat of their trousers. One lean was enough to turn your sleeve green. Dobbs's beige trousers are spotless, so he was never on that bench. Sir Reginald was found in his garage wearing a tiny fake mustache as a disguise. Dobbs had lost the gnome competition to Mrs. Fitch six years in a row.
+
+- n: 5
+  title: Mirror, Mirror
+  kind: cipher
+  location: Men's room, Porcelain Falls Bus Terminal
+  time: Tuesday, 6:40 a.m.
+  intro: |-
+    A janitor at the bus terminal found something odd in stall three: a single square of toilet paper, folded twice and tucked behind the pipe. A message is written on it in shaky ballpoint. It looks like nonsense.
+
+    The terminal has been on your radar for weeks. Someone has been passing stolen jewelry through it, and you suspect the drop is somewhere in this building.
+
+    The janitor hands you the square with two fingers. "It's clean," he says. "I checked." You decide to believe him.
+
+    You hold the note up and squint. Then, out of habit, you glance at the bathroom mirror, and something clicks. Sometimes the simplest code is the right one.
+  evidence:
+    - type: note
+      title: The note from stall three
+      text: XIS LLATS FO KNAT EHT EDISNI DEPAT ERA SGNIR EHT
+  question: Where are the stolen rings?
+  hint: Start at the end.
+  answer: Inside the tank of stall six
+  solution: |-
+    The message is simply written backwards. Read from the last letter to the first, it says: THE RINGS ARE TAPED INSIDE THE TANK OF STALL SIX. Under the lid of the toilet tank in stall six you find a plastic bag of fourteen diamond rings. The smugglers were planning to collect them before the 7:15 to Albany. They didn't make the bus.
+
+- n: 6
+  title: Bingo Night
+  kind: story
+  location: St. Agnes Parish Hall
+  time: Friday, 8:50 p.m. (5°F outside)
+  intro: |-
+    The jackpot at St. Agnes Friday Bingo has rolled over for nine weeks. Tonight it stood at $2,300, in a locked cash box on the stage. At 8:40 the lights flickered, someone shouted "BINGO!" as a distraction, and when the lights came back the cash box was gone.
+
+    You arrive at 8:50. It's five degrees outside, and the hall's ancient radiators are blasting like a sauna. The moment you step inside, your glasses fog up so badly that you walk straight into a coat rack and apologize to it.
+
+    While you wipe your lenses, a man in thick glasses comes in through the side door, stamping his feet. He is Norman Pike, brother-in-law of the bingo caller, and he says he has just walked in from his car. His glasses are perfectly clear.
+
+    Two other people have no alibi for 8:40.
+  evidence:
+    - type: statements
+      items:
+        - name: Norman Pike
+          role: the caller's brother-in-law
+          says: I just walked in from the parking lot. I've been sitting in my car since seven, listening to the hockey game. Heater's broken. I'm frozen solid. What did I miss?
+        - name: Edna Gaskill
+          role: card seller
+          says: I was in the ladies' room when the lights went out. It's the only room in this building with a lock, and you'd lock it too if you'd seen the line.
+        - name: Father Tom Reilly
+          role: parish priest
+          says: I was in the kitchen making coffee. Forty cups. Somebody has to.
+  question: Who's lying about where they were?
+  hint: What happened to your own glasses when you walked in?
+  answer: Norman Pike
+  solution: |-
+    Anyone who walks from five-degree cold into a hall this hot gets fogged-up glasses, exactly as you did. Norman's thick glasses were perfectly clear, so he hadn't been out in the cold at all. He'd been inside the warm hall the whole time and only stepped out the side door to "arrive." The cash box was under the back seat of his car, which has a perfectly good heater.
+
+- n: 7
+  title: Occupied
+  kind: grid
+  location: Lobby restroom, the Grand Belmont Hotel
+  time: Wednesday, 10:00 a.m.
+  intro: |-
+    The lobby restroom of the Grand Belmont Hotel has three stalls, numbered 1, 2 and 3 from left to right. At 10:00 this morning, all three were occupied, which is a lot of traffic for a hotel this fancy.
+
+    At 10:20, the Duchess of Wexley's emerald brooch was found on the floor of stall 2, dropped by a panicking thief. The three guests in the stalls each brought something to read. Use the clues to work out who sat where and who read what. Then you'll know who was in stall 2.
+  clues:
+    - The romance novel reader was in stall 1.
+    - Dr. Cole wasn't doing the crossword.
+    - Mr. Abbott was in a lower-numbered stall than Ms. Bright.
+    - Ms. Bright was in the stall right next to the crossword fan's.
+  evidence:
+    - type: grid
+      people: [Mr. Abbott, Ms. Bright, Dr. Cole]
+      cats:
+        - name: Stall
+          values: ["1", "2", "3"]
+        - name: Reading
+          values: [Crossword, Sports page, Romance]
+  question: Who was in stall 2, and what were they reading?
+  hint: Clue 3 means Ms. Bright can't be in stall 1. Try putting her in stall 2 and see what breaks.
+  answer: Mr. Abbott (crossword)
+  solution: |-
+    By clue 3, Abbott isn't in stall 3 and Bright isn't in stall 1. Suppose Bright is in stall 2. Then the crossword fan is next door in stall 1 or 3. Stall 1 holds the romance reader (clue 1), so the crossword fan would be in stall 3. But Abbott must be in stall 1, below Bright, which leaves Cole in stall 3 doing the crossword, and clue 2 rules that out. So Bright is in stall 3. The crossword fan is next door in stall 2, and that's Abbott, because Cole doesn't do crosswords. Cole is in stall 1 reading the romance, and Bright has the sports page. The brooch thief was Mr. Abbott, who was also stuck on 14-across.
+
+- n: 8
+  title: Rudolph Deflated
+  kind: story
+  location: Hollyhock Drive
+  time: Sunday, 3:00 a.m.
+  intro: |-
+    Every December the Gundersons put a forty-foot inflatable reindeer on their roof. Its red LED nose can be seen from the highway. Every December, someone on Hollyhock Drive complains. This year someone did more than complain.
+
+    At 3:00 a.m., a neighbor's doorbell camera caught a dark figure on the Gundersons' roof with a kitchen knife. By 3:05, Rudolph was a sad red puddle on the shingles. The camera was too far away to show a face, but it did catch the figure running to a car and driving off.
+
+    Snow fell from 10:00 p.m. until 2:30 a.m., a steady four inches, and then stopped for good. You arrive at 7:00 a.m. The street looks like a Christmas card, and every car on the block wears a thick, fluffy hat of snow.
+
+    You visit the three neighbors who signed last year's petition against Rudolph.
+  evidence:
+    - type: statements
+      items:
+        - name: Clive Marsh
+          role: number 14
+          says: My car's been in the driveway since dinner. I went to bed at ten and slept like a baby.
+          note: His sedan sits in the driveway, its roof, hood and windows completely bare. A snow brush lies on the back seat.
+        - name: Marjorie Bell
+          role: number 17
+          says: I don't drive at night. My eyes. That car hasn't moved since Thursday.
+          note: Her hatchback is buried under a smooth, unbroken four-inch blanket of snow.
+        - name: Dennis Ruiz
+          role: number 22
+          says: Asleep all night. My truck lives in the garage.
+          note: The garage door is shut. The snow on the driveway in front of it is smooth and untouched.
+  question: Who popped Rudolph?
+  hint: Look at the cars, not the people.
+  answer: Clive Marsh
+  solution: |-
+    Snow fell from 10:00 p.m. to 2:30 a.m., so a car that sat in a driveway all night would be buried, like Marjorie's. Clive's car is completely bare because he brushed it off around 3:00 a.m. to make his getaway, and the snow had already stopped, so none fell on it afterward. Dennis's truck couldn't have left his garage without leaving tracks in the smooth snow. Clive later admitted that Rudolph's nose had been shining straight into his bedroom window for three Decembers.
+
+- n: 9
+  title: Splash
+  kind: story
+  location: The Pruitt Estate, poolside
+  time: Saturday, 4:30 p.m. (97°F)
+  intro: |-
+    City Councilman Wendell Pruitt was giving a speech beside his pool, on "the dignity of public office," when someone shoved him in. Hard. In a three-piece suit. Holding the microphone.
+
+    The microphone survived. The councilman's dignity did not, and he wants a name.
+
+    It's 97 degrees in the shade, and there is no shade. Drinks came from the patio bar, which closed at 3:30 because, says the bartender, "the ice ran out, and so did my patience." The only ice left on the whole property is in the kitchen freezer, behind the sliding glass door. That door is directly behind the spot where the councilman was standing.
+
+    Every guest was behind the councilman, facing the pool. Nobody saw the shove, but three guests were close enough to deliver it.
+  evidence:
+    - type: statements
+      items:
+        - name: Felicia Grant
+          role: guest
+          says: I've been on this lounge chair for an hour, nursing this lemonade. I haven't moved an inch. Too hot.
+          note: Her glass is full to the brim. The ice cubes in it are big and sharp-cornered.
+        - name: Bruce Holloway
+          role: guest
+          says: I was standing right behind him, sure. So was everybody. I had my hands full with two plates of shrimp.
+          note: There's cocktail sauce on both of his hands. He really did have two plates.
+        - name: Lydia Park
+          role: guest
+          says: I was filming the speech on my phone for my mother. She's a big fan.
+          note: Her video was shot from about ten feet back and runs right up to the splash. Her laughter is very audible.
+  question: Who pushed the councilman?
+  hint: How long does ice last at 97 degrees?
+  answer: Felicia Grant
+  solution: |-
+    In 97-degree heat, ice in a drink that has been sitting for an hour would be long gone. Felicia's cubes are big and sharp-cornered, so they came out of a freezer minutes ago. The bar has had no ice since 3:30, and the only ice left was in the kitchen freezer, through the door right behind the councilman. Felicia went for ice, gave him a shove on her way back and sat down again. She's running against him in the next election.
+
+- n: 10
+  title: By the Numbers
+  kind: cipher
+  location: Ladies' room, Porcelain Falls Public Library
+  time: Wednesday, 11:00 a.m.
+  intro: |-
+    A rare first edition of _The Hound of the Basketballs_ (a famous misprint, worth a fortune) has disappeared from the library's locked display case. The head librarian, Ms. Tilly, found a string of numbers written in eyeliner on the ladies' room mirror.
+
+    "It's the thief," she whispers. "Leaving instructions for a partner. I'd know a felon's eyeliner anywhere."
+
+    You copy the numbers into your notebook. You notice that none of them is bigger than 26. There are 26 letters in the alphabet. Coincidence? In your line of work, there's no such thing.
+  evidence:
+    - type: note
+      title: Written on the mirror
+      text: 12-15-15-11 / 2-5-8-9-14-4 / 20-8-5 / 1-20-12-1-19 / 9-14 / 1-9-19-12-5 / 14-9-14-5
+  question: Where is the stolen book?
+  hint: A is 1. B is 2. You take it from there.
+  answer: Behind the atlas in aisle nine
+  solution: |-
+    Each number is a letter's position in the alphabet: A = 1, B = 2, all the way to Z = 26. The message reads: LOOK BEHIND THE ATLAS IN AISLE NINE. Behind an enormous world atlas in aisle nine you find the first edition, wrapped in a shower cap for protection. The thief was a library volunteer who had asked to be assigned to aisle nine for two straight years. Now you know why.
+
+- n: 11
+  title: The Golden Plunger
+  kind: story
+  location: Plumbers' Union Hall, Local 42
+  time: Monday, 2:00 p.m.
+  intro: |-
+    For sixty years the Golden Plunger has stood in a glass case at Local 42 of the Porcelain Falls Plumbers' Union. It goes each year to the best plumber in the county. It's solid brass with a gold coating and, the union insists, it has never been used.
+
+    At 2:00 this afternoon, while the hall was being cleaned, someone smashed the case and walked out with it.
+
+    Three plumbers have complained loudly about losing it last year. You call on each.
+
+    First, a personal grievance. Last Monday your Aunt Bev dragged you to the Porcelain Falls Museum of Art. You stood outside the locked front doors for twenty minutes reading the sign: CLOSED MONDAYS. Then she made you buy her lunch anyway.
+  evidence:
+    - type: statements
+      items:
+        - name: Vic Sorrento
+          role: plumber
+          says: At 2:00 I was under a sink on Larch Street. Mrs. Abernathy will tell you. She brought me a sandwich and stared at me the whole time.
+          note: Mrs. Abernathy confirms everything, including the sandwich.
+        - name: Donna Kowalski
+          role: plumber
+          says: Monday's my day off. I spent the whole afternoon at the art museum. I love those big landscapes. Very calming.
+        - name: Hank Lutz
+          role: plumber
+          says: Dentist, 1:30 to 3:00. Root canal. Look at my face.
+          note: His face is very swollen. The dentist's records confirm the appointment.
+  question: Who took the Golden Plunger?
+  hint: What did Aunt Bev teach you last week?
+  answer: Donna Kowalski
+  solution: |-
+    The Porcelain Falls Museum of Art is closed on Mondays, as you learned the hard way. Donna couldn't have spent Monday afternoon admiring landscapes there. The Golden Plunger turned up in her bathtub, polished to a mirror shine. She'd been gazing at it for hours.
+
+- n: 12
+  title: The Great Pie Heist
+  kind: story
+  location: Maple Street, East Side
+  time: Tuesday, 8:00 to 9:00 p.m.
+  intro: |-
+    Mrs. Dumont's blueberry pie has won the County Fair four years running. Tonight at 8:00 she set her competition pie on the kitchen windowsill to cool. By 9:00 all that was left was an empty tin and a trail of purple crumbs leading into the hedge.
+
+    At exactly 8:00 a transformer blew on Oakhurst Avenue and knocked out the power to the entire East Side, Maple Street included, for a little over an hour. The whole street sat in the dark. Mrs. Dumont lit candles and hummed hymns until the lights came back at 9:10.
+
+    The fair is on Saturday. Three of her rivals live on Maple Street.
+  evidence:
+    - type: statements
+      items:
+        - name: Gladys Whitcomb
+          role: number 12
+          says: I took a long bath by candlelight. With the power out, what else was there to do? I read a mystery novel, actually.
+        - name: Ronald Pierce
+          role: number 19
+          says: From eight to nine I was on the couch watching the ballgame on TV. Bottom of the ninth, bases loaded! What a finish.
+        - name: Opal Fenwick
+          role: number 26
+          says: My son drove me to his house in Westfield for dinner at 7:30. I didn't get home until ten.
+          note: Her son confirms it. Westfield is forty minutes away.
+  question: Who's the pie thief?
+  hint: What does a TV need that Maple Street didn't have?
+  answer: Ronald Pierce
+  solution: |-
+    From 8:00 to 9:10 the whole East Side, Maple Street included, had no electricity. Ronald couldn't have watched the ballgame on TV. He spent the blackout crawling through Mrs. Dumont's hedge, and his purple teeth gave him away. Gladys's candlelit bath fits the blackout perfectly.
+
+- n: 13
+  title: Three Plumbers, One Earring
+  kind: grid
+  location: Oak Street, Elm Street and Pine Street
+  time: Friday, 9:00 a.m. to 1:00 p.m.
+  intro: |-
+    On Friday, Porcelain Falls Plumbing sent three plumbers out on three jobs: one at 9:00 a.m., one at 11:00 a.m. and one at 1:00 p.m., each on a different street.
+
+    That evening, Mrs. Henderson of Oak Street called the police. Her diamond earring had been on the edge of the bathroom sink when the plumber arrived. When the plumber left, it was gone, and so was her faith in humanity.
+
+    The company's job sheet got soaked in a leaky basement, but the dispatcher remembers enough to rebuild it. Work out who went where, and when.
+  clues:
+    - Polly's job was earlier in the day than the Pine Street job.
+    - Pablo didn't work at 9:00 a.m.
+    - The 11:00 a.m. job was on Elm Street.
+    - Neither Pete nor Pablo worked on Elm Street.
+  evidence:
+    - type: grid
+      people: [Pete, Polly, Pablo]
+      cats:
+        - name: Street
+          values: [Elm, Oak, Pine]
+        - name: Time
+          values: ["9 AM", "11 AM", "1 PM"]
+  question: Which plumber was in Mrs. Henderson's bathroom on Oak Street?
+  hint: Clue 4 puts one plumber on Elm Street straight away. Clue 3 tells you when.
+  answer: Pete (Oak Street, 9:00 a.m.)
+  solution: |-
+    Neither Pete nor Pablo worked on Elm Street, so Polly did, and the Elm Street job was at 11:00 a.m. (clue 3). Polly's job came earlier than the Pine Street job, so Pine Street was at 1:00 p.m. That leaves Oak Street at 9:00 a.m. Pablo didn't work at 9:00, so he took Pine Street at 1:00, and Pete was on Oak Street at 9:00. The earring was found in Pete's toolbox, in the compartment labeled WASHERS.
+
+- n: 14
+  title: Who Took the Beaver?
+  kind: story
+  location: Porcelain Falls High School
+  time: Friday, three hours before kickoff
+  intro: |-
+    Three hours before the biggest football game of the year, Principal Hargrove calls you in a panic. Something has been stolen from the school gym. He won't say what over the phone. "Discretion," he says. "Morale."
+
+    When you arrive, he pulls you into a supply closet and whispers it: _Buckley_. The mascot costume. Seven feet of brown fur, giant buck teeth and a flat foam tail. The cheerleaders don't know. The team doesn't know. Only you, the principal and the janitor who found the empty hook know.
+
+    You agree to keep it quiet. You question three students who were seen near the gym after lunch, and you tell each of them only that "an item" has gone missing.
+  evidence:
+    - type: statements
+      items:
+        - name: Tyler Brooks
+          role: quarterback
+          says: I was in the weight room from twelve to two. Coach Ramirez was spotting me. Ask him.
+          note: Coach Ramirez confirms it.
+        - name: Madison Cho
+          role: marching band
+          says: I was practicing tuba in the band room. The whole building heard me. Trust me.
+        - name: Jordan Fisk
+          role: student council
+          says: Look, I don't know anything about it. Why would anybody steal that smelly old beaver costume anyway? It sheds.
+  question: Who knows too much?
+  hint: What exactly did you tell the students was missing?
+  answer: Jordan Fisk
+  solution: |-
+    You told each student only that "an item" was missing. The only people who knew it was the beaver costume were you, the principal and the janitor, plus the thief. Jordan mentioned the beaver costume without being told. Buckley turned up in the trunk of Jordan's car next to a pair of rival-school pom-poms. Jordan had been paid in pizza.
+
+- n: 15
+  title: Steam Clean
+  kind: story
+  location: 14 Juniper Court, a shared house
+  time: Sunday, 10:15 a.m.
+  intro: |-
+    Four roommates chipped in five dollars each for a lottery ticket, and it won $25,000. The ticket was stuck to the fridge with a magnet shaped like a taco. At 10:00 this morning it was there. At 10:15 it was gone, and so was the taco.
+
+    You arrive at 10:30. Three people are in the kitchen accusing each other. The fourth roommate, Theo, called the police and then locked himself in his room "for safety."
+
+    The house has a single bathroom at the top of the stairs, and you take a look. The mirror is perfectly clear and spotless. The bathmat is bone dry. The towels hang crisp, dry and folded on the rail. There isn't a drop of water on the shower tiles.
+  evidence:
+    - type: statements
+      items:
+        - name: Naomi
+          role: roommate
+          says: I've been in the shower for, like, thirty minutes. I got out right before you knocked. I couldn't hear anything over the water.
+          note: She's in a fluffy robe with a towel wrapped around her hair.
+        - name: Felix
+          role: roommate
+          says: I was in the backyard on the phone with my mom from 9:45 until you showed up. She can really talk.
+          note: His phone shows a 52-minute call.
+        - name: Sasha
+          role: Felix's girlfriend
+          says: I was asleep in Felix's room. I don't even live here. I'd like that noted.
+          note: Theo confirms he heard her snoring through the wall all morning.
+  question: Who's lying?
+  hint: What does a bathroom look like right after a thirty-minute hot shower?
+  answer: Naomi
+  solution: |-
+    After a thirty-minute shower, the bathroom would be full of steam. The mirror would be fogged, the tiles wet, the bathmat damp and at least one towel used. Instead everything was dry and spotless. The towel on Naomi's head was a prop. The ticket and the taco magnet were in her robe pocket. She'd planned to claim the whole prize herself.
+
+- n: 16
+  title: One Step Ahead
+  kind: cipher
+  location: Employee restroom, Porcelain Falls Savings & Loan
+  time: Friday, 9:30 a.m.
+  intro: |-
+    A bank teller named Gerald found a shopping list in the employee restroom. Except it isn't a shopping list. Nobody needs to buy "UIF WBVMU." Gerald, who does crosswords on his lunch break, thinks it's a code. You think Gerald is right, and also that Gerald spends too long in that restroom.
+
+    The note looks like it was written by someone trying to be clever, but not too clever. The letters are ordinary, just slightly off, as if each one took a single step too far.
+  evidence:
+    - type: note
+      title: Found in the employee restroom
+      text: UIF WBVMU KPC JT TBUVSEBZ BU NJEOJHIU. DPNF UISPVHI UIF CBDL EPPS.
+    - type: alphabet
+  question: What's the plan, and where should you be waiting?
+  hint: Move every letter one step back. U becomes T.
+  answer: Saturday at midnight, at the back door
+  solution: |-
+    Every letter has been moved one step forward in the alphabet: A became B, B became C, and so on. Move each one step back and the note reads: THE VAULT JOB IS SATURDAY AT MIDNIGHT. COME THROUGH THE BACK DOOR. At 11:55 p.m. on Saturday you're sitting by the back door on a folding chair with a thermos of coffee. Two would-be robbers walk straight into a very well-lit arrest. Gerald gets a commendation and a longer lunch break.
+
+- n: 17
+  title: The Final Reel
+  kind: story
+  location: Luigi's Trattoria parking lot
+  time: Saturday, 8:30 p.m.
+  intro: |-
+    At 8:30 on Saturday night, someone let the air out of all four tires on Judge Harriet Crane's car in the lot behind Luigi's Trattoria. That morning she had sentenced a local prankster to forty hours of community service scrubbing public restrooms. The judge is not amused.
+
+    Three people with a grudge against her have alibis. One of them hands you a movie ticket stub with a big smile.
+
+    You check the Bijou Cinema's marquee, which proudly advertises tonight's feature: _MURDER ON THE MIDNIGHT FERRY. 7:00 P.M. ONLY. RUNTIME 2 HRS 50 MIN. BRING A PILLOW._
+
+    Luigi's parking lot is a five-minute walk from the Bijou.
+  evidence:
+    - type: statements
+      items:
+        - name: Nate Cross
+          role: the prankster's cousin
+          says: I was at the Bijou for the 7:00 show. Watched the whole thing, start to finish. Got out around 8:45 and came straight over when I heard the sirens.
+        - name: Bonnie Sayers
+          role: Luigi's kitchen staff
+          says: I was behind the counter from five to ten making garlic bread. All of it.
+          note: Three coworkers confirm it.
+        - name: Rex Calloway
+          role: the prankster's best friend
+          says: I was at the bowling alley. League night. We lost.
+          note: Eleven teammates and a scorecard confirm it.
+  question: Whose alibi falls apart?
+  hint: Do the math on the movie.
+  answer: Nate Cross
+  solution: |-
+    A film that starts at 7:00 and runs 2 hours 50 minutes ends at 9:50, not 8:45. If Nate had really watched "the whole thing, start to finish," he'd still have been in his seat at 8:30. He bought a ticket for the alibi, slipped out, flattened the judge's tires and wandered back to "hear the sirens." The judge has now given him forty hours of his own scrubbing public restrooms.
+
+- n: 18
+  title: The Last Roll
+  kind: story
+  location: Third floor, Wimbley Insurance
+  time: Wednesday, 4:00 p.m.
+  intro: |-
+    It isn't a felony, but on the third floor of Wimbley Insurance it might as well be. At around 2:00 p.m. someone used the last of the toilet paper in the men's room and didn't replace the roll. The next visitor, regional manager Phil Strand, found out the hard way. Phil has demanded a full investigation.
+
+    You start with the janitor, Mr. Okonkwo. He tells you that at 10:00 a.m. he moved every spare roll from its usual spot under the sink to the top shelf of the supply closet, "where nobody can reach them, which is the whole point." He hasn't told a soul. The only way anyone could know is by going to look for a spare after 10:00.
+
+    Three men work on the third floor. All three claim innocence.
+  evidence:
+    - type: statements
+      items:
+        - name: Marcus Bell
+          role: claims adjuster
+          says: I haven't been in that restroom since eight this morning. And for the record, who puts the spare rolls on the top shelf of the supply closet? I'm five foot six. It's discrimination.
+        - name: Kevin Dunn
+          role: underwriter
+          says: I used it around noon. Plenty of paper then. When it runs low, I just grab a spare from under the sink like everybody else.
+        - name: Arjun Mehta
+          role: actuary
+          says: I use the fourth-floor restroom. It's quieter and the soap is better. Everyone knows that.
+  question: Who left Phil high and dry?
+  hint: Who knows something they shouldn't?
+  answer: Marcus Bell
+  solution: |-
+    The janitor moved the spares at 10:00 a.m. and told no one. The only way to learn where they'd gone was to go looking for a spare after 10:00, in other words, to be stuck in that restroom with an empty roll. Marcus says he hasn't been in since 8:00, yet he knows exactly where the spares are and that he can't reach them. Kevin, who still thinks the spares are under the sink, found plenty of paper at noon, so that fits. Marcus has been sentenced to restocking duty for the rest of the quarter.

@@ -1,0 +1,560 @@
+# PART TWO — SETTLE IN (2 rolls)
+- n: 19
+  title: Burning Question
+  kind: story
+  location: Whitmore Manor, dining room
+  time: Saturday, 10:10 p.m.
+  intro: |-
+    At 10:00 p.m. Lionel Whitmore called the police to report that his painting had been stolen from his dining room during a blackout. It's a small but outrageously expensive Dutch still life of a single lemon.
+
+    "The lights went out about ten minutes ago," he tells you. "I fumbled around, found these candles in a drawer and lit them. When I came back in, the lemon was gone!"
+
+    Two tall candles flicker on the table. You pick one up and read the label on the base: _BEESWAX TAPER, 12 INCHES. BURNS EVENLY AT ONE INCH PER HOUR._ Both candles are now about nine inches tall, and wax has pooled and hardened on the tablecloth.
+
+    Lionel's housekeeper and his nephew are also in the house. All three want to help, Lionel most of all. He mentions twice, unprompted, that the lemon is insured for two million dollars.
+  evidence:
+    - type: statements
+      items:
+        - name: Lionel Whitmore
+          role: owner
+          says: I lit them at ten o'clock, the moment the power went. Brand new, straight out of the box. Then I went to check the fuse box, and when I came back, gone!
+        - name: Mrs. Pell
+          role: housekeeper
+          says: I was in my room on the third floor watching my program. The power never went out up there. I didn't know anything was wrong until Mr. Whitmore started shouting.
+        - name: Julian Whitmore
+          role: nephew
+          says: I was out in the garden house all evening with my headphones on. I came running when I heard Uncle Lionel yelling.
+  question: What really happened to the lemon?
+  hint: Measure the candles. Then do a little subtraction.
+  answer: Lionel staged it himself
+  solution: |-
+    The candles started out as brand-new 12-inch tapers burning one inch per hour. They're now down to about nine inches, so they've been burning for about three hours. They were lit around 7:00 p.m., not "the moment the power went" at 10:00. Mrs. Pell's power never went out either. Lionel lit the candles hours earlier for a romantic dinner for one, then hid the painting and invented the blackout so he could claim the two-million-dollar insurance. The lemon was found in his wine cellar, behind a case of very average merlot.
+
+- n: 20
+  title: The Mustache Incident
+  kind: story
+  location: St. Bartholomew's Academy
+  time: Monday, 7:45 a.m.
+  intro: |-
+    Overnight, someone drew a magnificent curly mustache, in permanent marker, on the official portrait of Principal Agnes Whitlock that hangs outside the second-floor bathroom. It's a truly excellent mustache. It suits her. She does not agree.
+
+    Four students had detention on Friday afternoon in the room next to that bathroom, and only they had the chance. One of them is the artist.
+
+    You question each student and write down exactly one statement from each. Principal Whitlock has dealt with teenagers for thirty-one years. She reads the four statements, sighs and says, "I'll tell you one thing for certain. Exactly _one_ of these children is telling the truth. The other three are lying."
+
+    She's never been wrong about this sort of thing.
+  evidence:
+    - type: statements
+      items:
+        - name: Ava
+          says: Ben did it.
+        - name: Ben
+          says: Dana did it.
+        - name: Cole
+          says: I didn't do it.
+        - name: Dana
+          says: Ben is lying.
+  question: Who drew the mustache?
+  hint: Pretend each student is guilty in turn, then count how many of them are telling the truth.
+  answer: Cole
+  solution: |-
+    Test each student as the culprit and count the true statements. If Ava did it, Cole and Dana are both telling the truth: two. If Ben did it, Ava, Cole and Dana are telling the truth: three. If Dana did it, Ben and Cole are telling the truth: two. If Cole did it, Ava is wrong, Ben is wrong, Cole is lying, and only Dana is right that Ben is lying: exactly one. The artist is Cole. He now has a promising future in portraiture and a month of detention.
+
+- n: 21
+  title: The Fridge Bandits
+  kind: grid
+  location: The Pemberton Building
+  time: Monday, lunchtime
+  intro: |-
+    At 12:30 on Monday the shared fridge in the Pemberton Building's lobby was raided. Four lunches vanished: a strawberry yogurt, a box of sushi, a slice of cheesecake and a jar of pickles.
+
+    Security caught four employees on camera, each taking one item. Each of them works on a different floor, from 2 to 5. Unfortunately the footage is too blurry to tell who took what, so you'll have to work it out from what the building manager remembers.
+
+    The cheesecake belonged to the building's owner, who would like a word with whoever ate it.
+  clues:
+    - The pickles thief works on a higher floor than Dmitri.
+    - Alma works exactly one floor above the sushi thief.
+    - Dmitri works on a higher floor than Alma.
+    - The cheesecake thief works exactly one floor above Cleo.
+  evidence:
+    - type: grid
+      people: [Alma, Boris, Cleo, Dmitri]
+      cats:
+        - name: Item
+          values: [Yogurt, Sushi, Cheesecake, Pickles]
+        - name: Floor
+          values: ["2", "3", "4", "5"]
+  question: Who ate the owner's cheesecake, and which floor do they work on?
+  hint: Clues 1, 2 and 3 line four people up in order, from the lowest floor to the highest.
+  answer: Alma, 3rd floor
+  solution: |-
+    Clues 1 to 3 give a strict order: the sushi thief is below Alma, Alma is below Dmitri, and Dmitri is below the pickles thief. Four different floors, so the sushi thief is on 2, Alma on 3, Dmitri on 4 and the pickles thief on 5. Boris and Cleo are the sushi and pickles thieves. The cheesecake thief is exactly one floor above Cleo. If Cleo were on 5 that's impossible, so Cleo is on 2 with the sushi and the cheesecake thief is on 3: Alma. Boris took the pickles on 5 and Dmitri the yogurt on 4.
+
+- n: 22
+  title: Low Tide
+  kind: story
+  location: Gull Point Lighthouse Museum
+  time: Thursday, 3:00 p.m.
+  intro: |-
+    The Gull Point Lighthouse Museum has exactly one treasure: the brass telescope of Captain Josiah Fairweather, who once spotted a sea serpent through it (allegedly). At 3:00 this afternoon the telescope was stolen from the lighthouse, which stands at the end of a rocky spit.
+
+    Only two routes lead from town to the lighthouse: the cliff road, which runs past the busy café patio, and a narrow path along the beach below the cliffs. At about 2:50, three people on the café patio saw a figure in a yellow raincoat hurrying up the cliff road toward the lighthouse. In this fishing town, half the population owns a yellow raincoat.
+
+    The tide table is pinned to the café's notice board:
+
+    _THURSDAY: LOW TIDE 9:12 A.M., HIGH TIDE 3:05 P.M. CAUTION: BEACH PATH UNDERWATER FOR TWO HOURS EITHER SIDE OF HIGH TIDE._
+  evidence:
+    - type: statements
+      items:
+        - name: Molly Quinn
+          role: owns a yellow raincoat
+          says: I was nowhere near the cliff road. At three I was walking my dog along the beach path below the cliffs, all the way out to the point and back.
+        - name: Ezra Thorne
+          role: owns a yellow raincoat
+          says: I was out on my boat, the Salty Margaret, pulling lobster traps from noon till five.
+          note: The harbor master confirms the Salty Margaret was out all afternoon.
+        - name: Walt Pryor
+          role: owns a yellow raincoat
+          says: I was on the café patio all afternoon. I'm the one who wouldn't stop talking about the weather.
+          note: Everyone on the patio confirms it, wearily.
+  question: Who took the telescope?
+  hint: Where was the beach path at 3:00?
+  answer: Molly Quinn
+  solution: |-
+    High tide was at 3:05, and the beach path is underwater for two hours either side of it, from about 1:05 to 5:05. At 3:00 nobody was walking a dog along that path to the point and back. It was under the sea. Molly's alibi is impossible. She was the figure in the yellow raincoat on the cliff road. The telescope turned up in her dog's bed. The dog says he knew nothing about it.
+
+- n: 23
+  title: Swipe Right
+  kind: story
+  location: Fenwick Labs, Secure Wing
+  time: Tuesday, between 9:00 and 9:30 p.m.
+  intro: |-
+    The secret formula for _Everfresh_, Fenwick Labs' new bathroom air freshener ("a meadow after rain, in every room"), was copied from the lab computer last night. The computer's own records show the copying ran for at least twenty minutes, all of it between 9:00 and 9:30 p.m.
+
+    The computer sits in the Computer Room inside the Secure Wing. Getting _into_ the wing or the Computer Room takes a keycard swipe, and every swipe is logged. You can _leave_ the Computer Room without swiping, through a push-bar door. Leaving the wing takes another swipe at the entrance. The wing also has its own restroom, which needs no card.
+
+    Security swears no card was lost, lent or copied. Here is last night's log.
+  evidence:
+    - type: table
+      title: Secure Wing access log
+      header: [Time, Card, Door]
+      rows:
+        - ["8:40 PM", "R. Banerjee", "Wing entrance (IN)"]
+        - ["8:45 PM", "R. Banerjee", "Computer Room (IN)"]
+        - ["8:52 PM", "T. Holt", "Wing entrance (IN)"]
+        - ["8:58 PM", "R. Banerjee", "Wing entrance (OUT)"]
+        - ["9:02 PM", "M. Ortiz", "Wing entrance (IN)"]
+        - ["9:04 PM", "T. Holt", "Computer Room (IN)"]
+        - ["9:06 PM", "T. Holt", "Wing entrance (OUT)"]
+        - ["9:09 PM", "M. Ortiz", "Computer Room (IN)"]
+        - ["9:35 PM", "M. Ortiz", "Wing entrance (OUT)"]
+    - type: statements
+      items:
+        - name: Rita Banerjee
+          says: I printed a report in the Computer Room and left before nine.
+        - name: Tom Holt
+          says: I ducked in to grab my headphones and went straight home.
+        - name: Mia Ortiz
+          says: I dropped a file in the Computer Room, then spent the rest of the time in the restroom. Bad shrimp.
+  question: Who copied the Everfresh formula?
+  hint: Who could have been in the Computer Room for twenty straight minutes between 9:00 and 9:30?
+  answer: Mia Ortiz
+  solution: |-
+    The copying needed at least twenty minutes in the Computer Room between 9:00 and 9:30. Rita left the whole wing at 8:58. Tom entered the Computer Room at 9:04 and swiped out of the wing two minutes later. Only Mia had the time. She entered the Computer Room at 9:09 and didn't leave the wing until 9:35, a gap of twenty-six minutes. The "bad shrimp" story was cover for the time she spent at the keyboard. The formula was on a flash drive hidden in her bag of throat lozenges.
+
+- n: 24
+  title: Off by One Key
+  kind: cipher
+  location: Strike Zone Lanes
+  time: Friday, 11:15 p.m.
+  intro: |-
+    A crate of autographed championship bowling balls has been stolen from Strike Zone Lanes, and the police have a suspect: a fence named Benny "Butterfingers" Bowman, arrested an hour later in a gas station restroom. Benny is famous for two things: refusing to take off his enormous winter gloves, and typing with them on.
+
+    On his phone is one text message, sent at 10:58 p.m. to an unknown number. It looks like gibberish. But you've seen Benny type. His big gloved fingers always land one key too far to the right.
+  evidence:
+    - type: note
+      title: Text sent from Benny's phone
+      text: YJR HPPFD STR OM YJR TRF BSM SY YJR FPVL
+    - type: keyboard
+  question: Where are the stolen bowling balls?
+  hint: For every letter, look one key to the LEFT on the keyboard.
+  answer: In the red van at the dock
+  solution: |-
+    Each letter Benny hit is one key to the right of the letter he meant. Shift every letter one key left on the keyboard: Y becomes T, J becomes H, R becomes E, and so on. The message reads: THE GOODS ARE IN THE RED VAN AT THE DOCK. At the dock you find a red van with forty-two autographed bowling balls inside, along with Benny's accomplice, who was trying to read his own text message.
+
+- n: 25
+  title: Green With Envy
+  kind: story
+  location: Porcelain Falls Baking Championship, Tent B
+  time: Saturday, 1:00 p.m.
+  intro: |-
+    The semifinal of the Porcelain Falls Baking Championship was going beautifully until the judges tasted Rosalind Pike's lemon chiffon cake and the head judge sprinted for the restroom. Someone had swapped the sugar in Rosalind's canister for salt. A lot of salt.
+
+    The swap could only have happened during the fifteen-minute break at noon, when the bakers stepped away from their stations. You inspect Rosalind's canister, now full of salt, and find a fresh smudge of bright green powder on the lid. You taste a speck. It's matcha, powdered green tea.
+
+    The recipe board at the tent entrance lists every baker's ingredients. Only two bakers used matcha today: Hiro Tanaka (matcha roll cake) and Beatrice Lund (pistachio-matcha tart). Nobody else had any at their station, and the stuff gets everywhere.
+  evidence:
+    - type: statements
+      items:
+        - name: Hiro Tanaka
+          role: matcha roll cake
+          says: At the break I went to the restroom, then sat outside with the camera crew for the whole fifteen minutes. They were filming my "emotional backstory."
+          note: The footage shows him in front of the camera the entire break.
+        - name: Beatrice Lund
+          role: pistachio-matcha tart
+          says: I stayed at my station during the break. I didn't move. My tart needed babysitting.
+          note: Her station is right next to Rosalind's.
+        - name: Gordon Fry
+          role: vanilla sponge
+          says: I went over to Rosalind's station because I thought I smelled burning. It was nothing. I didn't touch anything.
+          note: His hands, sleeves and apron are spotless. Not a speck of green anywhere.
+  question: Who sabotaged the cake?
+  hint: The green smudge narrows it to two people. Can you rule one out?
+  answer: Beatrice Lund
+  solution: |-
+    The green smudge on the lid is matcha, and only two bakers had matcha today: Hiro and Beatrice. Hiro spent the whole break in front of a film crew, so he's ruled out. Gordon admits he went to Rosalind's station, but he had no matcha at all and there's no green on him anywhere. That leaves Beatrice, who "didn't move" from her station right next to Rosalind's. Her own canisters turned out to be full of Rosalind's sugar. The head judge has made a full recovery.
+
+- n: 26
+  title: The Long Meeting
+  kind: story
+  location: Hargrove Industries
+  time: Wednesday, 2:00 to 4:00 p.m.
+  intro: |-
+    During a two-hour budget meeting, someone slipped out to CEO Diane Hargrove's office and erased every file on her laptop, tragically including her fantasy football spreadsheets.
+
+    The laptop's log shows the erasing started at exactly 3:14 p.m. and needed ten uninterrupted minutes of someone at the keyboard, until 3:24.
+
+    The boardroom is on the first floor and the CEO's office is on the fifth. The elevator is broken, as always. By the stairs it takes exactly six minutes to get from the boardroom to her office, and six minutes to get back.
+
+    Nobody left the meeting except for bathroom breaks. The meeting secretary is a stickler and logged every exit and return to the minute.
+  evidence:
+    - type: table
+      title: Meeting minutes, exits and returns
+      header: [Name, Left, Returned, Excuse given]
+      rows:
+        - ["Amir Haddad", "2:15", "2:22", "\"Quick one.\""]
+        - ["Brenda Sloane", "2:55", "3:20", "\"There was a line.\""]
+        - ["Carl Mendes", "3:05", "3:33", "\"I had the chili at lunch.\""]
+        - ["Dolores Finch", "3:10", "3:40", "\"Took a phone call in there.\""]
+  question: Who erased the CEO's laptop?
+  hint: The longest break isn't automatically the guilty one. Work out the latest someone could leave and the earliest they could be back.
+  answer: Carl Mendes
+  solution: |-
+    To be at the keyboard from 3:14 to 3:24, the culprit had to leave the boardroom by 3:08 (six minutes up the stairs) and couldn't be back before 3:30 (six minutes down). Amir's break was over by 2:22. Brenda left early enough but was back at 3:20, while the erasing was still going on. Dolores had the longest break, but she left at 3:10 and couldn't have reached the office before 3:16. Only Carl fits: he left at 3:05 and came back at 3:33. The chili was innocent.
+
+- n: 27
+  title: Five Stars for the Restroom
+  kind: grid
+  location: Porcelain Falls Restaurant Reviews
+  time: Last weekend
+  intro: |-
+    _Flush Rating_ is the town's most feared website. It reviews only restaurant restrooms, from 2 to 5 stars. Last weekend four reviewers each rated a different restaurant's restroom, and each gave a different number of stars: 2, 3, 4 and 5.
+
+    One of those reviews is a fake. The 5-star review praises the "majestic, cathedral-like acoustics" of a restroom that is actually a converted broom closet. The owner of that restaurant is suspected of paying for it.
+
+    The site's server crashed and scrambled the records. Rebuild who reviewed which restroom and how many stars they gave.
+  clues:
+    - Dev gave exactly one star more than the Taco Loco reviewer.
+    - The Golden Wok reviewer gave more stars than Ann.
+    - The Taco Loco reviewer gave more stars than Cass.
+    - The Luigi's reviewer gave exactly one star more than Dev.
+  evidence:
+    - type: grid
+      people: [Ann, Bo, Cass, Dev]
+      cats:
+        - name: Restaurant
+          values: ["Luigi's", "Golden Wok", "Taco Loco", "The Grill"]
+        - name: Stars
+          values: ["2", "3", "4", "5"]
+  question: Who wrote the fake 5-star review, and which restaurant was it for?
+  hint: Clues 1, 3 and 4 make a chain of four different star ratings.
+  answer: Bo, for Luigi's
+  solution: |-
+    Clues 3, 1 and 4 chain together: Cass gave fewer stars than the Taco Loco reviewer, who gave exactly one fewer than Dev, who gave exactly one fewer than the Luigi's reviewer. With ratings of 2 to 5, Cass gave 2, Taco Loco got 3, Dev gave 4 and Luigi's got 5. Ann and Bo reviewed Taco Loco and Luigi's. The Golden Wok reviewer gave Ann's score plus more, and if Ann had given 5 that would be impossible, so Ann reviewed Taco Loco (3) and Bo gave Luigi's 5 stars. The Golden Wok score is higher than 3, so it's Dev's 4, and Cass gave The Grill 2. Luigi's owner had paid Bo in free tiramisu.
+
+- n: 28
+  title: Rise and Shine
+  kind: story
+  location: The Pacific Crest Hotel, California
+  time: Sunday, 6:30 a.m.
+  intro: |-
+    The Pacific Crest Hotel sits on the bluffs above Seabright Beach, on the coast of California. Every room on the hotel's west side looks straight out over the Pacific Ocean. Every room on the east side looks out over the parking garage and, beyond that, the hills.
+
+    At 6:30 this morning, Mrs. Eleanor Vance's diamond tiara was taken from her fourth-floor room while she was downstairs at sunrise yoga. Nobody can vouch for three guests on the same floor at 6:30. You find them at breakfast, and they're all eating very slowly.
+  evidence:
+    - type: statements
+      items:
+        - name: Gregory Lamb
+          role: Room 412, ocean side
+          says: I was on my balcony at 6:30, watching the sun come up over the ocean. Gorgeous. Pink and orange, rising right out of the water. I took a hundred photos, then deleted them by accident.
+        - name: Simone Ashby
+          role: Room 417, garage side
+          says: I was asleep until seven. Earplugs and a sleep mask. I'm told I snore like a garbage disposal.
+          note: Housekeeping heard the snoring through the door at 6:30.
+        - name: Pete Novak
+          role: Room 420, garage side
+          says: I was in the bathroom. For a while. The seafood buffet and I had a disagreement.
+          note: His neighbor heard him groaning through the wall at 6:30.
+  question: Whose story doesn't add up?
+  hint: Which direction does the sun rise in?
+  answer: Gregory Lamb
+  solution: |-
+    The sun rises in the east. On the coast of California the Pacific Ocean is to the west, so the sun sets over the water there. It never rises out of it. Gregory couldn't have watched the sun "rising right out of the water" from an ocean-side balcony. His alibi is invented, and that's also why he has no photos to show. The tiara was in his room's ice bucket, under the ice.
+
+- n: 29
+  title: The Last Will of Barnaby Flush
+  kind: story
+  location: Flush Manor
+  time: Tuesday, the reading of the will
+  intro: |-
+    Barnaby Flush made his fortune in plumbing supplies. His motto was "We'll get to the bottom of it." He died at ninety-four, leaving a mansion with eleven bathrooms and three relatives who haven't spoken to each other since 2009.
+
+    Barnaby's official will, filed with his lawyer years ago, splits everything equally among the three. But this morning his nephew Desmond produced a second, handwritten will. He says he found it tucked in the bathroom magazine rack, where Uncle Barnaby "did all his best thinking." The new will leaves everything to Desmond.
+
+    You examine the page. The handwriting looks like Barnaby's, and the ink is old. The last line reads:
+
+    _"Signed by my own hand, of sound mind and seated upon the throne, this thirty-first day of April, 2024. — Barnaby P. Flush"_
+  evidence:
+    - type: statements
+      items:
+        - name: Desmond
+          role: nephew
+          says: Uncle Barnaby trusted me. He wrote it right in front of me. I remember the day perfectly, a sunny afternoon at the end of April.
+        - name: Cousin Prudence
+          says: That's not his handwriting! Barnaby always dotted his i's with tiny circles.
+          note: You check. Every i is dotted with a tiny circle.
+        - name: Aunt Mildred
+          says: He couldn't have written anything in 2024. He spent the whole year in Florida.
+          note: Barnaby's passport and calendar show he was at Flush Manor for most of 2024.
+  question: Is the new will genuine?
+  hint: Count the days in each month on your knuckles.
+  answer: No. Desmond forged it.
+  solution: |-
+    April has only 30 days. There is no "thirty-first day of April." Barnaby was a man precise enough to dot every i with a tiny circle, and he would never have dated his will on a day that doesn't exist. Desmond forged it. He copied the handwriting and the circles perfectly but forgot to check the calendar. Prudence and Mildred were both wrong, but honestly mistaken, not lying. The estate will be split three ways, as Barnaby intended.
+
+- n: 30
+  title: Mr. Bubbles Is Missing
+  kind: story
+  location: Porcelain Falls Koi Society
+  time: Monday morning
+  intro: |-
+    Mr. Bubbles, a prize-winning golden koi worth $9,000, was taken overnight from the pond at the community garden. This morning a ransom note was found taped to the door of the garden clubhouse restroom:
+
+    _"WE HAVE YOU'RE FISH. LEAVE $500 IN THE BIRDBATH BY FRIDAY. YOUR DEFINATELY GOING TO WANT HIM BACK. HE IS FINE. HE IS IN A BUCKET."_
+
+    Three members of the Koi Society have a long-running feud with Mr. Bubbles' owner. With their permission, you scroll through messages each of them recently posted in the Society's group chat.
+  evidence:
+    - type: texts
+      items:
+        - name: Harold Finch
+          msgs:
+            - Your all invited to my potluck Saturday. Bring a dish!
+            - I definitely saw a heron by the pond last week. Keep an eye out.
+        - name: Ingrid Sato
+          msgs:
+            - Is that you're car parked in my spot again?
+            - You're all overreacting about the lilies. We should definately get a new filter though.
+        - name: Walter Gibbs
+          msgs:
+            - Your going to regret that vote, Margaret.
+            - Its definately you're problem, not mine.
+  question: Who wrote the ransom note?
+  hint: The note makes three different mistakes. Find the person who makes all three.
+  answer: Walter Gibbs
+  solution: |-
+    The note makes three distinctive mistakes: "you're" instead of "your" ("YOU'RE FISH"), "your" instead of "you're" ("YOUR DEFINATELY") and the misspelling "definately." Harold makes only the second mistake and spells "definitely" correctly. Ingrid writes "you're" for "your" and misspells "definitely," but she uses "You're" correctly. Only Walter makes all three. Mr. Bubbles was found in a bucket in Walter's shed, perfectly healthy and deeply offended.
+
+- n: 31
+  title: An Ode to the Restroom
+  kind: cipher
+  location: The Rusty Anchor Pub
+  time: Saturday night
+  intro: |-
+    The Rusty Anchor Pub keeps a guestbook in its restroom. Yes, really. Most entries are rude. But last Saturday, the night the pub's safe was emptied, someone wrote a long, oddly cheerful poem in it.
+
+    The bartender thinks it's a love letter to the restroom. You think it's a message to an accomplice. No real poet writes about soap dispensers with this much enthusiasm.
+  evidence:
+    - type: poem
+      title: From the guestbook, page 112
+      lines:
+        - I came, I sat, I contemplated life,
+        - Nowhere's so peaceful, so free of all strife.
+        - Truly this throne is a seat for a king,
+        - Here every faucet just seems to sing.
+        - Everything sparkles, the soap smells divine,
+        - Paper aplenty, the tiles all shine.
+        - If ever you're weary, my friend, wander in,
+        - And rest a few minutes, then back to your gin.
+        - Next time I visit, I'll stay even longer,
+        - Oh, my affection could not be stronger.
+  question: Where's the money from the safe?
+  hint: Every poem has a beginning, and so does every line.
+  answer: In the piano
+  solution: |-
+    Read the first letter of each line from top to bottom: I-N-T-H-E-P-I-A-N-O. IN THE PIANO. Inside the pub's old upright piano, which nobody has played since 1994, you find the cash from the safe stuffed between the strings. The poet was the pub's assistant manager. The accomplice was the piano tuner, booked for Monday morning.
+
+- n: 32
+  title: Sir Barksalot
+  kind: story
+  location: The Kensington house, Ridge Road
+  time: Tuesday, 1:00 a.m.
+  intro: |-
+    The Kensingtons' basset hound, Sir Barksalot, has earned his name. He barks at the mailman, at squirrels, at leaves and at his own reflection, and once, for forty minutes, at a cardboard cutout of a TV chef. According to the family, no stranger has ever reached the front door without a full concert. Only the family and their most beloved regular visitors get a wagging tail instead.
+
+    Last night at 1:00 a.m., someone let themselves in with the spare key from under the flowerpot and took a laptop and a jar of rare coins from the study. The family slept right through it.
+
+    "Barksalot didn't make a sound," Mrs. Kensington insists. "Not a peep. I'm a light sleeper. I'd have heard."
+
+    Three people outside the family knew about the key under the flowerpot.
+  evidence:
+    - type: statements
+      items:
+        - name: Rick Harlan
+          role: new pool cleaner, started last week
+          says: I saw the key once, when Mrs. Kensington used it to let me in. I didn't take anything. I was home asleep.
+          note: Sir Barksalot growls at Rick from across the room.
+        - name: Aunt Sylvie
+          role: has visited every Sunday for ten years
+          says: Barksalot adores me, but I was at my bridge club until midnight and then home in bed. I don't break into houses at my age. My knees won't allow it.
+          note: The moment she walks in, Sir Barksalot rolls over for a belly rub.
+        - name: Leo Brandt
+          role: neighbor's teenage son
+          says: Everyone on this street knows about that key. I was gaming online all night. Check my scores.
+          note: Sir Barksalot barks furiously at Leo through the window.
+  question: Who robbed the Kensingtons?
+  hint: Sometimes the most important clue is a sound nobody heard.
+  answer: Aunt Sylvie
+  solution: |-
+    Sir Barksalot barks at everyone who isn't family or a beloved regular, and last night he didn't make a sound, so the intruder was someone he knows and adores. Rick and Leo both get the full Barksalot treatment. Only Aunt Sylvie gets a belly-rub welcome. Her "bad knees" climbed the porch steps just fine at 1:00 a.m. The coin jar was in her knitting bag. She said she was "just borrowing it."
+
+- n: 33
+  title: Coat Check
+  kind: story
+  location: Porcelain Falls Opera House, Winter Gala
+  time: Saturday, 9:20 p.m.
+  intro: |-
+    At 9:20 p.m., during the gala's champagne toast, someone slipped into the dressing room of the star soprano, Madame Lucinda Vox, and stole her lucky silver hairbrush. She brushes her hair exactly one hundred times with it before every performance. Without it, she says, she cannot sing. She says this very loudly, and in key.
+
+    The coat check hands out numbered tickets in strict order, starting with 001 when the doors open at 7:00 p.m. The attendant, a meticulous young man named Oliver, writes the time next to certain tickets in his ledger:
+  evidence:
+    - type: table
+      title: Oliver's coat check ledger
+      header: [Ticket, Time issued]
+      rows:
+        - ["001", "7:00 PM"]
+        - ["050", "7:25 PM"]
+        - ["100", "7:55 PM"]
+        - ["150", "8:40 PM"]
+        - ["200", "9:15 PM"]
+        - ["210", "9:40 PM"]
+    - type: statements
+      items:
+        - name: Count Federico
+          says: I arrived just before ten. Terrible traffic.
+          note: Coat ticket 214.
+        - name: Penelope Hart
+          says: I only got here at 9:30. I missed the toast completely, and the brush was long gone by then.
+          note: Coat ticket 132.
+        - name: Julian Rook
+          says: I came straight from the airport. I walked in at about 9:35.
+          note: Coat ticket 207.
+  question: Who's lying about when they arrived?
+  hint: Tickets go out in order. Where does each ticket number fit in Oliver's ledger?
+  answer: Penelope Hart
+  solution: |-
+    Tickets are handed out in strict order. Ticket 214 comes after ticket 210, issued at 9:40, so the Count really did arrive late. Ticket 207 falls between 200 (9:15) and 210 (9:40), which fits Julian's 9:35. But ticket 132 falls between 100 (7:55) and 150 (8:40), so Penelope arrived at about 8:20, more than an hour before the toast. She was inside the building all along. The silver brush was in her evening bag, with one hundred brushstrokes' worth of soprano hair still in it.
+
+- n: 34
+  title: The Great Shortage
+  kind: grid
+  location: Porcelain Falls
+  time: The week of the factory strike
+  intro: |-
+    When workers at the Porcelain Falls toilet paper factory went on strike, the town panicked. Mayor Stubbs issued an emergency rule: _no more than 24 rolls per household this week._
+
+    Four neighbors on Cedar Lane each shopped at a different store, and each came home with a different number of rolls: 12, 24, 36 or 48. Clearly someone broke the mayor's rule, and the neighborhood watch wants to know who.
+
+    Nobody is admitting anything, but the cashiers remember a few details.
+  clues:
+    - The MegaMart shopper bought exactly 12 more rolls than Uri.
+    - Uri bought more rolls than the Pharmacy shopper.
+    - The Bulk Barn shopper bought exactly 12 more rolls than Ruth.
+    - The Pharmacy shopper bought more rolls than Tess.
+  evidence:
+    - type: grid
+      people: [Ruth, Sam, Tess, Uri]
+      cats:
+        - name: Store
+          values: [Bulk Barn, Corner Shop, MegaMart, Pharmacy]
+        - name: Rolls
+          values: ["12", "24", "36", "48"]
+  question: Who's the hoarder with 48 rolls, and where did they shop?
+  hint: Clues 4, 2 and 1 line four people up from the smallest pile to the biggest.
+  answer: Sam, at MegaMart
+  solution: |-
+    Clues 4, 2 and 1 chain together: Tess bought fewer than the Pharmacy shopper, who bought fewer than Uri, who bought exactly 12 fewer than the MegaMart shopper. Four different amounts, so Tess has 12, the Pharmacy shopper 24, Uri 36 and the MegaMart shopper 48. Ruth and Sam are the Pharmacy and MegaMart shoppers. The Bulk Barn shopper bought 12 more than Ruth. If Ruth had 48 that's impossible, so Ruth bought 24 at the Pharmacy and Bulk Barn's 36 belongs to Uri. Sam bought 48 at MegaMart, and Tess got her 12 at the Corner Shop. Sam's garage now has a sign on it: TOWN RESERVE.
+
+- n: 35
+  title: Twenty Minutes Fast
+  kind: story
+  location: Strike Zone Lanes, back office
+  time: Thursday night
+  intro: |-
+    Murray Pinkus, treasurer of the Thursday Night Bowling League, was bonked on the head with a bowling pin in the back office, and the league's dues ($1,800 in a shoebox) were taken. Murray is fine. He's sitting up with an ice pack, eating nachos and saying "I'm fine" every eight seconds.
+
+    When he fell, his wristwatch smashed against the desk and stopped. The hands are frozen at 10:15.
+
+    "That's not right, though," Murray mumbles through a nacho. "I keep my watch twenty minutes fast. Always have. That way I'm never late. Ask my wife."
+
+    You ask his wife. She confirms it, rolls her eyes and adds: "He's still late for everything."
+  evidence:
+    - type: statements
+      items:
+        - name: Sal Ferraro
+          says: I was bowling on lane 6 until 10:00, then I signed out and went home.
+          note: Sal's team confirms he bowled the last frame at 10:00 on the dot. The sign-out sheet shows 10:02.
+        - name: Gwen Tully
+          says: I was at the bar from 9:45 until closing. Ask Eddie.
+          note: Eddie the bartender says Gwen sat down at the bar at 10:05 and not a minute earlier.
+        - name: Brett Okoye
+          says: I was in the restroom from 9:50 to 10:20. Bad nachos. The same ones Murray's eating right now, actually.
+          note: Phil the janitor waited outside that restroom the entire time to clean it. "Thirty minutes," he says, haunted.
+  question: Who bonked Murray?
+  hint: What time was it really when the watch stopped?
+  answer: Gwen Tully
+  solution: |-
+    Murray's watch runs twenty minutes fast, so when it stopped at 10:15 the real time was 9:55. At 9:55 Sal was still bowling, as his team confirms. Brett was locked in the restroom, as a traumatized Phil can confirm. Gwen claims she was at the bar from 9:45, but Eddie says she didn't sit down until 10:05, ten minutes after the attack. Anyone who trusted the watch's 10:15 would have suspected Sal, who had signed out at 10:02. The shoebox was in Gwen's bowling bag, next to a suspiciously dented pin.
+
+- n: 36
+  title: Tracks in the Snow
+  kind: story
+  location: Nygaard Farm, Ridge Road
+  time: Saturday night
+  intro: |-
+    Snow began falling at exactly 10:00 p.m. and stopped at exactly 2:00 a.m. It fell steadily, one inch every hour, four inches in all. Then the night turned clear and still.
+
+    At 7:00 a.m. farmer Gus Nygaard discovered that someone had taken the antique copper rooster weathervane, worth $14,000, from the top of his woodshed, using his own ladder. A single set of boot prints leads from the road to the woodshed and back again.
+
+    You crouch and measure. Inside every boot print lies a soft layer of fresh snow exactly two inches deep. The prints were made while the snow was still falling and were then half filled in.
+
+    Three people knew what that rooster was worth. All three account for their night.
+  evidence:
+    - type: statements
+      items:
+        - name: Arlo Swenson
+          role: farmhand
+          says: I left the Tap Room tavern at 11:30 and was home in bed by a quarter to twelve. Alone, but in bed.
+          note: The tavern confirms he left at 11:30.
+        - name: Bea Lindgren
+          role: antiques dealer
+          says: I was at the Tap Room until it closed at 1:00 a.m., then I drove home.
+          note: The bartender confirms she stayed until closing.
+        - name: Cyrus Holm
+          role: neighbor
+          says: I work nights at the county hospital, ten at night to six in the morning. Last night was no different.
+          note: The hospital's shift log and two nurses confirm it.
+  question: Who stole the copper rooster?
+  hint: Two inches of fresh snow in the prints tells you WHEN they were made.
+  answer: Arlo Swenson
+  solution: |-
+    Snow fell at one inch per hour and stopped at 2:00 a.m. Each print holds two inches of new snow, so it was made two hours before the snow stopped, at about midnight. At midnight Bea was still at the tavern and Cyrus was at work at the hospital. Arlo had left the tavern at 11:30, and nobody can vouch for him after that. If you'd assumed the theft happened after the snow stopped, you'd have suspected Bea, who drove home after 1:00. The copper rooster was in Arlo's hayloft, under a horse blanket.
