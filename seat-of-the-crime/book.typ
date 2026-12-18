@@ -3,7 +3,7 @@
 #import "page.typ": book-setup
 
 // ── Edit these before publishing ──
-#let author = sys.inputs.at("author", default: "AUTHOR NAME")
+#let author = sys.inputs.at("author", default: "Ida Clue")
 #let year = "2026"
 
 #show: book-setup
