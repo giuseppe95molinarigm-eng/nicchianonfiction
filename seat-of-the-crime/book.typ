@@ -5,7 +5,7 @@
 // ── Edit these before publishing ──
 #let author = sys.inputs.at("author", default: "Ida Clue")
 #let year = "2026"
-#let isbn = sys.inputs.at("isbn", default: "")
+#let isbn = sys.inputs.at("isbn", default: "978-3-6971-6480-4")
 #let logo = sys.inputs.at("logo", default: "")
 
 #show: book-setup
