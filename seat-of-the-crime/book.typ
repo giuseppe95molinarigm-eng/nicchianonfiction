@@ -153,8 +153,6 @@
   set text(size: 8.6pt, fill: ink, hyphenate: false)
   set par(justify: false, leading: 0.5em, spacing: 0.5em)
   let gap = v(0.7em)
-  [*Imprint*]
-  parbreak()
   if logo != "" { block(spacing: 0.8em, image(logo, height: 0.42in)) }
   [Lucid Page Media \ (an imprint of Orbita Media GmbH) \ Ericusspitze 4 \ 20457 Hamburg \ Germany]
   gap
