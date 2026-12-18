@@ -6,6 +6,7 @@
 #let author = sys.inputs.at("author", default: "Ida Clue")
 #let year = "2026"
 #let isbn = sys.inputs.at("isbn", default: "")
+#let logo = sys.inputs.at("logo", default: "")
 
 #show: book-setup
 #style.update("C")
@@ -146,23 +147,29 @@
 #v(0.2in)
 #pagebreak()
 
-// 4 — copyright
+// 4 — copyright (publisher's imprint page, from the distributor's template)
 #v(1fr)
 #{
-  set text(size: 9pt, fill: gray-1)
-  set par(justify: false, spacing: 1.1em)
-  [*Seat of the Crime: Crack the Case Before Someone Knocks*]
+  set text(size: 8.6pt, fill: ink, hyphenate: false)
+  set par(justify: false, leading: 0.5em, spacing: 0.5em)
+  let gap = v(0.7em)
+  [*Imprint*]
   parbreak()
-  [Copyright © #year #author. All rights reserved.]
-  parbreak()
-  [No part of this book may be reproduced, stored or transmitted in any form or by any means without written permission from the author, except for brief quotations in reviews.]
-  parbreak()
-  [This is a work of fiction. Names, characters, places, plumbing fixtures and incidents are products of the author's imagination or are used fictitiously. Any resemblance to actual persons, living or dead, or to actual bathroom incidents, is purely coincidental.]
-  parbreak()
+  if logo != "" { block(spacing: 0.8em, image(logo, height: 0.42in)) }
+  [Lucid Page Media \ (an imprint of Orbita Media GmbH) \ Ericusspitze 4 \ 20457 Hamburg \ Germany]
+  gap
+  [Website: https://lucidpagemedia.com \ Contact: contact\@lucidpagemedia.com]
+  gap
+  [*1st Edition* \ Copyright © #year #author]
+  if isbn != "" { [ \ ISBN: #isbn] }
+  gap
+  [All rights reserved. No part of this publication may be reproduced, in whole or in part, without the publisher’s prior written permission.]
+  gap
+  [The cover image and the illustrations in this book were created using generative artificial intelligence. They are illustrative depictions and not photographic images.]
+  gap
+  [This is a work of fiction. Names, characters, places, plumbing fixtures and incidents are products of the author’s imagination or are used fictitiously. Any resemblance to actual persons, living or dead, or to actual bathroom incidents, is purely coincidental.]
+  gap
   [No toilets were harmed in the making of this book. Several were mildly inconvenienced.]
-  parbreak()
-  if isbn != "" { [ISBN: #isbn]; parbreak() }
-  [First edition, #year]
 }
 #v(0.4in)
 #pagebreak()
