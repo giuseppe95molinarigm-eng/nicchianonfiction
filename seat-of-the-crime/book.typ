@@ -5,6 +5,7 @@
 // ── Edit these before publishing ──
 #let author = sys.inputs.at("author", default: "Ida Clue")
 #let year = "2026"
+#let isbn = sys.inputs.at("isbn", default: "")
 
 #show: book-setup
 #style.update("C")
@@ -40,7 +41,7 @@
       #v(-4pt)
       #text(font: f-display, size: 50pt, fill: white, hyphenate: false, upper(name))
       #v(-2pt)
-      #rolls(n, total: calc.max(n, 3), h: 26pt, dark: true, gap: 6pt)
+      #rolls(n, total: 4, h: 26pt, dark: true, gap: 6pt)
       #v(14pt)
       #block(width: 78%, text(font: f-body, size: 14pt, style: "italic", fill: white, tagline))
       #v(16pt)
@@ -64,6 +65,7 @@
 #let interlude(k, items) = {
   pagebreak(to: "even", weak: true)
   current-case.update(none)
+  [#metadata(k) #label("coffee-" + str(k))]
   footer-label.update("COFFEE BREAK No. " + str(k) + "  ·  FLASH CASES")
   align(center)[
     #tag("COFFEE BREAK No. " + str(k), size: 12pt, tracking: 0.35em, fill: gray-1)
@@ -76,7 +78,7 @@
   set par(justify: true, leading: 0.58em)
   for f in items.slice(0, 3) { flash-card(f) }
   v(1fr)
-  align(center, mono("ANSWERS ON PAGE " , size: 8pt, fill: gray-1) + text(font: f-mono, size: 8pt, fill: gray-1, page-of("flash-answers")))
+  align(center, mono("ANSWERS ON PAGE " , size: 8pt, fill: gray-1) + text(font: f-mono, size: 8pt, fill: gray-1, page-of("fa-" + str(k))))
   pagebreak()
   for f in items.slice(3, 6) { flash-card(f) }
   v(1fr)
@@ -135,7 +137,7 @@
   #v(6pt)
   #image("art/title.jpg", width: 88%)
   #v(4pt)
-  #tag("50 BITE-SIZED BATHROOM MYSTERIES", size: 14pt, tracking: 0.2em)
+  #tag("68 BITE-SIZED BATHROOM MYSTERIES", size: 14pt, tracking: 0.2em)
   #v(-6pt)
   #rolls(3, h: 14pt) #h(6pt) #tag("DIFFICULTY RATED IN TOILET PAPER ROLLS", size: 11pt, tracking: 0.12em, fill: gray-1)
 ]
@@ -159,8 +161,7 @@
   parbreak()
   [No toilets were harmed in the making of this book. Several were mildly inconvenienced.]
   parbreak()
-  [ISBN: ______________________]
-  parbreak()
+  if isbn != "" { [ISBN: #isbn]; parbreak() }
   [First edition, #year]
 }
 #v(0.4in)
@@ -186,9 +187,9 @@
 
   Welcome to the squad. Porcelain Falls is a quiet town with a loud crime rate, and we need someone who can think on their feet. Or, as it turns out, on their seat.
 
-  Inside this file are fifty cases. Each one fits on two facing pages: the story on the left, the statements and evidence on the right. Read carefully. Every clue you need is right there on the page. Nothing is hidden elsewhere, and no lab coat is required. All it takes is your eyes, your brain and a little common sense about how the world works: which way the sun rises, what ice does on a hot day, that sort of thing.
+  Inside this file are fifty cases, plus eighteen flash cases for when you're only passing through. Each case fits on two facing pages: the story on the left, the statements and evidence on the right. Read carefully. Every clue you need is right there on the page. Nothing is hidden elsewhere, and no lab coat is required. All it takes is your eyes, your brain and a little common sense about how the world works: what day comes after Tuesday, why you never leave a sandwich alone with a dog, that sort of thing.
 
-  Write down your verdict. If you're stuck, flip the book over and read the hint printed upside down at the bottom of the page. Then check the solutions at the back, keep score in the Case Log and earn your rank.
+  Write down your verdict. If you're stuck, turn the book upside down and read the hint printed upside down at the bottom of the page. Then check the solutions at the back, keep score in the Case Log and earn your rank.
 
   The cases get harder as you go, and they're rated in toilet paper rolls. Start with a Quick Visit. Work your way up to Cancel Your Plans. And one final case is waiting at the very end for those whose legs can take it.
 
@@ -222,8 +223,8 @@
     [#text(font: f-display, size: 12pt, upper(title)) \ #body]))
   step(1, "The left page", [The case file: what happened, where and when. Clue-hunting starts here.])
   step(2, "The right page", [The suspects' statements, the evidence and the question you need to answer.])
-  step(3, "Your verdict", [Write down your answer, then tick a box: _Solved it_, _Peeked_ or _Someone knocked_.])
-  step(4, "The hint", [Stuck? It's printed upside down at the bottom of the right page. Rotating the book counts as exercise.])
+  step(3, "Your verdict", [Write down your answer, then check a box: _Solved it_, _Peeked_ or _Someone knocked_.])
+  step(4, "The hint", [Stuck? It's printed upside down at the bottom of the right page.])
   step(5, "The solution", [Every answer is explained in full at the back of the book, starting on page #page-of("solutions-start").])
 }
 #pagebreak()
@@ -241,7 +242,7 @@
   set par(justify: false)
   rule(1)[One case per sitting. Two if it's been that kind of day.]
   rule(2)[Everything you need is on the two pages of the case. No special knowledge required, just common sense and a suspicious mind.]
-  rule(3)[Hints are printed upside down. Turning the book over is the only exercise this book requires.]
+  rule(3)[Hints are printed upside down. Turning the book upside down is the only exercise this book requires.]
   rule(4)[The solutions are at the back. No peeking, unless your legs have gone completely numb.]
   rule(5)[If someone knocks, you are legally entitled to finish the paragraph.]
   rule(6)[Never accuse a family member based on this book. Not out loud, anyway.]
@@ -258,7 +259,7 @@
   text(size: 10.5pt, c.title),
   box(width: 100%, repeat(text(fill: gray-2, size: 8pt, " . "))),
   text(font: f-label, size: 11pt, page-of("case-" + str(c.n)))))
-#let toc-part(name, n) = block(spacing: 9pt, above: 13pt)[#rolls(n, total: calc.max(n, 3), h: 11pt) #h(4pt) #text(font: f-display, size: 13pt, upper(name))]
+#let toc-part(name, n) = block(spacing: 9pt, above: 13pt)[#rolls(n, total: 4, h: 11pt) #h(4pt) #text(font: f-display, size: 13pt, upper(name))]
 #align(center, text(font: f-display, size: 30pt)[CONTENTS])
 #v(2pt)
 #toc-part("Part One: Quick Visit", 1)
@@ -272,23 +273,28 @@
 #toc-part("The Final Case: Legs Officially Asleep", 4)
 #toc-row(p3.at(13))
 #v(10pt)
-#block(spacing: 5.2pt, grid(columns: (1fr, auto), column-gutter: 4pt, text(font: f-display, size: 13pt)[THE SOLUTIONS], text(font: f-label, size: 11pt, page-of("solutions-start"))))
-#block(spacing: 5.2pt, grid(columns: (1fr, auto), column-gutter: 4pt, text(font: f-display, size: 13pt)[CASE LOG & DETECTIVE RANK], text(font: f-label, size: 11pt, page-of("case-log"))))
+#let toc-extra(name, pg) = block(spacing: 5.2pt, grid(columns: (auto, 1fr, auto), column-gutter: 4pt, align: bottom, text(font: f-display, size: 12pt, name), box(width: 100%, repeat(text(fill: gray-2, size: 8pt, " . "))), text(font: f-label, size: 11pt, pg)))
+#toc-extra([FLASH CASES: COFFEE BREAKS 1–3], [#page-of("coffee-1"), #page-of("coffee-2"), #page-of("coffee-3")])
+#toc-extra([THE SOLUTIONS], page-of("solutions-start"))
+#toc-extra([FLASH CASE ANSWERS], page-of("fa-1"))
+#toc-extra([THE RESTROOM GUESTBOOK], page-of("guestbook"))
+#toc-extra([CASE LOG & DETECTIVE RANK], page-of("case-log"))
+#toc-extra([WRITE YOUR OWN CASE], page-of("write-own"))
 #pagebreak()
 
 // ═════════════════════════════════════════════════════════════
 //  THE CASES
 // ═════════════════════════════════════════════════════════════
 #footer-on.update(true)
-#divider("PART ONE", "Quick Visit", 1, [Eighteen short cases for a short stay. In and out. Probably.], "CASES 01 – 18", "art/part1.jpg")
+#divider("PART ONE", "Quick Visit", 1, [Eighteen short cases for a short stay. In and out. Probably.], "CASES 1–18", "art/part1.jpg")
 #for c in p1 { case-spread(c, rolls-of(c)) }
 
 #interlude(1, flash.slice(0, 6))
-#divider("PART TWO", "Settle In", 2, [The suspects are getting smarter. Read every word, and keep an eye on the clock.], "CASES 19 – 36", "art/part2.jpg")
+#divider("PART TWO", "Settle In", 2, [The suspects are getting smarter. Read every word, and keep an eye on the clock.], "CASES 19–36", "art/part2.jpg")
 #for c in p2 { case-spread(c, rolls-of(c)) }
 
 #interlude(2, flash.slice(6, 12))
-#divider("PART THREE", "Cancel Your Plans", 3, [Timetables, logic grids and liars who lie about lying. Get comfortable. You'll be here a while.], "CASES 37 – 49", "art/part3.jpg")
+#divider("PART THREE", "Cancel Your Plans", 3, [Timetables, logic grids and liars who lie about lying. Get comfortable. You'll be here a while.], "CASES 37–49", "art/part3.jpg")
 #for c in p3.slice(0, 13) { case-spread(c, rolls-of(c)) }
 
 #interlude(3, flash.slice(12, 18))
@@ -308,7 +314,7 @@
     #v(-4pt)
     #text(font: f-display, size: 50pt, fill: white)[SOLUTIONS]
     #v(10pt)
-    #block(width: 76%, text(font: f-body, size: 14pt, style: "italic", fill: white)[No peeking unless your legs have gone completely numb. We'll know.])
+    #block(width: 76%, text(font: f-body, size: 14pt, style: "italic", fill: white)[Reach a verdict first. If someone knocks twice, you may peek.])
   ]
 })
 #footer-label.update("THE SOLUTIONS")
@@ -321,7 +327,7 @@
       #grid(columns: (auto, 1fr, auto), column-gutter: 7pt, align: horizon,
         box(fill: ink, inset: (x: 5pt, y: 3pt), text(font: f-display, size: 11pt, fill: white, case-number(c.n))),
         text(font: f-display, size: 13pt, upper(c.title)),
-        rolls(rl, total: calc.max(rl, 3), h: 9pt, gap: 1.5pt))
+        rolls(rl, total: 4, h: 9pt, gap: 1.5pt))
       #v(-3pt)
       #text(font: f-mono, size: 8.6pt, weight: "bold")[ANSWER: #upper(c.answer)]
       #v(-3pt)
@@ -332,10 +338,11 @@
 
 #v(10pt)
 #[#metadata("fa") <flash-answers>]
-#block(spacing: 12pt, align(center)[#tag("COFFEE BREAKS 1 – 3", size: 11pt, tracking: 0.3em, fill: gray-1) #v(-8pt) #text(font: f-display, size: 22pt)[FLASH CASE ANSWERS]])
+#block(spacing: 12pt, align(center)[#tag("COFFEE BREAKS 1–3", size: 11pt, tracking: 0.3em, fill: gray-1) #v(-8pt) #text(font: f-display, size: 22pt)[FLASH CASE ANSWERS]])
 #{
-  set par(justify: true, leading: 0.55em)
-  for f in flash {
+  set par(justify: false, leading: 0.55em)
+  for (i, f) in flash.enumerate() {
+    if calc.rem(i, 6) == 0 { [#metadata(i) #label("fa-" + str(calc.quo(i, 6) + 1))] }
     block(breakable: false, spacing: 10pt, grid(columns: (30pt, 1fr), column-gutter: 6pt,
       box(fill: ink, inset: (x: 4pt, y: 2.5pt), text(font: f-display, size: 10pt, fill: white, f.id)),
       [#text(font: f-display, size: 11.5pt, upper(f.title)) #h(4pt) #text(size: 10.4pt, md(f.answer))]))
@@ -348,6 +355,7 @@
 #pagebreak()
 // restroom guestbook
 #footer-label.update("THE RESTROOM GUESTBOOK")
+#[#metadata("gb") <guestbook>]
 #align(center)[#tag("LIKE THE ONE AT THE RUSTY ANCHOR", size: 11pt, tracking: 0.3em, fill: gray-1) #v(-8pt) #text(font: f-display, size: 28pt)[THE RESTROOM GUESTBOOK]
 #v(-8pt) #text(size: 11.5pt, style: "italic")[Leave a message for the next detective. Rate your stay.]]
 #v(2pt)
@@ -411,8 +419,9 @@
 
 // write your own case (spread)
 #footer-label.update("CASE FILE No. 51  ·  YOUR CASE")
+#[#metadata("wo") <write-own>]
 #let field(lbl, h: 20pt) = block(spacing: 11pt, grid(columns: (auto, 1fr), column-gutter: 6pt, align: bottom, tag(lbl, size: 11pt, tracking: 0.08em), line(length: 100%, stroke: 0.6pt + ink)))
-#align(center)[#rolls(0, total: 3, h: 13pt) #v(-4pt) #tag("CASE No. 51  ·  DIFFICULTY: YOU DECIDE", size: 11pt, tracking: 0.2em, fill: gray-1) #v(-8pt) #text(font: f-display, size: 26pt)[WRITE YOUR OWN CASE] #v(-8pt) #text(size: 11.5pt, style: "italic")[Then leave this book where the next person will find it.]]
+#align(center)[#rolls(0, total: 4, h: 13pt) #v(-4pt) #tag("CASE No. 51  ·  DIFFICULTY: YOU DECIDE", size: 11pt, tracking: 0.2em, fill: gray-1) #v(-8pt) #text(font: f-display, size: 26pt)[WRITE YOUR OWN CASE] #v(-8pt) #text(size: 11.5pt, style: "italic")[Then leave this book where the next person will find it.]]
 #v(4pt)
 #field("CASE TITLE")
 #field("LOCATION")
@@ -453,17 +462,18 @@
 // review page
 #footer-label.update("CASE CLOSED")
 #v(1.1in)
+#set par(justify: false)
 #align(center)[
   #tag("ONE LAST CLUE", size: 13pt, tracking: 0.3em, fill: gray-1)
   #v(-6pt)
-  #text(font: f-display, size: 34pt)[THANK YOU,\ DETECTIVE]
+  #block({set par(leading: 0.3em); text(font: f-display, size: 34pt)[THANK YOU,\ DETECTIVE]})
   #v(8pt)
   #rolls(3, h: 18pt, gap: 5pt)
   #v(12pt)
   #block(width: 88%, {
     set par(justify: false, spacing: 1em)
-    set text(size: 12.5pt)
-    [If this book helped you pass the time, or kept you in there a little longer than planned, please consider leaving a short review on Amazon.
+    set text(size: 12.5pt, hyphenate: false)
+    [If this book helped you pass the time, or kept you in there a little longer than planned, please consider leaving a short review wherever you bought it, or passing it on to a friend who spends too long in there.
 
     It takes thirty seconds (about one paragraph's worth of sitting), and it's the only clue other detectives have when they're choosing their next case.
 

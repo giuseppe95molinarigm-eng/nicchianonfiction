@@ -9,15 +9,15 @@
   answer: Lake Porcelain doesn't freeze in August. There was no ice to fall through.
 - id: F3
   title: Low Battery
-  text: Tiffany says she couldn't call for help when her bike was stolen at 3:00 p.m. because "my phone died at, like, five to three." That evening you scroll her social media. At 3:40 p.m. she posted a selfie captioned "worst day ever."
-  answer: Her phone clearly wasn't dead. She posted a selfie from it at 3:40. She never wanted to call for help.
+  text: Tiffany says she couldn't call for help when her bike was stolen at 3:00 p.m. because "my phone died at, like, five to three." That evening you scroll her social media. At 3:02 p.m. she posted a selfie captioned "worst day ever."
+  answer: Her phone clearly wasn't dead. Seven minutes after it supposedly died, she posted a selfie from it. She never wanted to call for help.
 - id: F4
   title: Dry Spell
-  text: The rain began ten minutes ago, a sudden downpour. Mrs. Pratt insists she has been sitting in the library reading room "all afternoon, without moving." Her umbrella, leaning against her chair, is dripping a puddle onto the carpet.
+  text: The rain began ten minutes ago, a sudden downpour. Mrs. Hollister insists she has been sitting in the library reading room "all afternoon, without moving." Her umbrella, leaning against her chair, is dripping a puddle onto the carpet.
   answer: The rain only started ten minutes ago, so her umbrella could only be wet if she'd just come in from outside.
 - id: F5
   title: The Usual Suspect
-  text: Half of Grandma's birthday cake is gone. Little Timmy, whose face is covered in chocolate frosting, points dramatically at the family pet. "Rex ate it!" Rex is a goldfish.
+  text: Half of Grandma's birthday cake is gone. Little Timmy, whose face is covered in chocolate frosting, points dramatically at the family pet. "Captain Fins ate it!" Captain Fins is a goldfish.
   answer: Goldfish don't eat birthday cake, and they rarely leave the bowl. Timmy did it. The frosting is a further clue.
 - id: F6
   title: Fresh Brew
@@ -25,49 +25,49 @@
   answer: Coffee poured two minutes ago would still be hot. A cold mug with a skin on it has been sitting there a long time. He wasn't in the break room when the alarm went off.
 - id: F7
   title: Total Strangers
-  text: '"I''ve never met the man in my life," says Gloria when you mention that the antiques dealer Frederick Moss is missing. "I couldn''t even tell you if he''s tall or short." Two minutes later she sighs, "Poor Freddie. He always did trust the wrong people."'
-  answer: She calls him "Freddie," a nickname only someone who knows him would use, after swearing she'd never met him.
+  text: '"I''ve never met the man in my life," says Mavis when you mention that the antiques dealer Frederick Gable is missing. "I couldn''t even tell you if he''s tall or short." Two minutes later she sighs, "Poor Freddie. He always did trust the wrong people."'
+  answer: She calls him "Freddie," a nickname only a friend would use, and she knows he "always did" trust the wrong people. That's a lot to know about a total stranger.
 - id: F8
-  title: The Extra Day
-  text: A contract surfaces that hands Uncle Bernie's bowling alley to his business partner. It's dated and signed "February 29, 2025." The partner says he watched Bernie sign it that very morning.
-  answer: 2025 wasn't a leap year, so February 29, 2025 never happened. The contract is a forgery.
+  title: Ticket to Ride
+  text: Dale swears his pickup "never left the driveway all night" while the hardware store on Main Street was being robbed. Walking past the truck in his driveway, you spot a yellow slip under the wiper. It's a parking ticket, issued at 11:40 p.m. last night, on Main Street.
+  answer: A truck that never left the driveway can't collect a parking ticket on Main Street. At 11:40 p.m. Dale's truck was parked right outside the hardware store.
 - id: F9
   title: Going Up
-  text: Arthur claims he couldn't have stolen the cash box at 2:00 p.m. because he was "stuck in the elevator at the Porcelain Falls Library from two until three." The library is a charming single-story brick building.
-  answer: A single-story building has no elevator to get stuck in.
+  text: Arthur claims he couldn't have stolen the cash box at 2:00 p.m. because he was "stuck in the elevator at the Porcelain Falls Library from two until three." The library is a charming single-story brick building with no basement.
+  answer: A single-story building with no basement has no elevator to get stuck in.
 - id: F10
-  title: Ancient History
-  text: A smooth-talking dealer offers the museum a bronze coin stamped with a Roman emperor's face and the date "54 B.C." He wants $40,000. The curator laughs him out of the building. How did she know?
-  answer: Nobody in 54 B.C. could have known they were living "before Christ." That dating system was invented centuries later. The coin is a fake.
+  title: Every Step You Take
+  text: Trent says he couldn't have taken the bake-sale cash at 6:00 a.m. because he was "out jogging. Five miles, same as every morning." He proudly shows you his fitness watch. Today's step count so far, at 9:00 a.m., is 340.
+  answer: Five miles is roughly ten thousand steps. A watch that has counted 340 steps all day says Trent didn't jog anywhere this morning.
 - id: F11
-  title: Time in the Garden
-  text: '"I know exactly when I heard the scream," says Mr. Ellwood. "I looked at the sundial in my garden. It was a quarter past eleven at night."'
-  answer: A sundial needs sunlight to tell the time. At 11:15 at night it can't tell you anything.
+  title: Home Team
+  text: '"Last night? I was at Riverside Stadium, cheering on the Pelicans from the front row," says the suspect. "Best seats in the house." You listened to that game on the radio. The Pelicans were playing away, in Albany.'
+  answer: The Pelicans weren't at Riverside Stadium last night. They were in Albany. Nobody watched them from the front row of an empty home stadium.
 - id: F12
   title: Green Thumb
   text: The gardener's alibi for the morning is that he was "planting those sunflowers from seed, the whole row, by the fence." The row of sunflowers by the fence stands six feet tall and is in full bloom.
   answer: Sunflowers planted from seed that morning wouldn't even have sprouted. Six-foot flowers in full bloom took months to grow.
 - id: F13
-  title: Family Business
-  text: At Rosie's Diner, two fathers and two sons each used a restroom stall. Exactly three stalls were used, nobody shared, and nobody used a stall twice. How?
-  answer: There were only three people, a grandfather, his son and his grandson. The middle one is both a father and a son.
+  title: High Noon
+  text: To prove she was at the beach "at noon on the dot" when the jewelry store was robbed, Coco shows you a photo of herself on the sand. The sun is bright, and her shadow stretches across the beach, four times as long as she is tall.
+  answer: At noon the sun is at its highest, so shadows are at their shortest. A shadow four times her height means the sun was low in the sky, early morning or late afternoon. The photo wasn't taken at noon.
 - id: F14
-  title: Birthday Alibi
-  text: '"The day before yesterday I was seventeen," says the suspect. "Next year I''ll turn twenty." Your partner thinks it''s nonsense. You realize it''s true. When is his birthday, and what''s today''s date?'
-  answer: His birthday is December 31, and today is January 1. On December 30 he was 17, he turned 18 on December 31, he'll turn 19 this December and 20 next December.
+  title: Hands Free
+  text: Brock says he was in the airport restroom from 4:00 to 4:20. "Third stall. The flush handle was so stiff I had to kick it." Last year every toilet at Porcelain Falls Regional Airport was replaced with an automatic sensor flusher.
+  answer: Automatic sensor flushers have no handle to kick. Brock was never in that stall.
 - id: F15
-  title: The Missing Dollar
-  text: Three plumbers split a $30 motel room, $10 each. The manager realizes the room costs $25 and sends the bellhop with five $1 bills. The bellhop keeps $2 and gives each plumber $1 back. So each plumber paid $9 (27 in total), plus the bellhop's $2 makes $29. Where's the missing dollar?
-  answer: There's no missing dollar. The $27 the plumbers paid includes the bellhop's $2. $25 for the room plus $2 for the bellhop is $27. Adding the $2 to the $27 counts it twice.
+  title: Close Shave
+  text: Lenny swears he spent all Saturday afternoon at Clipper's Barbershop. "Got the works. Haircut and a hot-towel shave." It's Saturday evening. Lenny's hair is shaggy over his ears, and he has three days of stubble.
+  answer: A man who got a haircut and a shave a few hours ago wouldn't have shaggy hair and three days of stubble. He was never in the barber's chair.
 - id: F16
-  title: Two Attendants
-  text: Two restroom doors. One leads to a spotless restroom, the other to the one that's been OUT OF ORDER since 1987. Each door has an attendant. One always lies and one always tells the truth, and you don't know which is which. You get one question to one attendant. What do you ask?
-  answer: Ask either one, "Which door would the other attendant say is the clean one?" and then take the other door. Either way, the answer points to the wrong door.
+  title: Wrong Day
+  text: '"Check my receipt," says Marla. "At 9:14 last night I was buying gas on Route 9, miles from the bakery." The bakery was robbed last night, Tuesday. Her receipt reads: GAS-N-GO, MON 9:14 PM.'
+  answer: The receipt is from Monday night. It proves nothing about Tuesday. Marla kept an old receipt to fake an alibi.
 - id: F17
-  title: Three Switches
-  text: Outside the restroom are three light switches. Only one controls the bulb inside, and the door is closed. You may flip switches as much as you like, but you may open the door only once. How do you find the right switch?
-  answer: Turn on switch 1 and wait ten minutes. Turn it off, turn on switch 2 and open the door. If the bulb is on, it's switch 2. If it's off but warm, it's switch 1. If it's off and cold, it's switch 3.
+  title: Mud Run
+  text: Dwight says he was running the Porcelain Falls Mud Dash at 10:00 a.m., when the pharmacy was robbed. "Crossed the finish line soaked and filthy." It's noon. He's still wearing his race number and the white sneakers he ran in. They are spotless.
+  answer: Nobody finishes a mud race in spotless white sneakers. Dwight pinned on a race number for show. He never ran.
 - id: F18
   title: Light Reading
-  text: '"Where was I between 3:00 and 3:20? In the restroom, reading," says the suspect. "I finished War and Peace. The whole thing. Great ending." Your copy of War and Peace has 1,225 pages.'
+  text: '"Where was I between 3:00 and 3:20? In the restroom, reading," says the suspect. "I finished _War and Peace_. The whole thing. Great ending." Your copy of _War and Peace_ has 1,225 pages.'
   answer: Nobody reads 1,225 pages in twenty minutes, even in the restroom. That's about one page a second. He wasn't in there reading. He was somewhere else.

@@ -5,9 +5,9 @@
   location: Whitmore Manor, dining room
   time: Saturday, 10:10 p.m.
   intro: |-
-    At 10:00 p.m. Lionel Whitmore called the police to report that his painting had been stolen from his dining room during a blackout. It's a small but outrageously expensive Dutch still life of a single lemon.
+    At 10:05 p.m. Lionel Whitmore called the police to report that his painting had been stolen from his dining room during a blackout. It's a small but outrageously expensive Dutch still life of a single lemon.
 
-    "The lights went out about ten minutes ago," he tells you. "I fumbled around, found these candles in a drawer and lit them. When I came back in, the lemon was gone!"
+    "The lights went out about ten minutes ago," he tells you. "I fumbled around, found a box of new candles in the sideboard and lit two. When I came back in, the lemon was gone!"
 
     Two tall candles flicker on the table. You pick one up and read the label on the base: _BEESWAX TAPER, 12 INCHES. BURNS EVENLY AT ONE INCH PER HOUR._ Both candles are now about nine inches tall, and wax has pooled and hardened on the tablecloth.
 
@@ -28,7 +28,7 @@
   hint: Measure the candles. Then do a little subtraction.
   answer: Lionel staged it himself
   solution: |-
-    The candles started out as brand-new 12-inch tapers burning one inch per hour. They're now down to about nine inches, so they've been burning for about three hours. They were lit around 7:00 p.m., not "the moment the power went" at 10:00. Mrs. Pell's power never went out either. Lionel lit the candles hours earlier for a romantic dinner for one, then hid the painting and invented the blackout so he could claim the two-million-dollar insurance. The lemon was found in his wine cellar, behind a case of very average merlot.
+    The candles started out as brand-new 12-inch tapers burning one inch per hour. They're now down to about nine inches, so they've been burning for about three hours. They were lit around 7:00 p.m., not "the moment the power went" at 10:00. Lionel lit the candles hours earlier for a romantic dinner for one, then hid the painting and invented the blackout so he could claim the two-million-dollar insurance. The lemon was found in his wine cellar, behind a case of very average merlot.
 
 - n: 20
   title: The Mustache Incident
@@ -36,7 +36,7 @@
   location: St. Bartholomew's Academy
   time: Monday, 7:45 a.m.
   intro: |-
-    Overnight, someone drew a magnificent curly mustache, in permanent marker, on the official portrait of Principal Agnes Whitlock that hangs outside the second-floor bathroom. It's a truly excellent mustache. It suits her. She does not agree.
+    On Friday afternoon, someone drew a magnificent curly mustache, in permanent marker, on the official portrait of Principal Hazel Whitlock that hangs outside the second-floor bathroom. It's a truly excellent mustache. It suits her. She does not agree.
 
     Four students had detention on Friday afternoon in the room next to that bathroom, and only they had the chance. One of them is the artist.
 
@@ -100,36 +100,36 @@
 
     Only two routes lead from town to the lighthouse: the cliff road, which runs past the busy café patio, and a narrow path along the beach below the cliffs. At about 2:50, three people on the café patio saw a figure in a yellow raincoat hurrying up the cliff road toward the lighthouse. In this fishing town, half the population owns a yellow raincoat.
 
-    The tide table is pinned to the café's notice board:
+    The tide table is pinned to the café's bulletin board:
 
     _THURSDAY: LOW TIDE 9:12 A.M., HIGH TIDE 3:05 P.M. CAUTION: BEACH PATH UNDERWATER FOR TWO HOURS EITHER SIDE OF HIGH TIDE._
   evidence:
     - type: statements
       items:
-        - name: Molly Quinn
+        - name: Molly Tremaine
           role: owns a yellow raincoat
           says: I was nowhere near the cliff road. At three I was walking my dog along the beach path below the cliffs, all the way out to the point and back.
-        - name: Ezra Thorne
+        - name: Silas Thorne
           role: owns a yellow raincoat
-          says: I was out on my boat, the Salty Margaret, pulling lobster traps from noon till five.
-          note: The harbor master confirms the Salty Margaret was out all afternoon.
-        - name: Walt Pryor
+          says: I was out on my boat, the _Salty Margaret_, pulling lobster traps from noon till five.
+          note: The harbor master confirms the _Salty Margaret_ was out all afternoon.
+        - name: Ned Pryor
           role: owns a yellow raincoat
           says: I was on the café patio all afternoon. I'm the one who wouldn't stop talking about the weather.
           note: Everyone on the patio confirms it, wearily.
   question: Who took the telescope?
   hint: Where was the beach path at 3:00?
-  answer: Molly Quinn
+  answer: Molly Tremaine
   solution: |-
     High tide was at 3:05, and the beach path is underwater for two hours either side of it, from about 1:05 to 5:05. At 3:00 nobody was walking a dog along that path to the point and back. It was under the sea. Molly's alibi is impossible. She was the figure in the yellow raincoat on the cliff road. The telescope turned up in her dog's bed. The dog says he knew nothing about it.
 
 - n: 23
   title: Swipe Right
   kind: story
-  location: Fenwick Labs, Secure Wing
+  location: Quimby Labs, Secure Wing
   time: Tuesday, between 9:00 and 9:30 p.m.
   intro: |-
-    The secret formula for _Everfresh_, Fenwick Labs' new bathroom air freshener ("a meadow after rain, in every room"), was copied from the lab computer last night. The computer's own records show the copying ran for at least twenty minutes, all of it between 9:00 and 9:30 p.m.
+    The secret formula for _Meadowmist_, Quimby Labs' new bathroom air freshener ("a meadow after rain, in every room"), was copied from the lab computer last night. The computer's own records show the copying ran for at least twenty minutes, all of it between 9:00 and 9:30 p.m., and the program needed someone at the keyboard the whole time.
 
     The computer sits in the Computer Room inside the Secure Wing. Getting _into_ the wing or the Computer Room takes a keycard swipe, and every swipe is logged. You can _leave_ the Computer Room without swiping, through a push-bar door. Leaving the wing takes another swipe at the entrance. The wing also has its own restroom, which needs no card.
 
@@ -141,26 +141,26 @@
       rows:
         - ["8:40 PM", "R. Banerjee", "Wing entrance (IN)"]
         - ["8:45 PM", "R. Banerjee", "Computer Room (IN)"]
-        - ["8:52 PM", "T. Holt", "Wing entrance (IN)"]
+        - ["8:52 PM", "T. Voight", "Wing entrance (IN)"]
         - ["8:58 PM", "R. Banerjee", "Wing entrance (OUT)"]
         - ["9:02 PM", "M. Ortiz", "Wing entrance (IN)"]
-        - ["9:04 PM", "T. Holt", "Computer Room (IN)"]
-        - ["9:06 PM", "T. Holt", "Wing entrance (OUT)"]
+        - ["9:04 PM", "T. Voight", "Computer Room (IN)"]
+        - ["9:06 PM", "T. Voight", "Wing entrance (OUT)"]
         - ["9:09 PM", "M. Ortiz", "Computer Room (IN)"]
         - ["9:35 PM", "M. Ortiz", "Wing entrance (OUT)"]
     - type: statements
       items:
         - name: Rita Banerjee
           says: I printed a report in the Computer Room and left before nine.
-        - name: Tom Holt
+        - name: Tom Voight
           says: I ducked in to grab my headphones and went straight home.
         - name: Mia Ortiz
-          says: I dropped a file in the Computer Room, then spent the rest of the time in the restroom. Bad shrimp.
-  question: Who copied the Everfresh formula?
+          says: I dropped a file in the Computer Room, then sat in the restroom on a call with my mother. It's the only spot in the wing with a signal.
+  question: Who copied the Meadowmist formula?
   hint: Who could have been in the Computer Room for twenty straight minutes between 9:00 and 9:30?
   answer: Mia Ortiz
   solution: |-
-    The copying needed at least twenty minutes in the Computer Room between 9:00 and 9:30. Rita left the whole wing at 8:58. Tom entered the Computer Room at 9:04 and swiped out of the wing two minutes later. Only Mia had the time. She entered the Computer Room at 9:09 and didn't leave the wing until 9:35, a gap of twenty-six minutes. The "bad shrimp" story was cover for the time she spent at the keyboard. The formula was on a flash drive hidden in her bag of throat lozenges.
+    The copying needed at least twenty minutes in the Computer Room between 9:00 and 9:30. Rita left the whole wing at 8:58. Tom entered the Computer Room at 9:04 and swiped out of the wing two minutes later. Only Mia had the time. She entered the Computer Room at 9:09 and didn't leave the wing until 9:35, a gap of twenty-six minutes. The "call with Mom" was cover for the time she spent at the keyboard. The formula was on a flash drive hidden in her bag of throat lozenges.
 
 - n: 24
   title: Off by One Key
@@ -183,22 +183,22 @@
     Each letter Benny hit is one key to the right of the letter he meant. Shift every letter one key left on the keyboard: Y becomes T, J becomes H, R becomes E, and so on. The message reads: THE GOODS ARE IN THE RED VAN AT THE DOCK. At the dock you find a red van with forty-two autographed bowling balls inside, along with Benny's accomplice, who was trying to read his own text message.
 
 - n: 25
-  title: Green With Envy
+  title: Green with Envy
   kind: story
   location: Porcelain Falls Baking Championship, Tent B
   time: Saturday, 1:00 p.m.
   intro: |-
-    The semifinal of the Porcelain Falls Baking Championship was going beautifully until the judges tasted Rosalind Pike's lemon chiffon cake and the head judge sprinted for the restroom. Someone had swapped the sugar in Rosalind's canister for salt. A lot of salt.
+    The semifinal of the Porcelain Falls Baking Championship was going beautifully until the judges tasted Rosalind Vetch's lemon chiffon cake and the head judge sprinted for the restroom. Someone had swapped the sugar in Rosalind's canister for salt. A lot of salt.
 
-    The swap could only have happened during the fifteen-minute break at noon, when the bakers stepped away from their stations. You inspect Rosalind's canister, now full of salt, and find a fresh smudge of bright green powder on the lid. You taste a speck. It's matcha, powdered green tea.
+    The swap could only have happened during the fifteen-minute break at noon, when the bakers stepped away from their stations. You inspect Rosalind's canister, now full of salt, and find a fresh thumbprint of bright green powder on the lid. You taste a speck. It's matcha, powdered green tea.
 
-    The recipe board at the tent entrance lists every baker's ingredients. Only two bakers used matcha today: Hiro Tanaka (matcha roll cake) and Beatrice Lund (pistachio-matcha tart). Nobody else had any at their station, and the stuff gets everywhere.
+    The recipe board at the tent entrance lists every baker's ingredients. Only two bakers used matcha today: Toby Lang (matcha roll cake) and Beatrice Lund (pistachio-matcha tart). Nobody else had any at their station, and the stuff gets everywhere.
   evidence:
     - type: statements
       items:
-        - name: Hiro Tanaka
+        - name: Toby Lang
           role: matcha roll cake
-          says: At the break I went to the restroom, then sat outside with the camera crew for the whole fifteen minutes. They were filming my "emotional backstory."
+          says: At the break I sat outside with the camera crew for the whole fifteen minutes. They were filming my 'emotional backstory.'
           note: The footage shows him in front of the camera the entire break.
         - name: Beatrice Lund
           role: pistachio-matcha tart
@@ -209,18 +209,18 @@
           says: I went over to Rosalind's station because I thought I smelled burning. It was nothing. I didn't touch anything.
           note: His hands, sleeves and apron are spotless. Not a speck of green anywhere.
   question: Who sabotaged the cake?
-  hint: The green smudge narrows it to two people. Can you rule one out?
+  hint: The green thumbprint narrows it to two people. Can you rule one out?
   answer: Beatrice Lund
   solution: |-
-    The green smudge on the lid is matcha, and only two bakers had matcha today: Hiro and Beatrice. Hiro spent the whole break in front of a film crew, so he's ruled out. Gordon admits he went to Rosalind's station, but he had no matcha at all and there's no green on him anywhere. That leaves Beatrice, who "didn't move" from her station right next to Rosalind's. Her own canisters turned out to be full of Rosalind's sugar. The head judge has made a full recovery.
+    The green thumbprint on the lid is matcha, and only two bakers had matcha today: Toby and Beatrice. Toby spent the whole break in front of a film crew, so he's ruled out. Gordon admits he went to Rosalind's station, but he had no matcha at all and there's no green on him anywhere. That leaves Beatrice, who "didn't move" from her station right next to Rosalind's. Her own canisters turned out to be full of Rosalind's sugar. The head judge has made a full recovery.
 
 - n: 26
   title: The Long Meeting
   kind: story
-  location: Hargrove Industries
+  location: Kittredge Industries
   time: Wednesday, 2:00 to 4:00 p.m.
   intro: |-
-    During a two-hour budget meeting, someone slipped out to CEO Diane Hargrove's office and erased every file on her laptop, tragically including her fantasy football spreadsheets.
+    During a two-hour budget meeting, someone slipped out to CEO Diane Kittredge's office and erased every file on her laptop, tragically including her fantasy football spreadsheets.
 
     The laptop's log shows the erasing started at exactly 3:14 p.m. and needed ten uninterrupted minutes of someone at the keyboard, until 3:24.
 
@@ -232,10 +232,10 @@
       title: Meeting minutes, exits and returns
       header: [Name, Left, Returned, Excuse given]
       rows:
-        - ["Amir Haddad", "2:15", "2:22", "\"Quick one.\""]
-        - ["Brenda Sloane", "2:55", "3:20", "\"There was a line.\""]
-        - ["Carl Mendes", "3:05", "3:33", "\"I had the chili at lunch.\""]
-        - ["Dolores Finch", "3:10", "3:40", "\"Took a phone call in there.\""]
+        - ["Amir Haddad", "2:15", "2:22", "“Quick one.”"]
+        - ["Brenda Sloane", "2:55", "3:20", "“There was a line.”"]
+        - ["Carl Mendes", "3:05", "3:33", "“I had the chili at lunch.”"]
+        - ["Dolores Finch", "3:10", "3:40", "“Took a phone call in there.”"]
   question: Who erased the CEO's laptop?
   hint: The longest break isn't automatically the guilty one. Work out the latest someone could leave and the earliest they could be back.
   answer: Carl Mendes
@@ -270,15 +270,15 @@
   hint: Clues 1, 3 and 4 make a chain of four different star ratings.
   answer: Bo, for Luigi's
   solution: |-
-    Clues 3, 1 and 4 chain together: Cass gave fewer stars than the Taco Loco reviewer, who gave exactly one fewer than Dev, who gave exactly one fewer than the Luigi's reviewer. With ratings of 2 to 5, Cass gave 2, Taco Loco got 3, Dev gave 4 and Luigi's got 5. Ann and Bo reviewed Taco Loco and Luigi's. The Golden Wok reviewer gave Ann's score plus more, and if Ann had given 5 that would be impossible, so Ann reviewed Taco Loco (3) and Bo gave Luigi's 5 stars. The Golden Wok score is higher than 3, so it's Dev's 4, and Cass gave The Grill 2. Luigi's owner had paid Bo in free tiramisu.
+    Clues 3, 1 and 4 chain together: Cass gave fewer stars than the Taco Loco reviewer, who gave exactly one fewer than Dev, who gave exactly one fewer than the Luigi's reviewer. With ratings of 2 to 5, Cass gave 2, Taco Loco got 3, Dev gave 4 and Luigi's got 5. Ann and Bo reviewed Taco Loco and Luigi's. The Golden Wok reviewer gave more stars than Ann, and if Ann had given 5 that would be impossible, so Ann reviewed Taco Loco (3) and Bo gave Luigi's 5 stars. The Golden Wok score is higher than 3, so it's Dev's 4, and Cass gave The Grill 2. Luigi's owner had paid Bo in free tiramisu.
 
 - n: 28
   title: Rise and Shine
   kind: story
-  location: The Pacific Crest Hotel, California
+  location: The Pacific Crest Hotel, Oregon
   time: Sunday, 6:30 a.m.
   intro: |-
-    The Pacific Crest Hotel sits on the bluffs above Seabright Beach, on the coast of California. Every room on the hotel's west side looks straight out over the Pacific Ocean. Every room on the east side looks out over the parking garage and, beyond that, the hills.
+    The Pacific Crest Hotel sits on the bluffs above Cormorant Cove, on a straight stretch of the Oregon coast. Every room on the hotel's west side faces due west, straight out over the Pacific Ocean. Every room on the east side looks out over the parking garage and, beyond that, the hills.
 
     At 6:30 this morning, Mrs. Eleanor Vance's diamond tiara was taken from her fourth-floor room while she was downstairs at sunrise yoga. Nobody can vouch for three guests on the same floor at 6:30. You find them at breakfast, and they're all eating very slowly.
   evidence:
@@ -291,15 +291,15 @@
           role: Room 417, garage side
           says: I was asleep until seven. Earplugs and a sleep mask. I'm told I snore like a garbage disposal.
           note: Housekeeping heard the snoring through the door at 6:30.
-        - name: Pete Novak
+        - name: Doug Novak
           role: Room 420, garage side
-          says: I was in the bathroom. For a while. The seafood buffet and I had a disagreement.
-          note: His neighbor heard him groaning through the wall at 6:30.
+          says: I was in the hotel gym, on the treadmill. Nobody else is crazy enough to be there at 6:30.
+          note: The gym's key-card log shows him entering at 6:10 and leaving at 7:05.
   question: Whose story doesn't add up?
   hint: Which direction does the sun rise in?
   answer: Gregory Lamb
   solution: |-
-    The sun rises in the east. On the coast of California the Pacific Ocean is to the west, so the sun sets over the water there. It never rises out of it. Gregory couldn't have watched the sun "rising right out of the water" from an ocean-side balcony. His alibi is invented, and that's also why he has no photos to show. The tiara was in his room's ice bucket, under the ice.
+    The sun rises in the east. Gregory's ocean-side balcony faces due west, with the whole hotel at his back, so at sunrise the sun was coming up behind the building, over the hills. From that balcony you can watch the sun set into the Pacific, but you can't see it rise at all, let alone "rising right out of the water." His alibi is invented, and that's also why he has no photos to show. The tiara was in his room's ice bucket, under the ice.
 
 - n: 29
   title: The Last Will of Barnaby Flush
@@ -319,18 +319,18 @@
       items:
         - name: Desmond
           role: nephew
-          says: Uncle Barnaby trusted me. He wrote it right in front of me. I remember the day perfectly, a sunny afternoon at the end of April.
+          says: Uncle Barnaby trusted me. He wrote it right in front of me, and I remember the date perfectly, because it was my birthday. April thirty-first. He even sang to me.
         - name: Cousin Prudence
           says: That's not his handwriting! Barnaby always dotted his i's with tiny circles.
           note: You check. Every i is dotted with a tiny circle.
         - name: Aunt Mildred
           says: He couldn't have written anything in 2024. He spent the whole year in Florida.
-          note: Barnaby's passport and calendar show he was at Flush Manor for most of 2024.
+          note: Barnaby's calendar and doctor's records show he was at Flush Manor for most of 2024.
   question: Is the new will genuine?
   hint: Count the days in each month on your knuckles.
   answer: No. Desmond forged it.
   solution: |-
-    April has only 30 days. There is no "thirty-first day of April." Barnaby was a man precise enough to dot every i with a tiny circle, and he would never have dated his will on a day that doesn't exist. Desmond forged it. He copied the handwriting and the circles perfectly but forgot to check the calendar. Prudence and Mildred were both wrong, but honestly mistaken, not lying. The estate will be split three ways, as Barnaby intended.
+    April has only 30 days. There is no "thirty-first day of April," yet Desmond swears he watched Barnaby write the will on that very day, his own birthday. Nobody remembers their own birthday as a day that doesn't exist. (His driver's license says March 3.) Desmond forged the will. He copied the handwriting and the circles perfectly but forgot to check the calendar. Prudence and Mildred were both wrong, but honestly mistaken, not lying. The estate will be split three ways, as Barnaby intended.
 
 - n: 30
   title: Mr. Bubbles Is Missing
@@ -342,11 +342,11 @@
 
     _"WE HAVE YOU'RE FISH. LEAVE $500 IN THE BIRDBATH BY FRIDAY. YOUR DEFINATELY GOING TO WANT HIM BACK. HE IS FINE. HE IS IN A BUCKET."_
 
-    Three members of the Koi Society have a long-running feud with Mr. Bubbles' owner. With their permission, you scroll through messages each of them recently posted in the Society's group chat.
+    Three members of the Koi Society have a long-running feud with Mr. Bubbles's owner. With their permission, you scroll through messages each of them recently posted in the Society's group chat.
   evidence:
     - type: texts
       items:
-        - name: Harold Finch
+        - name: Harold Pembry
           msgs:
             - Your all invited to my potluck Saturday. Bring a dish!
             - I definitely saw a heron by the pond last week. Keep an eye out.
@@ -356,7 +356,7 @@
             - You're all overreacting about the lilies. We should definately get a new filter though.
         - name: Walter Gibbs
           msgs:
-            - Your going to regret that vote, Margaret.
+            - Your going to regret that vote, Doris.
             - Its definately you're problem, not mine.
   question: Who wrote the ransom note?
   hint: The note makes three different mistakes. Find the person who makes all three.
@@ -417,7 +417,7 @@
           role: has visited every Sunday for ten years
           says: Barksalot adores me, but I was at my bridge club until midnight and then home in bed. I don't break into houses at my age. My knees won't allow it.
           note: The moment she walks in, Sir Barksalot rolls over for a belly rub.
-        - name: Leo Brandt
+        - name: Leo Farrow
           role: neighbor's teenage son
           says: Everyone on this street knows about that key. I was gaming online all night. Check my scores.
           note: Sir Barksalot barks furiously at Leo through the window.
@@ -425,7 +425,7 @@
   hint: Sometimes the most important clue is a sound nobody heard.
   answer: Aunt Sylvie
   solution: |-
-    Sir Barksalot barks at everyone who isn't family or a beloved regular, and last night he didn't make a sound, so the intruder was someone he knows and adores. Rick and Leo both get the full Barksalot treatment. Only Aunt Sylvie gets a belly-rub welcome. Her "bad knees" climbed the porch steps just fine at 1:00 a.m. The coin jar was in her knitting bag. She said she was "just borrowing it."
+    Sir Barksalot barks at everyone who isn't family or a beloved regular, and last night he didn't make a sound, so the intruder was someone he knows and adores. Rick and Leo both get the full Barksalot treatment. Only Aunt Sylvie gets a belly-rub welcome. Her knees, which "won't allow it," climbed the porch steps just fine at 1:00 a.m. The coin jar was in her knitting bag. She said she was "just borrowing it."
 
 - n: 33
   title: Coat Check
@@ -455,14 +455,14 @@
         - name: Penelope Hart
           says: I only got here at 9:30. I missed the toast completely, and the brush was long gone by then.
           note: Coat ticket 132.
-        - name: Julian Rook
+        - name: Jasper Rook
           says: I came straight from the airport. I walked in at about 9:35.
           note: Coat ticket 207.
   question: Who's lying about when they arrived?
   hint: Tickets go out in order. Where does each ticket number fit in Oliver's ledger?
   answer: Penelope Hart
   solution: |-
-    Tickets are handed out in strict order. Ticket 214 comes after ticket 210, issued at 9:40, so the Count really did arrive late. Ticket 207 falls between 200 (9:15) and 210 (9:40), which fits Julian's 9:35. But ticket 132 falls between 100 (7:55) and 150 (8:40), so Penelope arrived at about 8:20, more than an hour before the toast. She was inside the building all along. The silver brush was in her evening bag, with one hundred brushstrokes' worth of soprano hair still in it.
+    Tickets are handed out in strict order. Ticket 214 comes after ticket 210, issued at 9:40, so the Count really did arrive late. Ticket 207 falls between 200 (9:15) and 210 (9:40), which fits Jasper's 9:35. But ticket 132 falls between 100 (7:55) and 150 (8:40), so Penelope arrived at about 8:25, nearly an hour before the toast. She was inside the building all along. The silver brush was in her evening bag, with one hundred brushstrokes' worth of soprano hair still in it.
 
 - n: 34
   title: The Great Shortage
@@ -470,7 +470,7 @@
   location: Porcelain Falls
   time: The week of the factory strike
   intro: |-
-    When workers at the Porcelain Falls toilet paper factory went on strike, the town panicked. Mayor Stubbs issued an emergency rule: _no more than 24 rolls per household this week._
+    When workers at the Porcelain Falls toilet paper factory went on strike, the town panicked. Mayor Stubbs issued an emergency rule: _no more than 36 rolls per household this week._
 
     Four neighbors on Cedar Lane each shopped at a different store, and each came home with a different number of rolls: 12, 24, 36 or 48. Clearly someone broke the mayor's rule, and the neighborhood watch wants to know who.
 
@@ -478,21 +478,21 @@
   clues:
     - The MegaMart shopper bought exactly 12 more rolls than Uri.
     - Uri bought more rolls than the Pharmacy shopper.
-    - The Bulk Barn shopper bought exactly 12 more rolls than Ruth.
+    - The Bulk Depot shopper bought exactly 12 more rolls than Ruth.
     - The Pharmacy shopper bought more rolls than Tess.
   evidence:
     - type: grid
       people: [Ruth, Sam, Tess, Uri]
       cats:
         - name: Store
-          values: [Bulk Barn, Corner Shop, MegaMart, Pharmacy]
+          values: [Bulk Depot, Corner Store, MegaMart, Pharmacy]
         - name: Rolls
           values: ["12", "24", "36", "48"]
   question: Who's the hoarder with 48 rolls, and where did they shop?
   hint: Clues 4, 2 and 1 line four people up from the smallest pile to the biggest.
   answer: Sam, at MegaMart
   solution: |-
-    Clues 4, 2 and 1 chain together: Tess bought fewer than the Pharmacy shopper, who bought fewer than Uri, who bought exactly 12 fewer than the MegaMart shopper. Four different amounts, so Tess has 12, the Pharmacy shopper 24, Uri 36 and the MegaMart shopper 48. Ruth and Sam are the Pharmacy and MegaMart shoppers. The Bulk Barn shopper bought 12 more than Ruth. If Ruth had 48 that's impossible, so Ruth bought 24 at the Pharmacy and Bulk Barn's 36 belongs to Uri. Sam bought 48 at MegaMart, and Tess got her 12 at the Corner Shop. Sam's garage now has a sign on it: TOWN RESERVE.
+    Clues 4, 2 and 1 chain together: Tess bought fewer than the Pharmacy shopper, who bought fewer than Uri, who bought exactly 12 fewer than the MegaMart shopper. Four different amounts, so Tess has 12, the Pharmacy shopper 24, Uri 36 and the MegaMart shopper 48. Ruth and Sam are the Pharmacy and MegaMart shoppers. The Bulk Depot shopper bought 12 more than Ruth. If Ruth had 48 that's impossible, so Ruth bought 24 at the Pharmacy and Bulk Depot's 36 belongs to Uri. Sam bought 48 at MegaMart, and Tess got her 12 at the Corner Store. Sam's garage now has a sign on it: TOWN RESERVE.
 
 - n: 35
   title: Twenty Minutes Fast

@@ -10,5 +10,5 @@
 
 Build (requires `pip install typst`):
 
-    python3 tools/build.py "Ida Clue"   # author defaults to Ida Clue
+    python3 tools/build.py "Ida Clue" "978-..."   # author (default Ida Clue) and optional ISBN
     python3 tools/check.py     # every case must be a clean two-page spread

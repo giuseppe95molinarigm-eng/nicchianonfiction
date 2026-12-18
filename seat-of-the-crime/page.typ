@@ -14,5 +14,7 @@
     })
   set text(font: f-body, size: 11pt, fill: ink, lang: "en", region: "us", hyphenate: true)
   set par(justify: true)
+  // typewriter apostrophes in plain strings -> typographic ones (measurements like 5'10" are left alone)
+  show regex("[A-Za-z]'"): it => it.text.slice(0, 1) + "’"
   body
 }

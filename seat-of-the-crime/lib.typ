@@ -79,7 +79,7 @@
 #let hint-flip(c) = align(center, rotate(180deg, reflow: true,
   block(width: 100%, inset: (y: 2pt))[
     #set par(justify: false)
-    #tag("HINT", size: 9pt, fill: gray-1) #h(4pt) #text(font: f-body, size: 9.5pt, style: "italic", fill: gray-1, md(c.hint))
+    #tag("HINT", size: 10.5pt, fill: ink) #h(4pt) #text(font: f-body, size: 10.5pt, style: "italic", fill: ink, md(c.hint))
   ]))
 
 #let verdict-row = {
@@ -327,7 +327,7 @@
        #v(-14pt)
        #text(font: f-display, size: 46pt, fill: white, top-edge: "cap-height", bottom-edge: "baseline")[No. #case-number(c.n)]],
       [#v(4pt)
-       #rolls(rl, h: 15pt, dark: true, total: calc.max(rl, 3))
+       #rolls(rl, h: 15pt, dark: true, total: 4)
        #v(-6pt)
        #tag(upper(level-name(rl)), size: 10pt, fill: gray-3, tracking: 0.14em)])
   })
@@ -347,7 +347,7 @@
     let fld(l, v) = block(width: 100%, inset: (x: 6pt, y: 4pt), spacing: 0pt)[#set par(justify: false); #mono(l, size: 6.4pt, fill: gray-1)\ #v]
     grid(columns: (1fr, 1fr), stroke: 0.6pt + ink,
       fld("CASE NO.", text(font: f-display, size: 20pt, case-number(c.n))),
-      fld("DIFFICULTY", [#v(1pt)#rolls(rl, h: 14pt, total: calc.max(rl, 3)) #h(4pt) #mono(upper(level-name(rl)), size: 7pt)]),
+      fld("DIFFICULTY", [#v(1pt)#rolls(rl, h: 14pt, total: 4) #h(4pt) #mono(upper(level-name(rl)), size: 7pt)]),
       fld("LOCATION", mono(c.location, size: 8.4pt)),
       fld("TIME OF INCIDENT", mono(c.time, size: 8.4pt)),
     )
@@ -373,7 +373,7 @@
   place(top + left, dx: -lm - 10pt, dy: -m-top + 0.56in, rotate(-3deg, tape(page-w + 20pt, txt: "CRIME SCENE  ·  DO NOT FLUSH", h: 18pt)))
   v(0.52in)
   align(center)[
-    #rolls(rl, h: 13pt, total: calc.max(rl, 3))
+    #rolls(rl, h: 13pt, total: 4)
     #v(-4pt)
     #v(-2pt)
     #tag("CASE No. " + case-number(c.n) + "  ·  " + upper(level-name(rl)), size: 11pt, tracking: 0.2em, fill: gray-1)

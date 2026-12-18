@@ -11,7 +11,7 @@
 
     Between 8:00 and 9:00, exactly three guests went upstairs. Each one swears they only used the bathroom.
 
-    While you take notes, Agatha's nine-year-old grandson Milo tugs your sleeve. In a whisper, he confesses that at 7:55 he sneaked upstairs and flipped the bathroom roll so it hung _under_. "It was an experiment," he says. "Don't tell Grandma." He never touched it again, and he hasn't told anyone else.
+    While you take notes, Agatha's nine-year-old grandson Milo tugs at your sleeve. In a whisper, he confesses that at 7:55 he sneaked upstairs and flipped the bathroom roll so it hung _under_. "It was an experiment," he says. "Don't tell Grandma." He never touched it again, and he hasn't told anyone else.
 
     You check the bathroom yourself. The roll is still hanging under.
   evidence:
@@ -48,20 +48,20 @@
   evidence:
     - type: statements
       items:
-        - name: Earl Duffy
+        - name: Elroy Duffy
           role: night cook
           says: I was in the john when it happened. Looked out the little window and saw a guy in a red jacket hop the back fence and run for the bus stop. Tall guy. Mustache. Limping on his left leg.
-        - name: Lou Tran
+        - name: Lou Pickett
           role: dishwasher
           says: I was out back by the dumpster on my break the whole time. Nobody came over that fence. Just a raccoon. Big one.
-        - name: Vince Moretti
+        - name: Vince Halloran
           role: trucker, booth four
           says: I was asleep with my face in a plate of hash browns. Woke up when Rosie screamed. I don't remember anything after the second cup of coffee.
   question: Whose story falls apart?
   hint: Think about what can be seen through that restroom window.
-  answer: Earl Duffy, the night cook
+  answer: Elroy Duffy, the night cook
   solution: |-
-    The restroom window is thick, pebbled privacy glass that turns everything outside into a blur, and it has been painted shut since 1987. Nobody could see a red jacket through it, let alone a mustache and a limp on the left leg. Earl invented the man in the red jacket to send you running to the bus stop. The $412 was in a coffee can in the walk-in freezer, under a bag of frozen peas.
+    The restroom window is thick, pebbled privacy glass that turns everything outside into a blur, and it has been painted shut since 1987. Nobody could see a red jacket through it, let alone a mustache and a limp on the left leg. Elroy invented the man in the red jacket to send you running to the bus stop. The $412 was in a coffee can in the walk-in freezer, under a bag of frozen peas.
 
 - n: 3
   title: The Kidnapping of Doughlores
@@ -113,19 +113,19 @@
         - name: Oswald Huxley
           role: rival gardener
           says: I was in my greenhouse all afternoon, repotting begonias. Alone, sadly. Begonias make terrible witnesses.
-        - name: Kyle Brandt
+        - name: Zack Delgado
           role: age 16
           says: I was at the skate park from noon till four. Ask Marcus, Dev and Tasha.
           note: All three friends confirm it, and they have the time-stamped videos to prove it.
         - name: Ernest Dobbs
           role: retiree
           says: I sat on that bench across the street from noon to three, reading my newspaper. If anyone had touched that gnome, I'd have seen it. Nobody did.
-          note: He wears pressed beige trousers. His wife says he's had them on all day. They are spotless.
+          note: He wears pressed beige pants. His wife says he's had them on all day. They are spotless, and so is the newspaper folded under his arm.
   question: Whose story doesn't hold up, and why?
   hint: Look at everyone's clothes, including your own.
   answer: Ernest Dobbs
   solution: |-
-    The bench was painted at 11:30 and takes six hours to dry. Anyone who sat on it from noon to three would have green paint all over the seat of their trousers. One lean was enough to turn your sleeve green. Dobbs's beige trousers are spotless, so he was never on that bench. Sir Reginald was found in his garage wearing a tiny fake mustache as a disguise. Dobbs had lost the gnome competition to Mrs. Fitch six years in a row.
+    The bench was painted at 11:30 and takes six hours to dry. Anyone who sat on it from noon to three would have green paint all over the seat of their pants. One lean was enough to turn your sleeve green. Dobbs's beige pants are spotless, so he was never on that bench. Sir Reginald was found in his garage wearing a tiny fake mustache as a disguise. Dobbs had lost the gnome competition to Mrs. Fitch six years in a row.
 
 - n: 5
   title: Mirror, Mirror
@@ -160,13 +160,13 @@
 
     You arrive at 8:50. It's five degrees outside, and the hall's ancient radiators are blasting like a sauna. The moment you step inside, your glasses fog up so badly that you walk straight into a coat rack and apologize to it.
 
-    While you wipe your lenses, a man in thick glasses comes in through the side door, stamping his feet. He is Norman Pike, brother-in-law of the bingo caller, and he says he has just walked in from his car. His glasses are perfectly clear.
+    While you wipe your lenses, a man in thick glasses comes in through the side door, stamping his feet. He is Norman Quigley, brother-in-law of the bingo caller, and he says he has just walked in from his car. His glasses are perfectly clear.
 
     Two other people have no alibi for 8:40.
   evidence:
     - type: statements
       items:
-        - name: Norman Pike
+        - name: Norman Quigley
           role: the caller's brother-in-law
           says: I just walked in from the parking lot. I've been sitting in my car since seven, listening to the hockey game. Heater's broken. I'm frozen solid. What did I miss?
         - name: Edna Gaskill
@@ -177,9 +177,9 @@
           says: I was in the kitchen making coffee. Forty cups. Somebody has to.
   question: Who's lying about where they were?
   hint: What happened to your own glasses when you walked in?
-  answer: Norman Pike
+  answer: Norman Quigley
   solution: |-
-    Anyone who walks from five-degree cold into a hall this hot gets fogged-up glasses, exactly as you did. Norman's thick glasses were perfectly clear, so he hadn't been out in the cold at all. He'd been inside the warm hall the whole time and only stepped out the side door to "arrive." The cash box was under the back seat of his car, which has a perfectly good heater.
+    Anyone who walks from five-degree cold into a hall this hot gets fogged-up glasses, exactly as you did. Norman's thick glasses were perfectly clear, so he hadn't been out in the cold at all. He'd been inside the warm hall the whole time and only stepped out the side door to "arrive." The cash box was stuffed inside his parka on the coat rack by the side door. His car, it turns out, has a perfectly good heater.
 
 - n: 7
   title: Occupied
@@ -192,12 +192,12 @@
     At 10:20, the Duchess of Wexley's emerald brooch was found on the floor of stall 2, dropped by a panicking thief. The three guests in the stalls each brought something to read. Use the clues to work out who sat where and who read what. Then you'll know who was in stall 2.
   clues:
     - The romance novel reader was in stall 1.
-    - Dr. Cole wasn't doing the crossword.
+    - Dr. Cutler wasn't doing the crossword.
     - Mr. Abbott was in a lower-numbered stall than Ms. Bright.
     - Ms. Bright was in the stall right next to the crossword fan's.
   evidence:
     - type: grid
-      people: [Mr. Abbott, Ms. Bright, Dr. Cole]
+      people: [Mr. Abbott, Ms. Bright, Dr. Cutler]
       cats:
         - name: Stall
           values: ["1", "2", "3"]
@@ -207,27 +207,27 @@
   hint: Clue 3 means Ms. Bright can't be in stall 1. Try putting her in stall 2 and see what breaks.
   answer: Mr. Abbott (crossword)
   solution: |-
-    By clue 3, Abbott isn't in stall 3 and Bright isn't in stall 1. Suppose Bright is in stall 2. Then the crossword fan is next door in stall 1 or 3. Stall 1 holds the romance reader (clue 1), so the crossword fan would be in stall 3. But Abbott must be in stall 1, below Bright, which leaves Cole in stall 3 doing the crossword, and clue 2 rules that out. So Bright is in stall 3. The crossword fan is next door in stall 2, and that's Abbott, because Cole doesn't do crosswords. Cole is in stall 1 reading the romance, and Bright has the sports page. The brooch thief was Mr. Abbott, who was also stuck on 14-across.
+    By clue 3, Abbott isn't in stall 3 and Bright isn't in stall 1. Suppose Bright is in stall 2. Then the crossword fan is next door in stall 1 or 3. Stall 1 holds the romance reader (clue 1), so the crossword fan would be in stall 3. But Abbott must be in stall 1, below Bright, which leaves Cutler in stall 3 doing the crossword, and clue 2 rules that out. So Bright is in stall 3. The crossword fan is next door in stall 2, and that's Abbott, because Cutler doesn't do crosswords. Cutler is in stall 1 reading the romance, and Bright has the sports page. The brooch thief was Mr. Abbott, who was also stuck on 14-across.
 
 - n: 8
-  title: Rudolph Deflated
+  title: Deer Departed
   kind: story
   location: Hollyhock Drive
   time: Sunday, 3:00 a.m.
   intro: |-
-    Every December the Gundersons put a forty-foot inflatable reindeer on their roof. Its red LED nose can be seen from the highway. Every December, someone on Hollyhock Drive complains. This year someone did more than complain.
+    Every December the Gundersons put a forty-foot inflatable reindeer named Blitzen on their roof. Its red LED nose can be seen from the highway. Every December, someone on Hollyhock Drive complains. This year someone did more than complain.
 
-    At 3:00 a.m., a neighbor's doorbell camera caught a dark figure on the Gundersons' roof with a kitchen knife. By 3:05, Rudolph was a sad red puddle on the shingles. The camera was too far away to show a face, but it did catch the figure running to a car and driving off.
+    At 3:00 a.m., a neighbor's doorbell camera caught a dark figure on the Gundersons' roof with a kitchen knife. By 3:05, Blitzen was a sad red puddle on the shingles. The camera was too far away to show a face, but it did catch the figure running to a car and driving off.
 
     Snow fell from 10:00 p.m. until 2:30 a.m., a steady four inches, and then stopped for good. You arrive at 7:00 a.m. The street looks like a Christmas card, and every car on the block wears a thick, fluffy hat of snow.
 
-    You visit the three neighbors who signed last year's petition against Rudolph.
+    You visit the three neighbors who signed last year's petition against Blitzen.
   evidence:
     - type: statements
       items:
-        - name: Clive Marsh
+        - name: Clive Danvers
           role: number 14
-          says: My car's been in the driveway since dinner. I went to bed at ten and slept like a baby.
+          says: My car's been in the driveway since dinner. I haven't set foot outside since. Went to bed at ten and slept like a baby.
           note: His sedan sits in the driveway, its roof, hood and windows completely bare. A snow brush lies on the back seat.
         - name: Marjorie Bell
           role: number 17
@@ -237,11 +237,11 @@
           role: number 22
           says: Asleep all night. My truck lives in the garage.
           note: The garage door is shut. The snow on the driveway in front of it is smooth and untouched.
-  question: Who popped Rudolph?
+  question: Who popped Blitzen?
   hint: Look at the cars, not the people.
-  answer: Clive Marsh
+  answer: Clive Danvers
   solution: |-
-    Snow fell from 10:00 p.m. to 2:30 a.m., so a car that sat in a driveway all night would be buried, like Marjorie's. Clive's car is completely bare because he brushed it off around 3:00 a.m. to make his getaway, and the snow had already stopped, so none fell on it afterward. Dennis's truck couldn't have left his garage without leaving tracks in the smooth snow. Clive later admitted that Rudolph's nose had been shining straight into his bedroom window for three Decembers.
+    Snow fell from 10:00 p.m. to 2:30 a.m., so a car that sat in a driveway all night would be buried, like Marjorie's. Clive's car is completely bare because he brushed it off around 3:00 a.m. to make his getaway, and the snow had already stopped, so none fell on it afterward. Dennis's truck couldn't have left his garage without leaving tracks in the smooth snow. Clive later admitted that Blitzen's nose had been shining straight into his bedroom window for three Decembers.
 
 - n: 9
   title: Splash
@@ -249,7 +249,7 @@
   location: The Pruitt Estate, poolside
   time: Saturday, 4:30 p.m. (97°F)
   intro: |-
-    City Councilman Wendell Pruitt was giving a speech beside his pool, on "the dignity of public office," when someone shoved him in. Hard. In a three-piece suit. Holding the microphone.
+    City Councilman Thaddeus Pruitt was giving a speech beside his pool, on "the dignity of public office," when someone shoved him in. Hard. In a three-piece suit. Holding the microphone.
 
     The microphone survived. The councilman's dignity did not, and he wants a name.
 
@@ -270,7 +270,7 @@
         - name: Lydia Park
           role: guest
           says: I was filming the speech on my phone for my mother. She's a big fan.
-          note: Her video was shot from about ten feet back and runs right up to the splash. Her laughter is very audible.
+          note: Her video was shot from about ten feet back and runs right up to the splash, but Bruce's broad back and two heaping plates of shrimp fill most of the frame. Her laughter is very audible.
   question: Who pushed the councilman?
   hint: How long does ice last at 97 degrees?
   answer: Felicia Grant
@@ -308,7 +308,7 @@
 
     At 2:00 this afternoon, while the hall was being cleaned, someone smashed the case and walked out with it.
 
-    Three plumbers have complained loudly about losing it last year. You call on each.
+    Three plumbers complained loudly about losing it last year. You call on each.
 
     First, a personal grievance. Last Monday your Aunt Bev dragged you to the Porcelain Falls Museum of Art. You stood outside the locked front doors for twenty minutes reading the sign: CLOSED MONDAYS. Then she made you buy her lunch anyway.
   evidence:
@@ -316,9 +316,9 @@
       items:
         - name: Vic Sorrento
           role: plumber
-          says: At 2:00 I was under a sink on Larch Street. Mrs. Abernathy will tell you. She brought me a sandwich and stared at me the whole time.
-          note: Mrs. Abernathy confirms everything, including the sandwich.
-        - name: Donna Kowalski
+          says: At 2:00 I was under a sink on Larch Street. Mrs. Oberlin will tell you. She brought me a sandwich and stared at me the whole time.
+          note: Mrs. Oberlin confirms everything, including the sandwich.
+        - name: Donna Szabo
           role: plumber
           says: Monday's my day off. I spent the whole afternoon at the art museum. I love those big landscapes. Very calming.
         - name: Hank Lutz
@@ -327,7 +327,7 @@
           note: His face is very swollen. The dentist's records confirm the appointment.
   question: Who took the Golden Plunger?
   hint: What did Aunt Bev teach you last week?
-  answer: Donna Kowalski
+  answer: Donna Szabo
   solution: |-
     The Porcelain Falls Museum of Art is closed on Mondays, as you learned the hard way. Donna couldn't have spent Monday afternoon admiring landscapes there. The Golden Plunger turned up in her bathtub, polished to a mirror shine. She'd been gazing at it for hours.
 
@@ -392,14 +392,14 @@
     Neither Pete nor Pablo worked on Elm Street, so Polly did, and the Elm Street job was at 11:00 a.m. (clue 3). Polly's job came earlier than the Pine Street job, so Pine Street was at 1:00 p.m. That leaves Oak Street at 9:00 a.m. Pablo didn't work at 9:00, so he took Pine Street at 1:00, and Pete was on Oak Street at 9:00. The earring was found in Pete's toolbox, in the compartment labeled WASHERS.
 
 - n: 14
-  title: Who Took the Beaver?
+  title: Who Took the Moose?
   kind: story
   location: Porcelain Falls High School
   time: Friday, three hours before kickoff
   intro: |-
     Three hours before the biggest football game of the year, Principal Hargrove calls you in a panic. Something has been stolen from the school gym. He won't say what over the phone. "Discretion," he says. "Morale."
 
-    When you arrive, he pulls you into a supply closet and whispers it: _Buckley_. The mascot costume. Seven feet of brown fur, giant buck teeth and a flat foam tail. The cheerleaders don't know. The team doesn't know. Only you, the principal and the janitor who found the empty hook know.
+    When you arrive, he pulls you into a supply closet and whispers it: _Mortimer_. The mascot costume. Seven feet of brown fur, felt antlers as wide as a doorway and a goofy foam overbite. The cheerleaders don't know. The team doesn't know. Only you, the principal and the janitor who found the empty hook know.
 
     You agree to keep it quiet. You question three students who were seen near the gym after lunch, and you tell each of them only that "an item" has gone missing.
   evidence:
@@ -414,12 +414,12 @@
           says: I was practicing tuba in the band room. The whole building heard me. Trust me.
         - name: Jordan Fisk
           role: student council
-          says: Look, I don't know anything about it. Why would anybody steal that smelly old beaver costume anyway? It sheds.
+          says: Look, I don't know anything about it. Why would anybody steal that smelly old moose costume anyway? It sheds.
   question: Who knows too much?
   hint: What exactly did you tell the students was missing?
   answer: Jordan Fisk
   solution: |-
-    You told each student only that "an item" was missing. The only people who knew it was the beaver costume were you, the principal and the janitor, plus the thief. Jordan mentioned the beaver costume without being told. Buckley turned up in the trunk of Jordan's car next to a pair of rival-school pom-poms. Jordan had been paid in pizza.
+    You told each student only that "an item" was missing. The only people who knew it was the moose costume were you, the principal and the janitor, plus the thief. Jordan mentioned the moose costume without being told. Mortimer turned up in the trunk of Jordan's car next to a pair of rival-school pom-poms. Jordan's cousin is their head cheerleader.
 
 - n: 15
   title: Steam Clean
@@ -439,13 +439,13 @@
           role: roommate
           says: I've been in the shower for, like, thirty minutes. I got out right before you knocked. I couldn't hear anything over the water.
           note: She's in a fluffy robe with a towel wrapped around her hair.
-        - name: Felix
+        - name: Owen
           role: roommate
           says: I was in the backyard on the phone with my mom from 9:45 until you showed up. She can really talk.
-          note: His phone shows a 52-minute call.
+          note: His phone shows a 45-minute call.
         - name: Sasha
-          role: Felix's girlfriend
-          says: I was asleep in Felix's room. I don't even live here. I'd like that noted.
+          role: Owen's girlfriend
+          says: I was asleep in Owen's room. I don't even live here. I'd like that noted.
           note: Theo confirms he heard her snoring through the wall all morning.
   question: Who's lying?
   hint: What does a bathroom look like right after a thirty-minute hot shower?
@@ -504,7 +504,7 @@
   hint: Do the math on the movie.
   answer: Nate Cross
   solution: |-
-    A film that starts at 7:00 and runs 2 hours 50 minutes ends at 9:50, not 8:45. If Nate had really watched "the whole thing, start to finish," he'd still have been in his seat at 8:30. He bought a ticket for the alibi, slipped out, flattened the judge's tires and wandered back to "hear the sirens." The judge has now given him forty hours of his own scrubbing public restrooms.
+    A film that starts at 7:00 and runs 2 hours 50 minutes ends at 9:50, not 8:45. If Nate had really watched "the whole thing, start to finish," he'd still have been in his seat at 8:30. He bought a ticket for the alibi, slipped out, flattened the judge's tires and wandered back to "hear the sirens." The judge has now given him forty hours of restroom scrubbing of his own.
 
 - n: 18
   title: The Last Roll
@@ -512,25 +512,25 @@
   location: Third floor, Wimbley Insurance
   time: Wednesday, 4:00 p.m.
   intro: |-
-    It isn't a felony, but on the third floor of Wimbley Insurance it might as well be. At around 2:00 p.m. someone used the last of the toilet paper in the men's room and didn't replace the roll. The next visitor, regional manager Phil Strand, found out the hard way. Phil has demanded a full investigation.
+    It isn't a felony, but on the third floor of Wimbley Insurance it might as well be. At around 2:00 p.m. someone used the last of the toilet paper in the men's room and didn't replace the roll. The next visitor, regional manager Howard Strand, found out the hard way. Howard has demanded a full investigation. He never found the spares, and he hasn't told anyone anything except that he wants justice.
 
-    You start with the janitor, Mr. Okonkwo. He tells you that at 10:00 a.m. he moved every spare roll from its usual spot under the sink to the top shelf of the supply closet, "where nobody can reach them, which is the whole point." He hasn't told a soul. The only way anyone could know is by going to look for a spare after 10:00.
+    You start with the janitor, Mr. Haskins. He tells you that at 10:00 a.m. he moved every spare roll from its usual spot under the sink to the top shelf of the supply closet, "where nobody can reach them, which is the whole point." He hasn't told a soul. The only way anyone could know is by going to look for a spare after 10:00.
 
     Three men work on the third floor. All three claim innocence.
   evidence:
     - type: statements
       items:
-        - name: Marcus Bell
+        - name: Marcus Twill
           role: claims adjuster
           says: I haven't been in that restroom since eight this morning. And for the record, who puts the spare rolls on the top shelf of the supply closet? I'm five foot six. It's discrimination.
-        - name: Kevin Dunn
+        - name: Stuart Dunleavy
           role: underwriter
           says: I used it around noon. Plenty of paper then. When it runs low, I just grab a spare from under the sink like everybody else.
         - name: Arjun Mehta
           role: actuary
           says: I use the fourth-floor restroom. It's quieter and the soap is better. Everyone knows that.
-  question: Who left Phil high and dry?
+  question: Who left Howard high and dry?
   hint: Who knows something they shouldn't?
-  answer: Marcus Bell
+  answer: Marcus Twill
   solution: |-
-    The janitor moved the spares at 10:00 a.m. and told no one. The only way to learn where they'd gone was to go looking for a spare after 10:00, in other words, to be stuck in that restroom with an empty roll. Marcus says he hasn't been in since 8:00, yet he knows exactly where the spares are and that he can't reach them. Kevin, who still thinks the spares are under the sink, found plenty of paper at noon, so that fits. Marcus has been sentenced to restocking duty for the rest of the quarter.
+    The janitor moved the spares at 10:00 a.m. and told no one. The only way to learn where they'd gone was to go looking for a spare after 10:00, in other words, to be stuck in that restroom with an empty roll. Marcus says he hasn't been in since 8:00, yet he knows exactly where the spares are and that he can't reach them. Stuart, who still thinks the spares are under the sink, found plenty of paper at noon, so that fits. Marcus has been sentenced to restocking duty for the rest of the quarter.
