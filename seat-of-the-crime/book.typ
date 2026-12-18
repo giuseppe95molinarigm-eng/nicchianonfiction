@@ -265,6 +265,7 @@
   box(width: 100%, repeat(text(fill: gray-2, size: 8pt, " . "))),
   text(font: f-label, size: 11pt, page-of("case-" + str(c.n)))))
 #let toc-part(name, n) = block(spacing: 9pt, above: 13pt)[#rolls(n, total: 4, h: 11pt) #h(4pt) #text(font: f-display, size: 13pt, upper(name))]
+#v(0.08in)
 #align(center, text(font: f-display, size: 30pt)[CONTENTS])
 #v(2pt)
 #toc-part("Part One: Quick Visit", 1)
@@ -328,7 +329,7 @@
   set par(justify: true, leading: 0.55em, spacing: 0.7em)
   for c in all-cases {
     let rl = if c.n == 50 { 4 } else { rolls-of(c) }
-    block(breakable: false, spacing: 20pt)[
+    block(breakable: false, spacing: 15pt)[
       #grid(columns: (auto, 1fr, auto), column-gutter: 7pt, align: horizon,
         box(fill: ink, inset: (x: 5pt, y: 3pt), text(font: f-display, size: 11pt, fill: white, case-number(c.n))),
         text(font: f-display, size: 13pt, upper(c.title)),
@@ -457,7 +458,7 @@
 
 // detective's notes
 #footer-label.update("DETECTIVE'S NOTES")
-#for i in range(3) {
+#for i in range(2) {
   align(center)[#tag("FOR EVIDENCE, THEORIES AND SHOPPING LISTS", size: 10pt, tracking: 0.25em, fill: gray-1) #v(-8pt) #text(font: f-display, size: 24pt)[DETECTIVE'S NOTES]]
   v(2pt)
   block(width: 100%, height: 1fr, fill: ruled-lines(gap: 22pt))
@@ -506,3 +507,6 @@
   v(1fr)
   place(bottom + left, dx: -m-inside - 10pt, dy: -0.4in, rotate(3deg, tape(page-w + 30pt, txt: "CASE CLOSED  ·  CASE CLOSED", h: 20pt)))
 })
+
+// final page left blank on purpose: the printer puts its production code here
+#page(footer: none, header: none)[]

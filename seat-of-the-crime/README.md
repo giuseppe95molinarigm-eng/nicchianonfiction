@@ -12,3 +12,4 @@ Build (requires `pip install typst`):
 
     python3 tools/build.py "Ida Clue" "978-..."   # author (default Ida Clue) and optional ISBN
     python3 tools/check.py     # every case must be a clean two-page spread
+    python3 tools/safezone.py  # everything printed stays >= 13.5 mm inside the trim (printer rule: 13 mm)

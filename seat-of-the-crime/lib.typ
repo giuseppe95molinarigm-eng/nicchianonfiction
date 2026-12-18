@@ -7,9 +7,9 @@
 #let page-w = 6in + bleed
 #let page-h = 9in + 2 * bleed
 #let m-inside = 0.75in
-#let m-outside = 0.55in + bleed
+#let m-outside = 0.62in + bleed
 #let m-top = 0.62in + bleed
-#let m-bottom = 0.78in + bleed
+#let m-bottom = 0.85in + bleed
 
 #let ink = rgb("#111111")
 #let gray-1 = luma(35%)
@@ -370,8 +370,8 @@
 #let header-C(c, rl) = context {
   let even = calc.even(here().page())
   let lm = if even { m-outside } else { m-inside }
-  place(top + left, dx: -lm - 10pt, dy: -m-top + 0.56in, rotate(-3deg, tape(page-w + 20pt, txt: "CRIME SCENE  ·  DO NOT FLUSH", h: 18pt)))
-  v(0.52in)
+  place(top + left, dx: -lm - 10pt, dy: -m-top + 0.92in, rotate(-3deg, tape(page-w + 20pt, txt: "CRIME SCENE  ·  DO NOT FLUSH", h: 18pt)))
+  v(0.80in)
   align(center)[
     #rolls(rl, h: 13pt, total: 4)
     #v(-4pt)

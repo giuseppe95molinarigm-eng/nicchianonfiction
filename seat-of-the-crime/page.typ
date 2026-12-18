@@ -2,7 +2,7 @@
 #let book-setup(body) = {
   set page(width: page-w, height: page-h, binding: left,
     margin: (inside: m-inside, outside: m-outside, top: m-top, bottom: m-bottom),
-    footer-descent: 0.18in,
+    footer-descent: 0.16in,
     footer: context {
       if not footer-on.get() { return }
       let p = here().page()
